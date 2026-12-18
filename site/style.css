@@ -87,3 +87,7 @@ footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 0.8
 .key-terms dt { font-weight: bold; margin-top: 0.5rem; }
 .key-terms dd { margin: 0.1rem 0 0.4rem 1rem; }
 .sources { font-size: 0.92rem; color: var(--muted); }
+
+.summary { font-size: 1.05rem; }
+.terminology { margin: 0.5rem 0; }
+.terminology summary { cursor: pointer; font-weight: bold; }

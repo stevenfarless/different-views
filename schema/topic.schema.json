@@ -42,6 +42,36 @@
         "reviewed"
       ]
     },
+    "terminology": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "term",
+          "plain"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "term": {
+            "type": "string",
+            "minLength": 1
+          },
+          "also_called": {
+            "type": "string",
+            "minLength": 1
+          },
+          "plain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
     "views": {
       "type": "array",
       "minItems": 2,

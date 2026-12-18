@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "Torment, rising smoke, and no rest day or night",
   "passages": [
     {
@@ -16,11 +16,11 @@
     }
   ],
   "question": "When John says the worshipers of the beast are tormented, the smoke of their torment rises forever and ever, and they have no rest day or night, is he describing endless conscious torment of human beings?",
-  "framing": "This is among the most difficult texts for conditional immortality, because it speaks of human beings, torment, and rest denied day and night, joined to the strongest duration formula in Revelation. It is also apocalyptic imagery with deep Old Testament roots: Isaiah pictured Edom's smoke rising forever over a desolated land. The dispute turns on how the inherited imagery and John's added experiential language fit together.",
+  "framing": "This is among the most difficult texts for conditional immortality (annihilationism), because it speaks of human beings, torment, and no rest day or night, joined to Revelation's strongest 'forever' language. It is also written in the symbolic, picture-heavy style of apocalyptic prophecy, with deep Old Testament roots: Isaiah pictured Edom's smoke rising forever over a ruined, empty land. The dispute turns on how that older imagery and John's added words about torment and rest fit together.",
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "The condemned consciously experience God's wrath in judgment, and the smoke rising forever announces that the verdict can never be reversed or forgotten. The everlasting formula attaches to the smoke, an image Scripture elsewhere uses for completed destruction.",
       "arguments": [
         {
@@ -94,8 +94,8 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
-      "summary": "John joins torment, an everlasting duration formula, and the denial of rest, all predicated of human worshipers of the beast. This is direct evidence of unending conscious punishment.",
+      "name": "Eternal conscious torment (traditionalism)",
+      "summary": "John joins torment, an everlasting duration formula, and the denial of rest, all said of human worshipers of the beast. This is direct evidence of unending conscious punishment.",
       "arguments": [
         {
           "claim": "The subjects are human beings who experience torment.",

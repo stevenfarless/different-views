@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "The sheep and the goats: eternal punishment and eternal life",
   "passages": [
     {
@@ -16,11 +16,11 @@
     }
   ],
   "question": "When Jesus places 'eternal punishment' and 'eternal life' side by side in verse 46, does the punishment continue forever as a conscious experience, or is it a final penalty whose result can never be reversed?",
-  "framing": "This is the central non-apocalyptic text in the debate. Both views agree the two destinies are equally final and equally permanent. They disagree about what the punishment consists in: an unending experience, or an irreversible outcome. The Greek adjective aionios modifies both nouns, and the dispute turns on whether that parallel requires the same mode of duration for both.",
+  "framing": "This is the passage both sides treat as central, because Jesus states the two destinies in one sentence. Both views agree the two destinies are equally final and equally permanent. They disagree about what the punishment consists in: an unending experience, or a final outcome that can never be reversed. The same Greek word, aionios (eternal, or age-long), describes both 'punishment' and 'life,' and the dispute turns on whether that parallel requires both to be experienced in the same way.",
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "The punishment is eternal in its result. The wicked are sentenced to a death that can never be undone, just as the righteous receive a life that can never be lost. The parallel guarantees equal finality, not identical experience.",
       "arguments": [
         {
@@ -94,8 +94,8 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
-      "summary": "The parallel is the point. The same word describes both destinies in one sentence, and eternal life is consciously lived without end. Eternal punishment is therefore an enduring penal condition, not a momentary act followed by nonexistence.",
+      "name": "Eternal conscious torment (traditionalism)",
+      "summary": "The parallel is the point. The same word describes both destinies in one sentence, and eternal life is consciously lived without end. Eternal punishment is therefore a condition of punishment that endures, not a brief act after which the person no longer exists.",
       "arguments": [
         {
           "claim": "The sentence gives no signal that aionios works differently in the two halves.",

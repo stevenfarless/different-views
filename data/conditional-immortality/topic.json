@@ -1,15 +1,40 @@
 {
   "id": "conditional-immortality",
-  "schema_version": "0.1.0",
-  "title": "Conditional Immortality vs. Eternal Conscious Torment",
+  "schema_version": "0.2.0",
+  "title": "Conditional Immortality (Annihilationism) vs. Eternal Conscious Torment",
   "question": "After the final judgment, do the wicked remain conscious forever under punishment, or do they finally die and cease to live?",
-  "description": "Both views affirm bodily resurrection, divine judgment, the seriousness of sin, the finality of the last judgment, and salvation through Christ alone. They disagree about the final state of the wicked after judgment. This topic covers the final state only. The intermediate state between death and resurrection is a separate question, and evidence for consciousness after death does not by itself settle what happens after the resurrection of the unjust. A third position, Christian universalism, is not covered by these entries yet.",
+  "description": "In plain terms: after God raises and judges the dead, do the wicked live forever in conscious punishment, or are they finally destroyed and cease to live? Both views affirm bodily resurrection, divine judgment, the seriousness of sin, the finality of the last judgment, and salvation through Christ alone. They disagree about the final state of the wicked after judgment. Two names are used for the second view, and they are related but not exact synonyms. Conditional immortality is the broader claim: human beings do not live forever by nature, and eternal life is God's gift to the redeemed. Annihilationism names the outcome for the wicked: they are finally destroyed and cease to exist rather than suffering eternally. The two are usually held together, and writers differ in which name they prefer, so this dataset introduces both together. The opposing view is likewise called eternal conscious torment, or traditionalism, because it has been the church's dominant teaching. This topic covers the final state only. The intermediate state, the time between death and resurrection, is a separate question, and evidence for consciousness after death does not by itself settle what happens after the resurrection of the unjust. A third position, Christian universalism (the belief that all will finally be saved), is not covered by these entries yet.",
   "status": "draft",
+  "terminology": [
+    {
+      "term": "Conditional immortality",
+      "also_called": "Conditionalism",
+      "plain": "The belief that human beings do not live forever by nature. Eternal life is God's gift, given to the redeemed, so the unredeemed do not live forever.",
+      "detail": "This is the broader claim of the two names: it is about human nature and the gift of life. Edward Fudge preferred this kind of language, and Rethinking Hell uses conditional immortality as its umbrella term."
+    },
+    {
+      "term": "Annihilationism",
+      "also_called": "Annihilation",
+      "plain": "The belief that the wicked are finally destroyed and cease to exist, rather than suffering consciously forever.",
+      "detail": "This name focuses on the outcome for the wicked rather than on human nature. It is usually held together with conditional immortality, and the two terms are often used as if they meant the same thing, but they emphasize different things and are not perfect synonyms. Some writers use annihilationism alone; others avoid it because it can sound like instant, painless extinction, which the position does not require."
+    },
+    {
+      "term": "Eternal conscious torment",
+      "also_called": "ECT",
+      "plain": "The belief that the wicked remain conscious forever after the final judgment, under punishment that never ends.",
+      "detail": "Defenders differ over whether biblical fire and darkness are literal or figurative. The defining claim is conscious punishment without end."
+    },
+    {
+      "term": "Traditionalism",
+      "plain": "Another name for eternal conscious torment, used because it has been the dominant teaching of the church through most of its history.",
+      "detail": "The name describes the view's historical standing, not an argument by itself. How much weight that history should carry is part of what readers are left to weigh."
+    }
+  ],
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
-      "summary": "Human beings do not possess indestructible life by nature. Immortality is God's gift to the redeemed. The wicked are raised, judged, punished as justice requires, and finally destroyed in the second death, ceasing to live. This conclusion is often called annihilation, though the position does not require the punishment to be instant or painless.",
+      "name": "Conditional immortality (annihilationism)",
+      "summary": "No one lives forever by nature; eternal life is God's gift to the redeemed. That is the claim called conditional immortality. It follows that the wicked, after being raised, judged, and punished as justice requires, are finally destroyed in the second death and cease to live. That outcome is called annihilationism. The two names go together but are not exact synonyms: one is about the gift of life, the other about the fate of the wicked. The position does not require the punishment to be instant or painless.",
       "proponents": {
         "historical": [],
         "modern": [
@@ -22,8 +47,8 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
-      "summary": "The wicked remain conscious forever after final judgment under irreversible punishment, exclusion, and ruin. Defenders differ over whether biblical fire and darkness are literal or figurative. The defining claim is continuing conscious punishment without end. This has been the dominant view in the Western church and is affirmed in major Lutheran and Reformed confessions.",
+      "name": "Eternal conscious torment (traditionalism)",
+      "summary": "The wicked remain conscious forever after the final judgment, under punishment, exclusion, and ruin that never end. This view is also called traditionalism because it has been the dominant teaching in the Western church and is affirmed in major Lutheran and Reformed confessions. Defenders differ over whether biblical fire and darkness are literal or figurative; the defining claim is conscious punishment without end.",
       "proponents": {
         "historical": [
           "Augustine of Hippo",

@@ -33,7 +33,10 @@ to generate a manifest from everything under `data/`, and deploys the
 site to GitHub Pages. Adding an entry JSON file and pushing is all it
 takes; the page reads the generated manifest and hardcodes no entries.
 
-The first topic is conditional immortality versus eternal conscious torment.
+The first topic is conditional immortality (annihilationism) versus eternal
+conscious torment (traditionalism). The two names on each side are related
+but not exact synonyms; the topic file explains the difference in plain
+English.
 Planned topics include baptism, the millennium, and election.
 
 ## What this is for
@@ -108,8 +111,15 @@ Every entry is held to the same standard:
 - **Original writing.** Notes are written for this dataset. Modern
   copyrighted works are cited in the bibliography, never copied.
   Public-domain sources may be quoted with attribution.
-- **Layman-readable.** Study-note material, not academic prose. Greek and
-  Hebrew terms are explained where they matter to the argument.
+- **Layman-first, without talking down.** The lay reader is the priority,
+  and the learned reader should never feel their intelligence insulted.
+  Every entry leads with a plain-English summary that carries the point on
+  its own; the depth (arguments, original-language terms, sources) sits
+  underneath for readers who want it. Technical terms are introduced and
+  defined on first use, never assumed, and where two terms are related but
+  not interchangeable, both are named together and the difference is
+  stated plainly. Nothing is dumbed down except the jargon: the substance
+  of each argument stays at full strength.
 - **Translation-neutral.** Quotations, where needed, follow the Berean
   Standard Bible, but entries are keyed by reference so they work beside
   any translation.

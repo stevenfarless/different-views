@@ -40,6 +40,7 @@ def main():
             "id": topic["id"],
             "title": topic.get("title", topic["id"]),
             "question": topic.get("question", ""),
+            "terminology": topic.get("terminology", []),
             "status": topic.get("status", "draft"),
             "entries": entries,
         })

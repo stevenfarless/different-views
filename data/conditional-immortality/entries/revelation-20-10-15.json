@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "The lake of fire and the second death",
   "passages": [
     {
@@ -16,11 +16,11 @@
     }
   ],
   "question": "The devil, beast, and false prophet are tormented day and night forever and ever in the lake of fire, and then the dead whose names are not in the book of life are thrown into the same lake, which John calls the second death. Do those human beings share the endless torment, or do they die the second death?",
-  "framing": "Verse 10 explicitly predicates endless torment of three figures. Verses 14-15 cast Death, Hades, and unredeemed humans into the same lake and identify the lake as the second death, without repeating the torment predicate. The dispute turns on whether shared location implies shared experience and duration, and on what 'second death' means.",
+  "framing": "Verse 10 says plainly that three figures, the devil, the beast, and the false prophet, are tormented forever. Verses 14-15 then throw Death, Hades (the realm of the dead), and unredeemed human beings into the same lake, and call the lake 'the second death,' without repeating the words about torment. The dispute turns on whether being in the same place means sharing the same experience and duration, and on what 'second death' means.",
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "John says who is tormented forever, and it is not the human dead. For humanity the lake is named the second death: the final, irreversible death of the whole person after resurrection and judgment.",
       "arguments": [
         {
@@ -94,7 +94,7 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
+      "name": "Eternal conscious torment (traditionalism)",
       "summary": "John defines the lake of fire as the setting of conscious torment forever and ever, then places condemned humans in that same setting five verses later with no indication of a different personal outcome. The lake's enduring punitive character extends to its human occupants.",
       "arguments": [
         {

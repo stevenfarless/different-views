@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "The wages of sin is death",
   "passages": [
     {
@@ -20,7 +20,7 @@
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "Paul's contrast is between death and life. The gift is eternal life; the wage is death. If the wicked lived forever in torment, the contrast would be between two kinds of endless existence, and Paul does not state it that way.",
       "arguments": [
         {
@@ -88,8 +88,8 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
-      "summary": "Death in Paul is a condition of alienation from God under wrath, not merely the cessation of existence. The wicked receive death as an enduring state, excluded from the life that is God's gift.",
+      "name": "Eternal conscious torment (traditionalism)",
+      "summary": "Death in Paul is a condition of being cut off from God under his wrath, not merely ceasing to exist. The wicked receive death as an enduring state, excluded from the life that is God's gift.",
       "arguments": [
         {
           "claim": "Paul uses death for a present condition of living people.",

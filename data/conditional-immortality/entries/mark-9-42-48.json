@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "Gehenna: the undying worm and unquenchable fire",
   "passages": [
     {
@@ -20,7 +20,7 @@
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "Jesus draws on Isaiah's picture of dead rebels exposed to worm and fire. The fire is unquenchable because no one can prevent it from finishing its work, and the outcome is destruction, not endless life in torment.",
       "arguments": [
         {
@@ -86,7 +86,7 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
+      "name": "Eternal conscious torment (traditionalism)",
       "summary": "Jesus applies Isaiah's imagery to the final alternative to entering life, and repeats it three times with emphatic duration language. The undying worm and unquenchable fire depict a punitive condition that cannot be escaped, exhausted, or brought to an end.",
       "arguments": [
         {

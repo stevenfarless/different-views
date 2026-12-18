@@ -1,6 +1,6 @@
 # Different Views format specification
 
-Version 0.1.0. This document defines the dataset format. The machine-readable
+Version 0.2.0. This document defines the dataset format. The machine-readable
 definitions are `schema/entry.schema.json` and `schema/topic.schema.json`.
 Where this document and the schema disagree, the schema governs validation
 and this document should be corrected.
@@ -19,6 +19,10 @@ and this document should be corrected.
    The topic file defines the views once; entries apply them to passages.
 5. **Honest about maturity.** Every entry carries a review status and a
    version, so consumers can decide what to show.
+6. **Layman-first.** A plain-English summary carries each point first;
+   depth sits underneath. Technical terms are introduced and defined on
+   first use, never assumed. The substance is never dumbed down, only the
+   jargon, so a first-time reader and a specialist can use the same entry.
 
 ## Directory layout
 
@@ -75,8 +79,24 @@ chapter 1, verse 7, while the `reference` string keeps the customary form.
 | `question` | string | The question at issue, stated neutrally |
 | `description` | string | What the topic covers and what it does not |
 | `status` | string | `draft` or `reviewed` |
+| `terminology` | array | Optional. Plain-English glossary of the topic's terms (below) |
 | `views` | array | The views in dispute, defined once here |
 | `bibliography` | array | Sources for the topic as a whole |
+
+Each term in `terminology` exists so a reader meeting the topic's
+vocabulary for the first time is not left guessing, especially where two
+terms are related but not interchangeable:
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `term` | string | The term as used in entries |
+| `also_called` | string | Optional. A related name readers may meet elsewhere |
+| `plain` | string | One or two plain-English sentences defining the term |
+| `detail` | string | Optional. How the term relates to neighboring terms, and where writers differ in preference |
+
+Consumers should render `terminology` near the top of a topic, before or
+beside the first entry, so both names for a position are introduced
+together at first mention.
 
 Each view in a topic file:
 
@@ -153,6 +173,12 @@ The format exists to enforce the editorial standard in the README:
   inside a view, attributed to that view.
 - Every view gets `arguments` and a `response_to_other_views`. An entry
   with a view missing either is incomplete.
+- Plain English first, depth underneath. Summaries and framing must make
+  sense to a reader with no theological vocabulary; technical and
+  original-language terms are defined where they first appear, and
+  related-but-distinct terms are named together with the difference
+  stated. Arguments, key terms, and sources carry the full scholarly
+  weight below the summary.
 - `status: draft` means unreviewed. Consumers should not present draft
   entries as finished, and the dataset should not ship them silently.
 

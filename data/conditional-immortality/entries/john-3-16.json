@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "Perish or have eternal life",
   "passages": [
     {
@@ -20,7 +20,7 @@
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "The verse offers two outcomes: perish, or have eternal life. Perishing is the loss of life; eternal life is life that never ends. The contrast only works at full strength if those who perish do not also live forever.",
       "arguments": [
         {
@@ -72,8 +72,8 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
-      "summary": "Perishing is the ruin of a person under God's wrath, excluded from eternal life. The verse contrasts blessed life in the Son with condemned existence outside him, and does not define perishing as cessation.",
+      "name": "Eternal conscious torment (traditionalism)",
+      "summary": "Perishing is the ruin of a person under God's wrath, excluded from eternal life. The verse contrasts blessed life in the Son with condemned existence outside him, and does not define perishing as ceasing to exist.",
       "arguments": [
         {
           "claim": "Eternal life is defined by relationship, not mere duration.",

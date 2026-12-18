@@ -64,6 +64,8 @@ function renderEntries() {
     heading.append(badge(topic.status));
     box.append(heading);
     if (topic.question) box.append(el("p", topic.question, "note"));
+    const terms = renderTerminology(topic);
+    if (terms) box.append(terms);
     const list = el("ul");
     for (const entry of topic.entries) {
       const item = el("li");
@@ -196,6 +198,26 @@ async function renderViews(sel) {
   }
 }
 
+// Plain-English glossary from the topic file, so related terms are
+// introduced together before a reader meets them in an entry.
+function renderTerminology(topic) {
+  if (!topic.terminology || !topic.terminology.length) return null;
+  const details = el("details", null, "terminology");
+  details.append(el("summary", "Words used in this topic"));
+  const dl = el("dl", null, "key-terms");
+  for (const term of topic.terminology) {
+    const label = term.also_called
+      ? term.term + " (also called " + term.also_called + ")"
+      : term.term;
+    dl.append(el("dt", label));
+    const dd = el("dd", term.plain);
+    if (term.detail) dd.append(el("p", term.detail, "note"));
+    dl.append(dd);
+  }
+  details.append(dl);
+  return details;
+}
+
 function renderEntry(topic, entry) {
   const root = el("article");
   const heading = el("h3", entry.title + " ");
@@ -204,11 +226,13 @@ function renderEntry(topic, entry) {
   root.append(el("p", topic.title, "note"));
   root.append(el("p", entry.question));
   if (entry.framing) root.append(el("p", entry.framing));
+  const terms = renderTerminology(topic);
+  if (terms) root.append(terms);
 
   for (const view of entry.views || []) {
     const section = el("section", null, "view");
     section.append(el("h4", view.name));
-    if (view.summary) section.append(el("p", view.summary));
+    if (view.summary) section.append(el("p", view.summary, "summary"));
     for (const arg of view.arguments || []) {
       const block = el("div", null, "argument");
       block.append(el("p", arg.claim, "claim"));

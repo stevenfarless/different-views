@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "The rich man and Lazarus",
   "passages": [
     {
@@ -20,8 +20,8 @@
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
-      "summary": "The passage concerns the intermediate state, not the final state. It shows conscious punishment after death, which conditional immortality can affirm, but it says nothing about what happens after the resurrection and the second death.",
+      "name": "Conditional immortality (annihilationism)",
+      "summary": "This story is about the time between death and the final judgment (theologians call this the intermediate state), not about the final state after resurrection. It shows conscious punishment after death, which conditional immortality can affirm, but it says nothing about what happens after the resurrection and the second death.",
       "arguments": [
         {
           "claim": "The scene is set before the final judgment.",
@@ -72,8 +72,8 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
-      "summary": "The passage shows a real person consciously suffering after death, with no hint that his punishment will end in extinction. Read with the final-judgment texts, it supports continuity: the wicked who are conscious in torment after death remain so after judgment.",
+      "name": "Eternal conscious torment (traditionalism)",
+      "summary": "The passage shows a real person consciously suffering after death, with no hint that his punishment will end in his being destroyed. Read with the final-judgment texts, it supports continuity: the wicked who are conscious in torment after death remain so after judgment.",
       "arguments": [
         {
           "claim": "Conscious torment after death is presented as real, not symbolic of nonexistence.",

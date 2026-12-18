@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "Eternal destruction away from the presence of the Lord",
   "passages": [
     {
@@ -16,11 +16,11 @@
     }
   ],
   "question": "When Paul says the wicked 'will suffer the punishment of eternal destruction,' does destruction mean they cease to live, or that they exist forever in ruin, excluded from God's presence?",
-  "framing": "Paul writes to a persecuted church, promising that God will repay affliction and grant relief when Jesus is revealed. Verse 9 names the penalty with two contested elements: the noun olethros, destruction, modified by aionios, eternal, and a phrase that can be read as destruction 'away from' or 'from' the presence of the Lord. Both views agree the punishment is just, final, and permanent. They disagree over what destruction denotes.",
+  "framing": "Paul writes to a persecuted church, promising that God will repay affliction and grant relief when Jesus is revealed. Verse 9 calls the penalty 'eternal destruction,' away from the presence of the Lord. Two Greek words carry the dispute: olethros, meaning destruction, and aionios, meaning eternal or age-long. Both views agree the punishment is just, final, and permanent. They disagree over what destruction means here: ceasing to live, or existing forever in ruin.",
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "Paul names the penalty destruction, and calls it eternal because its result can never be reversed. The wicked are destroyed, finally and completely, in the presence of the returning Lord.",
       "arguments": [
         {
@@ -72,7 +72,7 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
+      "name": "Eternal conscious torment (traditionalism)",
       "summary": "Eternal destruction is an everlasting state of ruin: conscious existence shut out from the Lord's favorable presence and glory, under just repayment for afflicting God's people.",
       "arguments": [
         {

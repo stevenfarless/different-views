@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "Sodom and the punishment of eternal fire",
   "passages": [
     {
@@ -20,7 +20,7 @@
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "Sodom underwent the punishment of eternal fire, and Sodom was destroyed. The fire is eternal in its result: decisive, complete, and irreversible. This is direct evidence that eternal punishment language does not require an endlessly continuing process.",
       "arguments": [
         {
@@ -72,7 +72,7 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
+      "name": "Eternal conscious torment (traditionalism)",
       "summary": "Sodom is an example, a visible pattern and warning of the coming judgment, not a definition of it. The historical destruction foreshadows a final judgment that may exceed it in kind and duration.",
       "arguments": [
         {

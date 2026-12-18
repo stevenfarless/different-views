@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "topic": "conditional-immortality",
   "status": "draft",
-  "version": 1,
+  "version": 2,
   "title": "Their end is destruction",
   "passages": [
     {
@@ -16,11 +16,11 @@
     }
   ],
   "question": "Paul says of the enemies of the cross, 'their end is destruction.' Does destruction here mean they will finally cease to live?",
-  "framing": "Paul contrasts those who walk as enemies of the cross, whose god is their belly and whose minds are set on earthly things, with citizens of heaven awaiting a Savior who will transform their bodies. Verse 19 gives the enemies' end in one word: apoleia, destruction. The dispute is the recurring one over destruction vocabulary, here in a compact form.",
+  "framing": "Paul contrasts those who walk as enemies of the cross, whose god is their belly and whose minds are set on earthly things, with citizens of heaven awaiting a Savior who will transform their bodies. Verse 19 gives the enemies' end in one word, apoleia in Greek, meaning destruction or ruin. The dispute is the recurring one over what destruction words mean, here in its shortest form.",
   "views": [
     {
       "view_id": "conditional-immortality",
-      "name": "Conditional immortality",
+      "name": "Conditional immortality (annihilationism)",
       "summary": "Paul names the final end of the enemies of the cross as destruction, set against the resurrection transformation of believers in the next verses. The contrast is between being destroyed and being raised to glory.",
       "arguments": [
         {
@@ -64,8 +64,8 @@
     },
     {
       "view_id": "eternal-conscious-torment",
-      "name": "Eternal conscious torment",
-      "summary": "Destruction here is the ruin of those who set their minds on earthly things: shame, loss, and judgment, in contrast to heavenly citizenship. The word describes their end as devastation under judgment, without specifying cessation of existence.",
+      "name": "Eternal conscious torment (traditionalism)",
+      "summary": "Destruction here is the ruin of those who set their minds on earthly things: shame, loss, and judgment, in contrast to heavenly citizenship. The word describes their end as devastation under judgment, without specifying that they cease to exist.",
       "arguments": [
         {
           "claim": "The word family covers ruin and loss, not only extinction.",
