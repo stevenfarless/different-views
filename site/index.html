@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Different Views - preview</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Different Views</h1>
+  <p class="note">Proof of concept and content preview for editorial and demo
+  purposes. Not a daily Bible. Each entry presents the best arguments for
+  each view and declares no winner. Entries marked
+  <span class="badge">draft</span> have not been reviewed yet.</p>
+</header>
+
+<main>
+  <section aria-labelledby="entries-heading">
+    <h2 id="entries-heading">Entries</h2>
+    <div id="entries"><p>Loading entries...</p></div>
+  </section>
+
+  <section aria-labelledby="passage-heading">
+    <h2 id="passage-heading">Passage</h2>
+    <form id="selector">
+      <label>Book
+        <select id="book"></select>
+      </label>
+      <label>Chapter
+        <input id="chapter" type="number" min="1" value="1">
+      </label>
+      <label>From verse
+        <input id="verse-start" type="number" min="1" value="1">
+      </label>
+      <label>To verse
+        <input id="verse-end" type="number" min="1" value="1">
+      </label>
+      <button type="submit">Show</button>
+    </form>
+    <h3 id="passage-title"></h3>
+    <div id="passage"><p>Pick an entry above, or choose a passage.</p></div>
+  </section>
+
+  <section aria-labelledby="views-heading">
+    <h2 id="views-heading">Different views on this passage</h2>
+    <div id="views"><p>No passage selected yet.</p></div>
+  </section>
+</main>
+
+<footer>
+  <p>Scripture text: Berean Standard Bible (BSB), public domain, served by
+  the Free Use Bible API (bible.helloao.org). Study notes: the Different
+  Views dataset in this repository. Best arguments for each side, no
+  declared winner.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

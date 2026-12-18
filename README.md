@@ -13,9 +13,25 @@ personally.
 
 ## Status
 
-Private development. The dataset is being built and reviewed before any
-public release. Entries marked `"status": "draft"` have not yet been
-reviewed and should not be treated as finished.
+Early development. A basic preview site is public for editorial and demo
+purposes (see below), but the dataset itself is still being built and
+reviewed. Entries marked `"status": "draft"` have not yet been reviewed
+and should not be treated as finished.
+
+## Preview site
+
+https://stevenfarless.github.io/different-views/
+
+A very basic proof of concept: a passage selector showing the Berean
+Standard Bible text beside any Different Views entry covering the
+selected passage. It is a content preview for editorial and demo
+purposes, not a daily Bible.
+
+New content appears automatically. On every push to `main`, the
+`pages.yml` workflow validates the dataset, runs `tools/build_site.py`
+to generate a manifest from everything under `data/`, and deploys the
+site to GitHub Pages. Adding an entry JSON file and pushing is all it
+takes; the page reads the generated manifest and hardcodes no entries.
 
 The first topic is conditional immortality versus eternal conscious torment.
 Planned topics include baptism, the millennium, and election.

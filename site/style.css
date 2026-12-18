@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light dark;
+  --fg: #1a1a1a;
+  --bg: #fdfdfb;
+  --muted: #5a5a5a;
+  --line: #d8d8d2;
+  --accent: #7a4b12;
+  --badge-bg: #f3e2c2;
+  --badge-fg: #6b4a08;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e8e6e0;
+    --bg: #17181a;
+    --muted: #a3a099;
+    --line: #33353a;
+    --accent: #d9a45b;
+    --badge-bg: #4a3a14;
+    --badge-fg: #f0d9a8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 1rem 1.1rem 3rem;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1rem/1.55 Georgia, "Times New Roman", serif;
+}
+h1 { font-size: 1.7rem; margin: 0.4rem 0 0.3rem; }
+h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 1.2rem 0 0.4rem; }
+h4 { font-size: 1rem; margin: 1rem 0 0.3rem; }
+.note, footer { color: var(--muted); font-size: 0.92rem; }
+footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 0.8rem; }
+.badge {
+  background: var(--badge-bg);
+  color: var(--badge-fg);
+  border-radius: 0.6em;
+  padding: 0.05em 0.55em;
+  font-size: 0.8em;
+  font-family: system-ui, sans-serif;
+  vertical-align: middle;
+}
+#entries ul { list-style: none; margin: 0; padding: 0; }
+#entries li { border-bottom: 1px solid var(--line); }
+#entries button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 0.55rem 0.2rem;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+#entries button:hover, #entries button:focus-visible { color: var(--accent); }
+.entry-ref { font-weight: bold; }
+.entry-q { display: block; color: var(--muted); font-size: 0.92rem; }
+#selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: end;
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+}
+#selector label { display: flex; flex-direction: column; gap: 0.2rem; }
+#selector select, #selector input, #selector button {
+  font: inherit;
+  padding: 0.4rem 0.5rem;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 0.3rem;
+}
+#selector input { width: 5.2rem; }
+#selector button { cursor: pointer; }
+#passage p { margin: 0.35rem 0; }
+#passage sup { color: var(--accent); font-size: 0.72em; margin-right: 0.25em; }
+.view { border-top: 1px solid var(--line); padding-top: 0.4rem; }
+.argument { margin: 0.7rem 0; }
+.argument .claim { font-weight: bold; }
+.refs { color: var(--muted); font-size: 0.9rem; }
+.key-terms dt { font-weight: bold; margin-top: 0.5rem; }
+.key-terms dd { margin: 0.1rem 0 0.4rem 1rem; }
+.sources { font-size: 0.92rem; color: var(--muted); }
