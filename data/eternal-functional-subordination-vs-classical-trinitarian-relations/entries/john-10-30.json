@@ -1,0 +1,170 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/john-10-30",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "I and the Father are one",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 10,
+      "verse_start": 30,
+      "verse_end": 30,
+      "reference": "John 10:30"
+    }
+  ],
+  "question": "Does the unity of Father and Son in John 10:30 leave room for eternal authority and submission, or does it point to one essence and one will without internal rank?",
+  "framing": "In plain terms, Jesus says I and the Father are one, and his hearers reach for stones because they take him to be claiming to be God. Both views affirm the full deity the verse asserts. They disagree about what kind of oneness it describes and whether ordered authority can exist within it.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "The oneness is oneness of essence and operation. One God with one will has no internal structure of command and obedience between the persons.",
+      "arguments": [
+        {
+          "claim": "The context is shared divine action.",
+          "detail": "Jesus speaks of giving eternal life and of no one snatching sheep from his hand or the Father's hand. The unity stated is unity in the divine work and power.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            }
+          ]
+        },
+        {
+          "claim": "One essence means one will.",
+          "detail": "Will belongs to nature. If Father and Son share one undivided essence, eternal submission of will to will would divide what the verse unites, or else mean no more than relation of origin.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "Hebrews 1:1-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the ordered-unity reply: order of origin is affirmed. What needs showing is that authority and submission add real content beyond origin without dividing the one will, and that burden remains on EFS formulations."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "Oneness of essence is exactly what EFS affirms. The verse rules out lesser deity, not ordered personal relations within the one God.",
+      "arguments": [
+        {
+          "claim": "Unity and distinction stand together in John.",
+          "detail": "The same Gospel distinguishes Father and Son as sender and sent while asserting their oneness. Personal order is part of how John presents that unity, not a threat to it.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 14,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 14:28"
+            }
+          ]
+        },
+        {
+          "claim": "Submission need not divide the will.",
+          "detail": "EFS formulations that affirm one essence and one will describe submission as the ordered personal expression of the shared will, not as competing wills. Misuse of the language does not refute the position.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "1 Corinthians 15:24-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the one-will reply: ordered expression of one will is conceptually possible, as the missions themselves show. The classical argument must show that personal order in willing is impossible, not merely unfamiliar."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "hen",
+      "language": "Greek",
+      "original": "ἕν",
+      "note": "One, in the neuter. Jesus and the Father are one thing, traditionally read as one in essence rather than one person."
+    },
+    {
+      "term": "ego kai ho pater",
+      "language": "Greek",
+      "original": "ἐγὼ καὶ ὁ πατήρ",
+      "note": "I and the Father. The two subjects preserve personal distinction within the stated unity."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Fred Sanders",
+      "title": "The Triune God",
+      "year": 2016,
+      "note": "A classical account of the Trinity and the missions of the persons."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    },
+    {
+      "author": "Robert Letham",
+      "title": "The Holy Trinity: In Scripture, History, Theology, and Worship",
+      "year": 2019,
+      "note": "A broad historical and theological account, critical of eternal subordination."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/john-14-28",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/1-corinthians-11-2-3"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "instruments-vs-a-cappella-worship/matthew-26-30",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "They sang a hymn",
+  "passages": [
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 26,
+      "verse_start": 30,
+      "verse_end": 30,
+      "reference": "Matthew 26:30"
+    }
+  ],
+  "question": "What does the singing of Jesus and his disciples at the Last Supper, with no instruments mentioned, show about worship in the church?",
+  "framing": "In plain terms, after the supper Jesus and the disciples sang a hymn and went out to the Mount of Olives. Acts likewise shows Paul and Silas singing hymns in prison. No instruments are mentioned in either scene. The question is how much weight that silence can bear.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "These scenes show singing in settings where instruments were unlikely, a meal and a prison. They establish vocal singing without addressing accompaniment in gathered worship.",
+      "arguments": [
+        {
+          "claim": "Silence in a narrative is not a rule.",
+          "detail": "A Passover meal and a prison at midnight are not templates for the musical arrangement of public worship. Nothing in the text says the singing had to be unaccompanied.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 26,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "Matthew 26:30"
+            }
+          ]
+        },
+        {
+          "claim": "The command is to sing, not to sing unaccompanied.",
+          "detail": "New Testament instructions identify singing as the act. Accompaniment that helps the congregation sing does not contradict a narrative that simply reports singing.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 26,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "Matthew 26:30"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the pattern reply: a consistent absence matters only under a rule requiring explicit authorization for accompaniment itself. That rule, and the classification of accompaniment, are what must be established."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "From Jesus onward, the New Testament picture is vocal. Singing appears repeatedly and instruments never appear in the assembly, which fits an exclusively vocal pattern.",
+      "arguments": [
+        {
+          "claim": "The pattern begins with Jesus and the apostles.",
+          "detail": "The hymn at the supper, singing in prison, and instructions to sing all present voices without instruments. Under the regulative principle that pattern is the church's warrant and its limit.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 26,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "Matthew 26:30"
+            },
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            }
+          ]
+        },
+        {
+          "claim": "Instruments were available and known.",
+          "detail": "The absence is not explained by ignorance of instruments, which were familiar from temple and synagogue life and from surrounding culture. The vocal pattern appears deliberate.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 26,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "Matthew 26:30"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the narrative reply: no single scene proves the rule. The claim rests on the whole New Testament pattern read with the regulative principle, not on this verse alone."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "hymneo",
+      "language": "Greek",
+      "original": "ὑμνέω",
+      "note": "To sing a hymn or praise. Matthew 26:30 uses it of Jesus and the disciples after the supper."
+    },
+    {
+      "term": "hymnos",
+      "language": "Greek",
+      "original": "ὕμνος",
+      "note": "Hymn. One of the song categories named in Ephesians 5 and Colossians 3, alongside psalms and spiritual songs."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Dan G. McCartney",
+      "title": "Music and the Worship of the Living God",
+      "year": 2002,
+      "note": "Argues accompaniment can be a circumstance of congregational singing."
+    },
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "David Shirt",
+      "title": "Sing Psalms to the Lord with the Harp: Attitudes to Musical Instruments in Early Christianity to 680 A.D.",
+      "year": 2016,
+      "note": "Challenges broad claims of universal early non-use of instruments."
+    },
+    {
+      "author": "Westminster Confession of Faith",
+      "title": "Chapters 1.6 and 21.1",
+      "year": 1646,
+      "note": "Confessional statement of the regulative principle and of circumstances of worship."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/2-chronicles-29-25-28",
+    "instruments-vs-a-cappella-worship/1-corinthians-14-15"
+  ]
+}

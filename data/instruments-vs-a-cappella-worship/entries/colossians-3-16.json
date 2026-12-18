@@ -1,0 +1,154 @@
+{
+  "id": "instruments-vs-a-cappella-worship/colossians-3-16",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "Teaching and admonishing in song",
+  "passages": [
+    {
+      "book": "COL",
+      "book_slug": "colossians",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Colossians 3:16"
+    }
+  ],
+  "question": "Does singing as a means of teaching and admonishing one another define the church's music as vocal and verbal, or can accompaniment support that teaching song?",
+  "framing": "In plain terms, Paul says the word of Christ should dwell richly among believers as they teach and admonish one another with psalms, hymns, and spiritual songs, singing with gratitude. Song here does doctrinal work through words. The dispute is whether that function defines the means as voices only.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "The verse defines what singing does, teaching through words with gratitude. Accompaniment that keeps the congregation singing those words together supports the function Paul names.",
+      "arguments": [
+        {
+          "claim": "Function is specified, arrangement is not.",
+          "detail": "Paul commands word-filled, mutual, thankful singing. He does not prescribe the musical arrangement, leaving accompaniment among the circumstances churches order prudently.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            }
+          ]
+        },
+        {
+          "claim": "Accompaniment can strengthen congregational participation.",
+          "detail": "If instruments help the whole body sing rather than watch performers, they serve the one-another character of the text instead of undermining it.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the verbal-means reply: words remain central on the instrumental account too. The question is whether supporting sound changes the nature of the act, and helpful support is normally a circumstance."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "Song teaches because the congregation voices words to one another. That appointed, verbal means is the pattern, and instruments add a nonverbal component Scripture does not appoint.",
+      "arguments": [
+        {
+          "claim": "The teaching agent is the singing congregation.",
+          "detail": "Believers teach one another by singing. An instrument teaches no one and admonishes no one, so it is not part of the means Paul describes.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            }
+          ]
+        },
+        {
+          "claim": "The repeated pattern carries theological weight.",
+          "detail": "Ephesians and Colossians both describe vocal, mutual praise and neither mentions instruments. Under the regulative principle the repetition is significant, not accidental.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the circumstance reply: calling accompaniment support does not show it is the same kind of thing as time, place, or seating. It is a distinct musical performance and must be classified on that basis."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "didasko",
+      "language": "Greek",
+      "original": "διδάσκω",
+      "note": "To teach. Colossians 3:16 makes singing a teaching act, which centers the words in both readings."
+    },
+    {
+      "term": "noutheteo",
+      "language": "Greek",
+      "original": "νουθετέω",
+      "note": "To admonish or warn. Singing admonishes through understood words, a function instruments cannot perform."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Dan G. McCartney",
+      "title": "Music and the Worship of the Living God",
+      "year": 2002,
+      "note": "Argues accompaniment can be a circumstance of congregational singing."
+    },
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "Ashby L. Camp",
+      "title": "Beyond the Argument from Silence: A Covenantal View of A Cappella Worship",
+      "year": 2006,
+      "note": "Develops the covenantal argument linking temple instruments to the old-covenant order."
+    },
+    {
+      "author": "Westminster Confession of Faith",
+      "title": "Chapters 1.6 and 21.1",
+      "year": 1646,
+      "note": "Confessional statement of the regulative principle and of circumstances of worship."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/ephesians-5-18-20",
+    "instruments-vs-a-cappella-worship/revelation-5-8-10"
+  ]
+}

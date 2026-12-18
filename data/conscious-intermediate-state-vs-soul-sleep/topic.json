@@ -1,0 +1,120 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep",
+  "schema_version": "0.3.0",
+  "title": "Conscious Intermediate State vs. Soul Sleep",
+  "question": "Between death and resurrection, are the dead consciously present with God, or do they sleep without conscious experience until they are raised?",
+  "description": "In plain terms: when a believer dies, do they go on consciously enjoying fellowship with Christ while awaiting resurrection, or is their next conscious moment the resurrection itself? Both views affirm that bodily death is real, that resurrection is necessary, and that the final state is embodied life in a renewed creation. Neither view, as presented here, treats an immortal soul escaping the body forever as the Christian hope. They disagree about the interval. The conscious intermediate state says the person remains consciously present before God through the soul or spirit, incomplete without the body. Soul sleep, also called Christian mortalism, says the dead have no conscious experience until God raises them. This is a related but distinct question from whether the soul is naturally immortal, and from the final punishment of the wicked. A person can deny natural immortality and still hold that God sustains the dead consciously, and a conditional immortalist can hold either view of the interval.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Intermediate state",
+      "plain": "The time between a person's death and the general resurrection, and the condition the person is in during that time.",
+      "detail": "It is distinct from the final state after resurrection and judgment. Both views agree the intermediate condition, whatever it is, is provisional and incomplete."
+    },
+    {
+      "term": "Conscious intermediate state",
+      "plain": "The belief that a deceased person remains consciously present before God, in fellowship with Christ or under judgment, while awaiting resurrection.",
+      "detail": "This has been the dominant teaching of the church through most of its history and is affirmed in major Reformed confessions."
+    },
+    {
+      "term": "Soul sleep",
+      "also_called": "Christian mortalism",
+      "plain": "The belief that the dead have no conscious experience between death and resurrection, and that God restores conscious life when he raises them.",
+      "detail": "Soul sleep and Christian mortalism name the same position from different angles. Soul sleep describes the experience, or lack of it. Mortalism describes the underlying claim that the whole person dies. Psychopannychism is an older technical name for the same view. It is a minority position historically, held today most prominently by Seventh-day Adventists and some conditionalists."
+    },
+    {
+      "term": "Natural immortality",
+      "plain": "The belief that the soul is inherently incapable of ceasing to exist.",
+      "detail": "This is related but distinct from the conscious intermediate state. Many who affirm conscious existence after death deny natural immortality and hold that God sustains every creature in being."
+    },
+    {
+      "term": "Sheol",
+      "also_called": "Hades",
+      "plain": "In the Old Testament, the realm or state of the dead. Hades is the Greek word used for it in the New Testament.",
+      "detail": "Sheol and Hades name the place or state of the dead. Paradise, used in Luke 23, names blessed fellowship with God. Whether these are the same location described differently is part of the debate."
+    },
+    {
+      "term": "Sleep metaphor",
+      "plain": "Scripture's comparison of death to sleep and resurrection to awakening.",
+      "detail": "Both sides use the metaphor. They disagree about whether it describes the appearance and temporary character of death or the conscious condition of the whole person."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Conscious Intermediate State vs. Soul Sleep",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "The dead remain consciously present before God between death and resurrection, believers in fellowship with Christ and the wicked under judgment, while still incomplete without the body. This is called the conscious intermediate state. It has been the dominant teaching of the church through most of its history. Its defenders need not claim the soul is naturally immortal, only that God sustains the person consciously through the interval.",
+      "proponents": {
+        "historical": [
+          "Augustine of Hippo",
+          "John Calvin",
+          "Westminster Confession of Faith",
+          "Second London Baptist Confession"
+        ],
+        "modern": [
+          "John W. Cooper",
+          "Anthony A. Hoekema"
+        ]
+      }
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "The dead have no conscious experience between death and resurrection. Death suspends the conscious life of the whole person, who remains in God's keeping until he raises them, so the next conscious moment is awakening at Christ's return. This is called soul sleep, or Christian mortalism. It is a minority position in church history, held today most prominently in Adventist and some conditionalist traditions.",
+      "proponents": {
+        "historical": [
+          "John Milton"
+        ],
+        "modern": [
+          "Samuele Bacchiocchi",
+          "Oscar Cullmann (tentatively)"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "Oscar Cullmann",
+      "title": "Immortality of the Soul or Resurrection of the Dead? The Witness of the New Testament",
+      "year": 1958,
+      "note": "Influential contrast between Greek soul-immortality and biblical resurrection hope."
+    },
+    {
+      "author": "Anthony A. Hoekema",
+      "title": "The Bible and the Future",
+      "year": 1979,
+      "note": "Reformed account distinguishing the intermediate state from the final state."
+    },
+    {
+      "author": "John Calvin",
+      "title": "Psychopannychia",
+      "note": "Early Reformation argument that the soul does not sleep between death and judgment."
+    },
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Holistic account of the person from biblical studies and neuroscience."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "egalitarianism-vs-complementarianism/1-corinthians-14-33-36",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Women silent in the churches",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 14,
+      "verse_start": 33,
+      "verse_end": 36,
+      "reference": "1 Corinthians 14:33-36"
+    }
+  ],
+  "question": "Does the call for women to be silent address a specific disruption in Corinth, or state a general rule for order in the churches?",
+  "framing": "In plain terms, near the end of a chapter about orderly prophecy, Paul says women should be silent in the churches and ask questions at home. Earlier in the same letter women pray and prophesy. Readers must fit the two together, and they disagree about what kind of speech is restricted and whether the instruction is local or general. The verses also appear in a different position in some later manuscripts, which has prompted discussion, though they are broadly attested.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "The silence addresses a specific kind of disruptive speech, likely questioning during the weighing of prophecy, not all public ministry by women.",
+      "arguments": [
+        {
+          "claim": "Chapter 11 rules out a total ban.",
+          "detail": "The same letter regulates how women prophesy in the assembly. A universal silence rule would contradict that, so the restriction must have a narrower referent.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 16,
+              "reference": "1 Corinthians 11:2-16"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 33,
+              "verse_end": 36,
+              "reference": "1 Corinthians 14:33-36"
+            }
+          ]
+        },
+        {
+          "claim": "The immediate context is evaluating prophecy.",
+          "detail": "Verses 29-33 concern prophets speaking and others weighing what is said. The silence most plausibly targets disruptive interrogation in that setting, in a church already marked by disorder.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 33,
+              "verse_end": 36,
+              "reference": "1 Corinthians 14:33-36"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the general rule reply: appeals to practice in all the churches and to the law still need a referent that does not erase chapter 11, and a local disorder explains the sharp tone without making it a permanent office rule."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "The passage fits an ordered pattern: women may prophesy, but the authoritative weighing of prophecy and governing teaching belong to male elders, so the silence is specific in kind and general in principle.",
+      "arguments": [
+        {
+          "claim": "Harmonizing runs through role distinction.",
+          "detail": "Chapter 11 permits prophesying with signs of order intact. Chapter 14 restricts a different act, the authoritative evaluation of prophecy in the assembly. Both can stand without contradiction.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 16,
+              "reference": "1 Corinthians 11:2-16"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 33,
+              "verse_end": 36,
+              "reference": "1 Corinthians 14:33-36"
+            }
+          ]
+        },
+        {
+          "claim": "The wording reaches beyond one congregation.",
+          "detail": "Reference to the churches and to submission suggests more than a one-off Corinthian problem, and it aligns with the restriction in 1 Timothy 2.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 33,
+              "verse_end": 36,
+              "reference": "1 Corinthians 14:33-36"
+            },
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the local disruption reading: complementarians also limit the silence to a kind of speech. The disagreement is whether that limit leaves the elder office open to women or marks the boundary of it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "sigao",
+      "language": "Greek",
+      "original": "σιγάω",
+      "note": "To be silent or keep quiet. Used in this chapter also of tongue-speakers and prophets yielding the floor, which shapes how absolute the silence is taken to be."
+    },
+    {
+      "term": "hypotasso",
+      "language": "Greek",
+      "original": "ὑποτάσσω",
+      "note": "To submit or be subject. Its presence links the passage to wider debates about submission and order."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "Andreas J. Köstenberger and Thomas R. Schreiner, eds.",
+      "title": "Women in the Church: An Analysis and Application of 1 Timothy 2:9-15",
+      "year": 2016,
+      "note": "A major complementarian study of the central restriction passage."
+    },
+    {
+      "author": "Craig S. Keener",
+      "title": "Paul, Women and Wives: Marriage and Women's Ministry in the Letters of Paul",
+      "year": 1992,
+      "note": "An egalitarian study with close attention to cultural setting."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/1-corinthians-11-2-16",
+    "egalitarianism-vs-complementarianism/1-timothy-2-11-15"
+  ]
+}

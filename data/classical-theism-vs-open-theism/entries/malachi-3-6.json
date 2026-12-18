@@ -1,0 +1,161 @@
+{
+  "id": "classical-theism-vs-open-theism/malachi-3-6",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "I the Lord do not change",
+  "passages": [
+    {
+      "book": "MAL",
+      "book_slug": "malachi",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 6,
+      "reference": "Malachi 3:6"
+    }
+  ],
+  "question": "Does God's unchangeableness in Malachi 3:6 teach that God cannot change in knowledge or experience, or that he faithfully keeps covenant with his people?",
+  "framing": "In plain terms, God says he does not change, and therefore the descendants of Jacob are not destroyed. The verse grounds Israel's survival in God's constancy. Classical theists hear a statement about God's nature. Open theists hear covenant faithfulness, which a responsive God can display while genuinely relating to changing people.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "The verse states a truth about God himself, and covenant faithfulness flows from it. A God whose knowledge or inner states changed would introduce the variation the text excludes.",
+      "arguments": [
+        {
+          "claim": "The ground given is God's own constancy.",
+          "detail": "Israel survives because God does not change, not merely because he chooses for now to be faithful. The reliability rests on what God is.",
+          "references": [
+            {
+              "book": "MAL",
+              "book_slug": "malachi",
+              "chapter": 3,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Malachi 3:6"
+            },
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 1,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "James 1:17"
+            }
+          ]
+        },
+        {
+          "claim": "Immutability underwrites every promise.",
+          "detail": "Hebrews grounds confidence in God's unchangeable purpose and impossibility of lying. Open responsiveness, on this reading, weakens the ground by making God's knowledge and course revisable.",
+          "references": [
+            {
+              "book": "MAL",
+              "book_slug": "malachi",
+              "chapter": 3,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Malachi 3:6"
+            },
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Acts 2:23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the covenant reply: faithfulness that could in principle change is weaker than the text's claim. The verse does not say God has not changed his policy; it says he does not change."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "The verse proclaims covenant faithfulness. God does not change in character or commitment, which is exactly why a responsive God can be trusted while he grieves, relents, and answers prayer.",
+      "arguments": [
+        {
+          "claim": "The context is covenant preservation.",
+          "detail": "The therefore points to Jacob's descendants not being destroyed. The constancy in view is God's steadfast commitment to his people despite their sin.",
+          "references": [
+            {
+              "book": "MAL",
+              "book_slug": "malachi",
+              "chapter": 3,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Malachi 3:6"
+            }
+          ]
+        },
+        {
+          "claim": "Constancy of character allows responsiveness.",
+          "detail": "A faithful person responds differently to repentance and rebellion without changing character. Likewise God's unchanging love and holiness express themselves in changing dealings.",
+          "references": [
+            {
+              "book": "MAL",
+              "book_slug": "malachi",
+              "chapter": 3,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Malachi 3:6"
+            },
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 32,
+              "verse_start": 9,
+              "verse_end": 14,
+              "reference": "Exodus 32:9-14"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the nature reply: reading a metaphysical doctrine of no change in knowledge or experience into a covenant assurance goes beyond the verse. Character constancy is what the argument of the passage needs."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "shanah",
+      "language": "Hebrew",
+      "original": "שָׁנָה",
+      "note": "To change. Malachi 3:6 says God does not change, and the scope of that denial is the dispute."
+    },
+    {
+      "term": "kalah",
+      "language": "Hebrew",
+      "original": "כָּלָה",
+      "note": "To be destroyed or consumed. Israel is not destroyed because God does not change."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John Sanders",
+      "title": "The God Who Risks: A Theology of Divine Providence",
+      "year": 2007,
+      "note": "A major open theist account of providence and risk."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "James E. Dolezal",
+      "title": "All That Is in God: Evangelical Theology and the Challenge of Classical Christian Theism",
+      "year": 2017,
+      "note": "A modern defense of classical attributes such as simplicity and impassibility."
+    },
+    {
+      "author": "Thomas Aquinas",
+      "title": "Summa Theologiae, Part I, Questions 2-26",
+      "note": "The classic scholastic treatment of the divine attributes. Public domain in older translations."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/psalm-139-1-6",
+    "classical-theism-vs-open-theism/james-1-17"
+  ]
+}

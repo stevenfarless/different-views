@@ -1,0 +1,131 @@
+{
+  "id": "classical-theism-vs-open-theism",
+  "schema_version": "0.3.0",
+  "title": "Classical Theism vs. Open Theism",
+  "question": "Does God know the whole future, including every free choice, and remain unchanging in himself, or is the future partly open even to God, who responds to creatures as history unfolds?",
+  "description": "In plain terms: both views say God is the all-powerful, perfectly good Creator, that he knows everything that can be known, and that history is moving toward the end he has promised. They disagree about the future and about change. Classical theism says God knows the complete future, including free choices, that his nature and knowledge do not change, and that biblical language about God repenting or grieving describes his dealings with creatures in human terms. Open theism says future free choices are not yet settled facts, so even God does not know them as certainties, though he knows every possibility and everything he has determined to do, and that God genuinely responds, grieves, and adjusts his course in relationship with creatures. Two related pairs of terms matter. Immutability means God does not change. Impassibility means God is not acted upon or moved into new emotional states by creatures. They are related but distinct, and a reader can question one without the other. Likewise, timelessness means God exists without succession, outside time, while everlastingness means God exists at every moment through time. Classical theists hold both accounts of eternity, so classical theism should not be equated with timelessness alone. Classical theism has been the dominant teaching of the church through most of its history. Open theism is a modern minority position, and whether it falls within historic Christian orthodoxy is itself disputed. A mediating position, Molinism, is noted in the terminology but is not one of the two views in these entries.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Classical theism",
+      "plain": "The view that God knows the whole future, does not change in nature or knowledge, and is not moved into new states by creatures.",
+      "detail": "It is the historic mainstream account, associated with the early church, Augustine, Aquinas, and the Reformed confessions. Its defenders differ over divine eternity, as the next terms explain."
+    },
+    {
+      "term": "Open theism",
+      "also_called": "The openness of God",
+      "plain": "The view that the future is partly open, because future free choices are not yet settled, and that God genuinely responds to creatures in history.",
+      "detail": "Open theists affirm omniscience defined as knowing all that is knowable. The dispute is over whether future free acts are knowable, not over whether God knows perfectly."
+    },
+    {
+      "term": "Immutability and impassibility",
+      "plain": "Immutability: God does not change. Impassibility: God is not acted upon or emotionally changed by creatures.",
+      "detail": "Introduced together because they are often run together. Immutability concerns change in God. Impassibility concerns being affected from outside. Classical theism affirms both. Open theism questions both, though not always to the same degree."
+    },
+    {
+      "term": "Timelessness and everlastingness",
+      "also_called": "Eternity and omnitemporality",
+      "plain": "Timelessness: God exists without temporal succession, with all times present to him. Everlastingness: God exists at every moment of time and endures through it.",
+      "detail": "Both are held within classical theism, and both affirm exhaustive knowledge. They differ on God's relation to time, so refuting one does not refute the other."
+    },
+    {
+      "term": "Anthropomorphic and anthropopathic language",
+      "plain": "Anthropomorphic language describes God in human bodily terms, such as God's hand. Anthropopathic language describes God in human emotional terms, such as God repenting or grieving.",
+      "detail": "The pair matters because the debate turns on the second kind. Classical theists read repentance language as accommodation to human understanding. Open theists read much of it as genuine disclosure."
+    },
+    {
+      "term": "Molinism and middle knowledge",
+      "plain": "Molinism is a mediating view: before creating, God knows what every free creature would do in every possible circumstance. That is called middle knowledge.",
+      "detail": "It differs from classical simple foreknowledge, which knows what will happen, and from open theism, which denies future free acts are knowable. Both main views criticize it, for opposite reasons, and it is not a third view in these entries."
+    },
+    {
+      "term": "Accommodation",
+      "plain": "The idea that Scripture describes God in human terms suited to our understanding, without every description being a literal account of God's inner life.",
+      "detail": "Everyone in the debate accepts some accommodation, such as God having hands. They disagree about how far it extends, and whether it covers repentance, grief, and responsiveness."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Classical Theism vs. Open Theism",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "God is eternal, knows the complete future including free choices, does not change in nature or knowledge, and is not moved into new states by creatures. That unchangeableness is immutability, and not being acted upon is impassibility, two related but distinct claims. Classical theists differ over eternity: some hold God is timeless, without succession, and others hold he is everlasting, present at every moment. Biblical repentance and grief language is read as accommodation describing God's real dealings with creatures in human terms. This has been the dominant teaching through most of church history.",
+      "proponents": {
+        "historical": [
+          "Augustine of Hippo",
+          "Thomas Aquinas",
+          "Westminster Confession of Faith"
+        ],
+        "modern": [
+          "James E. Dolezal",
+          "Paul Helm",
+          "Bruce A. Ware"
+        ]
+      }
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "God knows all that is knowable with perfect accuracy, including the whole past and present, every possibility and probability, and everything he has determined to do. Future free choices are not yet settled facts, so they are not known as certainties even by God. God genuinely responds to prayer, grieves over evil, and can change his announced course when people repent or rebel. This is a modern minority position, and its standing relative to historic orthodoxy is disputed.",
+      "proponents": {
+        "historical": [],
+        "modern": [
+          "Clark H. Pinnock",
+          "Gregory A. Boyd",
+          "John Sanders",
+          "Richard Rice"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Clark H. Pinnock, Richard Rice, John Sanders, William Hasker, and David Basinger",
+      "title": "The Openness of God: A Biblical Challenge to the Traditional Understanding of God",
+      "year": 1994,
+      "note": "The landmark multi-author statement of open theism."
+    },
+    {
+      "author": "Gregory A. Boyd",
+      "title": "God of the Possible: A Biblical Introduction to the Open View of God",
+      "year": 2000,
+      "note": "A biblical introduction to the open view."
+    },
+    {
+      "author": "John Sanders",
+      "title": "The God Who Risks: A Theology of Divine Providence",
+      "year": 2007,
+      "note": "A major open theist account of providence and risk."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "James E. Dolezal",
+      "title": "All That Is in God: Evangelical Theology and the Challenge of Classical Christian Theism",
+      "year": 2017,
+      "note": "A modern defense of classical attributes such as simplicity and impassibility."
+    },
+    {
+      "author": "Paul Helm",
+      "title": "Eternal God: A Study of God without Time",
+      "year": 2010,
+      "note": "A defense of divine timelessness."
+    },
+    {
+      "author": "Thomas Aquinas",
+      "title": "Summa Theologiae, Part I, Questions 2-26",
+      "note": "The classic scholastic treatment of the divine attributes. Public domain in older translations."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "calvinism-vs-arminianism/hebrews-6-4-6",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Enlightened, tasted, and fallen away",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 6,
+      "verse_start": 4,
+      "verse_end": 6,
+      "reference": "Hebrews 6:4-6"
+    }
+  ],
+  "question": "Do the people described in Hebrews 6, who were enlightened and shared in the Holy Spirit and then fell away, show that genuine believers can finally apostatize?",
+  "framing": "Hebrews warns its readers against drifting and falling away, describing people who have been enlightened, tasted the heavenly gift, shared in the Holy Spirit, and tasted the goodness of God's word, and then fallen away, for whom renewal to repentance is impossible. Few passages are argued over more.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "The passage describes people with real spiritual experiences who were never regenerate, or functions as a warning by which God preserves the elect, who heed it and do not fall.",
+      "arguments": [
+        {
+          "claim": "Experience is not regeneration.",
+          "detail": "Enlightened, tasted, shared: the language describes proximity to the Spirit's work in the covenant community. Tasting is not eating, and the passage never says these people were born again, justified, or united to Christ.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 6,
+              "verse_start": 4,
+              "verse_end": 6,
+              "reference": "Hebrews 6:4-6"
+            }
+          ]
+        },
+        {
+          "claim": "Warnings are means of preservation.",
+          "detail": "Following John Owen's line, the warning is real and the danger addressed is real, but the elect respond by clinging to Christ, so the condition is never fulfilled in them. The author immediately adds confidence about his readers' better things that belong to salvation.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 6,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Hebrews 6:9"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 27,
+              "verse_end": 29,
+              "reference": "John 10:27-29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the genuine-experience argument: Scripture itself distinguishes temporary, fruitless response from saving faith, as in the parable of the sower, where some receive the word with joy and fall away in testing. Hebrews 6 fits that category without requiring regenerate people to be lost."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "The description matches genuine Christian experience at every point. The warning addresses real believers about a real possibility of final falling away.",
+      "arguments": [
+        {
+          "claim": "The markers are those of conversion.",
+          "detail": "Enlightened, tasted the heavenly gift, shared in the Holy Spirit, tasted the goodness of the word and the powers of the age to come. Reading all of that as simulation requires treating every marker of Christian experience as counterfeit.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 6,
+              "verse_start": 4,
+              "verse_end": 5,
+              "reference": "Hebrews 6:4-5"
+            }
+          ]
+        },
+        {
+          "claim": "A warning to the non-regenerate warns no one.",
+          "detail": "The letter addresses its readers as brothers who must take care lest any fall away. If genuine believers cannot fall, the warning provides no warning for the very people it addresses, and its pastoral function collapses.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 3,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "Hebrews 3:12"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 6,
+              "verse_start": 4,
+              "verse_end": 6,
+              "reference": "Hebrews 6:4-6"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 10,
+              "verse_start": 26,
+              "verse_end": 31,
+              "reference": "Hebrews 10:26-31"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the means-of-preservation reading: Arminians agree God preserves through warnings. They argue a warning preserves precisely because the danger is genuine, as a sign at a cliff edge works because falling is possible. A danger that cannot materialize for the addressed audience is a different kind of speech."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "parapipto",
+      "language": "Greek",
+      "original": "παραπίπτω",
+      "note": "To fall away. Used in verse 6 for those who have fallen away after the experiences described."
+    }
+  ],
+  "sources": [
+    {
+      "author": "I. Howard Marshall",
+      "title": "Kept by the Power of God: A Study of Perseverance and Falling Away",
+      "year": 1969,
+      "note": "Exegetical case that genuine apostasy is possible."
+    },
+    {
+      "author": "John Calvin",
+      "title": "Institutes of the Christian Religion",
+      "year": 1559,
+      "note": "Primary systematic source for the Reformed doctrine of election."
+    },
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/john-10-27-29",
+    "calvinism-vs-arminianism/philippians-2-12-13"
+  ]
+}

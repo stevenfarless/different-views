@@ -1,0 +1,134 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/1-thessalonians-4-13-18",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "The dead in Christ will rise first",
+  "passages": [
+    {
+      "book": "1TH",
+      "book_slug": "1-thessalonians",
+      "chapter": 4,
+      "verse_start": 13,
+      "verse_end": 18,
+      "reference": "1 Thessalonians 4:13-18"
+    }
+  ],
+  "question": "Does Paul's comfort to the bereaved presuppose the dead are already with Christ, or that they sleep until he raises them?",
+  "framing": "The Thessalonians grieve for believers who have died, apparently fearing they will miss Christ's coming. Paul answers with a sequence: the Lord descends, the dead in Christ rise first, then the living are caught up together with them. Verse 14, God will bring with Jesus those who have fallen asleep, is read in opposite directions.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "God brings the sleeping dead with Jesus when he comes, which fits their already being with him before they receive resurrection bodies.",
+      "arguments": [
+        {
+          "claim": "Bring with Jesus suggests they are with him already.",
+          "detail": "Those who have fallen asleep are brought with Christ at his coming, and then their bodies rise. The sequence fits spirits with Christ first, reunion with raised bodies second.",
+          "references": [
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 4,
+              "verse_start": 14,
+              "verse_end": 16,
+              "reference": "1 Thessalonians 4:14-16"
+            }
+          ]
+        },
+        {
+          "claim": "Sleep describes the body's rest, not the person's absence.",
+          "detail": "Paul calls them asleep to comfort, as Jesus did with Lazarus. The metaphor marks death as temporary for people who will wake, without denying their present fellowship with Christ.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 11,
+              "verse_end": 14,
+              "reference": "John 11:11-14"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 24,
+              "reference": "Philippians 1:21-24"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the argument from Paul's silence about present fellowship: his topic is whether the dead will miss the coming, so he answers that question. Silence about the interval in a passage about the return is not denial of consciousness during it."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "Paul comforts the bereaved entirely with future resurrection. The dead sleep, Christ descends, the dead rise, and only then is the whole church together with the Lord.",
+      "arguments": [
+        {
+          "claim": "The comfort offered is resurrection, not present bliss.",
+          "detail": "If the dead were already consciously enjoying Christ, that would be the natural comfort to give grieving people. Paul instead points only to the descent, the trumpet, and the rising.",
+          "references": [
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 4,
+              "verse_start": 13,
+              "verse_end": 18,
+              "reference": "1 Thessalonians 4:13-18"
+            }
+          ]
+        },
+        {
+          "claim": "Bring with Jesus can mean bring by resurrection.",
+          "detail": "God will bring those who sleep in Jesus with him in the sense that he raises and presents them at the coming. The next verses explain the mechanism as resurrection, not as spirits traveling down.",
+          "references": [
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 4,
+              "verse_start": 14,
+              "verse_end": 16,
+              "reference": "1 Thessalonians 4:14-16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the already-with-him reading of verse 14: the verse says God will bring them with Jesus, future tense, in a passage whose every other verb of comfort is also future. Reading present fellowship into it assumes what the passage is being used to prove."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "koimao",
+      "language": "Greek",
+      "original": "κοιμάω",
+      "note": "To sleep, and by extension to die. Paul uses it repeatedly for deceased believers in this passage."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "Anthony A. Hoekema",
+      "title": "The Bible and the Future",
+      "year": 1979,
+      "note": "Reformed account distinguishing the intermediate state from the final state."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/daniel-12-2",
+    "conscious-intermediate-state-vs-soul-sleep/2-corinthians-5-6-8"
+  ]
+}

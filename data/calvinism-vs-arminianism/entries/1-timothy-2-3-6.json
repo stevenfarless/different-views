@@ -1,0 +1,141 @@
+{
+  "id": "calvinism-vs-arminianism/1-timothy-2-3-6",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "God desires all people to be saved",
+  "passages": [
+    {
+      "book": "1TI",
+      "book_slug": "1-timothy",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 6,
+      "reference": "1 Timothy 2:3-6"
+    }
+  ],
+  "question": "When Paul says God desires all people to be saved and Christ gave himself as a ransom for all, does all mean every individual or all kinds of people?",
+  "framing": "Paul urges prayer for all people, including kings and those in authority, because God desires all to be saved and Christ is the one mediator who gave himself as a ransom for all. The referent of all, in a passage that names classes of people, is the crux.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "In context, all means all kinds of people, including rulers the church might exclude. God's saving purpose toward his elect from every class is what the passage teaches.",
+      "arguments": [
+        {
+          "claim": "The context names classes.",
+          "detail": "Prayers for all people, for kings and all who are in high positions. The concern is that no class, not even persecuting rulers, is outside the scope of prayer and the gospel offer, which is all kinds rather than each individual.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "1 Timothy 2:1-4"
+            }
+          ]
+        },
+        {
+          "claim": "A desire that always fails needs explanation.",
+          "detail": "If God desires every individual's salvation in the same sense in which he elects, and most are not saved, his desire is routinely frustrated. Calvinists distinguish God's revealed approval of repentance from his decreed purpose, which never fails.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 4,
+              "verse_end": 4,
+              "reference": "1 Timothy 2:4"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 11,
+              "verse_end": 16,
+              "reference": "Romans 9:11-16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plain reading: all is used in Scripture for all kinds without exception of class, as when all Jerusalem goes out to John the Baptist. Context, not the word alone, decides, and this context is about classes of people."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "God desires all people to be saved, and Christ gave himself as a ransom for all. The passage gives no signal that all is restricted to the elect or to kinds.",
+      "arguments": [
+        {
+          "claim": "The parallel alls stand or fall together.",
+          "detail": "Prayer for all, God desires all to be saved, ransom for all. Restricting the second and third while praying for literally all people, including specific kings, breaks the passage's own logic.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "1 Timothy 2:1-6"
+            }
+          ]
+        },
+        {
+          "claim": "The one mediator argument is universal in scope.",
+          "detail": "There is one God and one mediator between God and men. The oneness of God over all humanity grounds a provision for all humanity, which is why the gospel is offered sincerely to everyone.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "1 Timothy 2:5-6"
+            },
+            {
+              "book": "EZK",
+              "book_slug": "ezekiel",
+              "chapter": 18,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Ezekiel 18:23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the frustrated-desire objection: Arminians answer that God sovereignly chose to save through genuine human response, so his universal desire and the reality of refusal coexist by his own design. A desire God chooses not to force is not a failure of his power."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "thelo",
+      "language": "Greek",
+      "original": "θέλω",
+      "note": "To will, wish, or desire. Used in verse 4 for God desiring all people to be saved."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    },
+    {
+      "author": "John Calvin",
+      "title": "Institutes of the Christian Religion",
+      "year": 1559,
+      "note": "Primary systematic source for the Reformed doctrine of election."
+    },
+    {
+      "author": "James Arminius",
+      "title": "The Works of James Arminius",
+      "note": "Primary source for Arminian theology on election and grace."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/john-6-37-45",
+    "calvinism-vs-arminianism/2-peter-3-9"
+  ]
+}

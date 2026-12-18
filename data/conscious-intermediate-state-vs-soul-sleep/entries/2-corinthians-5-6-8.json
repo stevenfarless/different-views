@@ -1,0 +1,143 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/2-corinthians-5-6-8",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "Away from the body and at home with the Lord",
+  "passages": [
+    {
+      "book": "2CO",
+      "book_slug": "2-corinthians",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 8,
+      "reference": "2 Corinthians 5:6-8"
+    }
+  ],
+  "question": "Does Paul expect a conscious interval away from the body with the Lord, or does he compress death and resurrection into one outcome?",
+  "framing": "Paul groans for the resurrection body and does not want to be found naked, yet says he would prefer to be away from the body and at home with the Lord. The tension between dreading nakedness and preferring departure is where both readings do their work.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "Paul distinguishes three conditions: mortal embodiment, temporary disembodiment with the Lord, and resurrection embodiment. The middle one is conscious and preferable to present life.",
+      "arguments": [
+        {
+          "claim": "Away from the body is paired with at home with the Lord.",
+          "detail": "The contrast is explicit. Being at home in the body means absence from the Lord in the relevant sense, and being away from the body means presence with him, experienced by Paul himself.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        },
+        {
+          "claim": "Nakedness being incomplete fits an intermediate state.",
+          "detail": "Paul does not desire disembodiment as a final condition, which is why resurrection remains necessary. A real but incomplete conscious interval explains both the groaning and the preference.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 2,
+              "verse_end": 4,
+              "reference": "2 Corinthians 5:2-4"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the compression reading: Paul had the vocabulary to mention resurrection here and instead contrasts bodily presence and absence. Reading the verse as resurrection language requires supplying the very event Paul leaves out."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "Paul's controlling desire is to be clothed with resurrection life, not found naked. At home with the Lord describes the outcome death leads to, reached at resurrection.",
+      "arguments": [
+        {
+          "claim": "The passage's longing is for clothing, not departure.",
+          "detail": "We groan, longing to be clothed with our heavenly dwelling, so that mortality is swallowed by life. The building from God is the resurrection body, and nakedness is what Paul hopes to avoid entirely.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "2 Corinthians 5:1-4"
+            }
+          ]
+        },
+        {
+          "claim": "Death and its outcome can be stated together.",
+          "detail": "An unconscious person experiences no interval, so death followed by awakened presence with the Lord is, from the believer's perspective, one unbroken transition. Paul can name the destination without mapping the interval.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:8"
+            },
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 4,
+              "verse_start": 13,
+              "verse_end": 18,
+              "reference": "1 Thessalonians 4:13-18"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the three-conditions reading: it requires Paul to prefer a state he has just called nakedness he does not want. Soul sleep reads the preference as preferring the whole outcome, death-and-resurrection, over continued mortal suffering."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "skenos",
+      "language": "Greek",
+      "original": "σκῆνος",
+      "note": "Tent. Paul calls the present body an earthly tent and the resurrection body a building from God."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "Anthony A. Hoekema",
+      "title": "The Bible and the Future",
+      "year": 1979,
+      "note": "Reformed account distinguishing the intermediate state from the final state."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/philippians-1-21-24",
+    "conscious-intermediate-state-vs-soul-sleep/1-thessalonians-4-13-18",
+    "monism-vs-dualism/2-corinthians-5-6-8"
+  ]
+}

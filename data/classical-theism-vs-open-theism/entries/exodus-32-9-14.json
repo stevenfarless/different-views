@@ -1,0 +1,154 @@
+{
+  "id": "classical-theism-vs-open-theism/exodus-32-9-14",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "Moses intercedes and God relents",
+  "passages": [
+    {
+      "book": "EXO",
+      "book_slug": "exodus",
+      "chapter": 32,
+      "verse_start": 9,
+      "verse_end": 14,
+      "reference": "Exodus 32:9-14"
+    }
+  ],
+  "question": "When Moses intercedes and God relents from destroying Israel, did prayer change God's course, or did God eternally ordain both the prayer and the outcome?",
+  "framing": "In plain terms, after the golden calf God tells Moses to stand aside so wrath can consume Israel. Moses pleads God's promises and reputation, and the text says God relented from the disaster he had threatened. The passage is a test case for prayer: whether intercession genuinely affects what God does.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "God eternally ordained Moses' intercession as the means by which Israel was spared. The relenting describes the change in Israel's situation, not a change in God's knowledge or purpose.",
+      "arguments": [
+        {
+          "claim": "Prayer is a real means within God's purpose.",
+          "detail": "Classical theism does not make prayer pointless. God ordains ends through means, and Moses' plea is the appointed means here, genuinely necessary in the order God chose.",
+          "references": [
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 32,
+              "verse_start": 9,
+              "verse_end": 14,
+              "reference": "Exodus 32:9-14"
+            }
+          ]
+        },
+        {
+          "claim": "The threat was conditional in form.",
+          "detail": "Warnings of judgment often carry an implied unless, as Jeremiah 18 states openly. Relenting after intercession fits a settled policy of mercy toward repentance and mediation.",
+          "references": [
+            {
+              "book": "JER",
+              "book_slug": "jeremiah",
+              "chapter": 18,
+              "verse_start": 7,
+              "verse_end": 10,
+              "reference": "Jeremiah 18:7-10"
+            },
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 32,
+              "verse_start": 9,
+              "verse_end": 14,
+              "reference": "Exodus 32:9-14"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the charge that this makes prayer a script: a means can be both ordained and genuinely efficacious, as food really nourishes though God ordains the harvest. The outcome really depended on Moses praying."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "Moses' prayer made a real difference to what God did. God announced destruction, heard intercession, and changed course, which is what genuine responsiveness looks like.",
+      "arguments": [
+        {
+          "claim": "The narrative sequence is cause and effect.",
+          "detail": "Threat, intercession, relenting. The text presents the prayer as the reason disaster did not fall, and open theism takes that presentation at face value.",
+          "references": [
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 32,
+              "verse_start": 9,
+              "verse_end": 14,
+              "reference": "Exodus 32:9-14"
+            }
+          ]
+        },
+        {
+          "claim": "God invites the intercession he responds to.",
+          "detail": "Telling Moses to stand aside implies Moses could refuse to stand aside, and his arguments from promise and reputation are treated as reasons God acts on.",
+          "references": [
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 32,
+              "verse_start": 9,
+              "verse_end": 14,
+              "reference": "Exodus 32:9-14"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 6,
+              "verse_start": 5,
+              "verse_end": 7,
+              "reference": "Genesis 6:5-7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the ordained-means reply: if the prayer, the threat, and the relenting were all fixed from eternity, God was not moved by Moses in any ordinary sense. Open theism preserves the plain meaning of intercession by letting God's response be real."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "nacham",
+      "language": "Hebrew",
+      "original": "נָחַם",
+      "note": "To relent or regret. Exodus 32:14 uses it for God relenting from threatened disaster after Moses' plea."
+    },
+    {
+      "term": "charon aph",
+      "language": "Hebrew",
+      "original": "חֲרוֹן אַף",
+      "note": "Burning anger, literally heat of nose. Wrath language like this is part of the anthropopathic vocabulary the two views read differently."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Clark H. Pinnock, Richard Rice, John Sanders, William Hasker, and David Basinger",
+      "title": "The Openness of God: A Biblical Challenge to the Traditional Understanding of God",
+      "year": 1994,
+      "note": "The landmark multi-author statement of open theism."
+    },
+    {
+      "author": "John Sanders",
+      "title": "The God Who Risks: A Theology of Divine Providence",
+      "year": 2007,
+      "note": "A major open theist account of providence and risk."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "Paul Helm",
+      "title": "Eternal God: A Study of God without Time",
+      "year": 2010,
+      "note": "A defense of divine timelessness."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/genesis-6-5-7",
+    "classical-theism-vs-open-theism/1-samuel-15-10-29"
+  ]
+}

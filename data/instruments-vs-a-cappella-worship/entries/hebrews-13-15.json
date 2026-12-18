@@ -1,0 +1,162 @@
+{
+  "id": "instruments-vs-a-cappella-worship/hebrews-13-15",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "A sacrifice of praise",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 13,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Hebrews 13:15"
+    }
+  ],
+  "question": "Does Hebrews' call to offer a sacrifice of praise, the fruit of lips, define new-covenant worship as vocal and spiritual in place of temple forms including instruments?",
+  "framing": "In plain terms, Hebrews reframes sacrifice for the new covenant: through Jesus, believers continually offer praise, described as the fruit of lips confessing his name. A cappella advocates connect this with the end of temple worship. Instrumental advocates reply that lips and praise describe the offering, not a ban on accompaniment.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "The verse contrasts Christian praise with animal sacrifice. It does not address musical accompaniment, and praise from the lips can be accompanied without ceasing to be the congregation's offering.",
+      "arguments": [
+        {
+          "claim": "The contrast is with sacrifices, not instruments.",
+          "detail": "Hebrews argues that Christ's offering ends the sacrificial system. Instruments are never named among the things set aside, so the verse cannot carry a prohibition by itself.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 13,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 13:15"
+            }
+          ]
+        },
+        {
+          "claim": "Accompanied singing is still fruit of lips.",
+          "detail": "The offering is the congregation's confession and praise. Support from instruments does not replace the lips that offer it.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 13,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 13:15"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the temple-order reply: Hebrews ends priesthood and sacrifice explicitly. Extending that ending to accompaniment requires the further step of proving instruments were ceremonial in the same sense."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "Hebrews shows the shape of new-covenant worship after the temple: spiritual sacrifices, praise from lips, doing good and sharing. Temple music belongs to the order that has given way.",
+      "arguments": [
+        {
+          "claim": "Worship is redefined around Christ and the congregation.",
+          "detail": "Priestly language is applied to Christ and to believers offering praise and good works, not to a Levitical choir. The temple's appointed music has no counterpart in this picture.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 13,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 13:15"
+            },
+            {
+              "book": "2CH",
+              "book_slug": "2-chronicles",
+              "chapter": 29,
+              "verse_start": 25,
+              "verse_end": 28,
+              "reference": "2 Chronicles 29:25-28"
+            }
+          ]
+        },
+        {
+          "claim": "Fruit of lips specifies the instrument.",
+          "detail": "The praise offered is verbal confession. Read with the New Testament's vocal pattern, that specification supports voices as the appointed means of sung praise.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 13,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 13:15"
+            },
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the silence reply: the argument is cumulative. Hebrews supplies the covenant transition, the singing texts supply the vocal pattern, and the regulative principle supplies the rule that unappointed additions need warrant."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "thysia",
+      "language": "Greek",
+      "original": "θυσία",
+      "note": "Sacrifice. Hebrews 13:15 calls praise a sacrifice, transferring temple language to the congregation's confession."
+    },
+    {
+      "term": "cheilos",
+      "language": "Greek",
+      "original": "χεῖλος",
+      "note": "Lip. The fruit of lips phrase centers verbal praise, which the two views weigh differently."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "Ashby L. Camp",
+      "title": "Beyond the Argument from Silence: A Covenantal View of A Cappella Worship",
+      "year": 2006,
+      "note": "Develops the covenantal argument linking temple instruments to the old-covenant order."
+    },
+    {
+      "author": "James W. McKinnon",
+      "title": "The Temple, the Church Fathers and Early Western Chant",
+      "year": 1998,
+      "note": "Historical study emphasizing the vocal character of early Western worship."
+    },
+    {
+      "author": "Second London Baptist Confession of Faith",
+      "title": "Chapter 22, Of Religious Worship and the Sabbath Day",
+      "year": 1689,
+      "note": "Baptist confessional statement that acceptable worship is limited by God's revealed will."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/revelation-5-8-10",
+    "instruments-vs-a-cappella-worship/psalm-150-1-6"
+  ]
+}

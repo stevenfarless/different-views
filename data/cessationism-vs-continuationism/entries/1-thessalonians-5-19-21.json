@@ -1,0 +1,150 @@
+{
+  "id": "cessationism-vs-continuationism/1-thessalonians-5-19-21",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "Do not quench the Spirit, test everything",
+  "passages": [
+    {
+      "book": "1TH",
+      "book_slug": "1-thessalonians",
+      "chapter": 5,
+      "verse_start": 19,
+      "verse_end": 21,
+      "reference": "1 Thessalonians 5:19-21"
+    }
+  ],
+  "question": "Do the commands not to quench the Spirit, not to despise prophecies, and to test everything presuppose ongoing prophecy in the church?",
+  "framing": "Paul closes 1 Thessalonians with rapid-fire commands: do not quench the Spirit, do not despise prophecies, test everything, hold fast what is good. The passage is the classic text for how prophetic claims should be handled, and both sides claim its testing command.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "The commands governed a church where prophecy was present. Today testing everything means measuring claims against the completed apostolic deposit, which is the church's controlling standard.",
+      "arguments": [
+        {
+          "claim": "Testing requires a fixed norm.",
+          "detail": "Congregations weigh prophetic speech against apostolic teaching. With the apostolic office ended, the completed deposit is that norm, and a claim contradicting it is rejected while one restating it adds nothing Scripture does not already supply.",
+          "references": [
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 5,
+              "verse_start": 19,
+              "verse_end": 21,
+              "reference": "1 Thessalonians 5:19-21"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "1 Corinthians 14:29"
+            }
+          ]
+        },
+        {
+          "claim": "Fallible prophecy faces a dilemma.",
+          "detail": "If a prophetic word can be wrong, it cannot bind the conscience as God's word. If it is true but adds nothing to Scripture, it is application, which needs no revelatory gift. Scripture tests prophecy by fulfillment and agreement with the gospel.",
+          "references": [
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 18,
+              "verse_start": 21,
+              "verse_end": 22,
+              "reference": "Deuteronomy 18:21-22"
+            },
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 4,
+              "verse_start": 1,
+              "verse_end": 3,
+              "reference": "1 John 4:1-3"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the presupposition argument: commands about handling prophecy while it operated do not prove it operates now, just as commands about handling other temporary arrangements bound their recipients. The testing command remains fully applicable to every spiritual claim today."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "Paul commands the church not to despise prophecies but to test them, which presupposes prophecies to test. Congregational prophecy is weighed precisely because it operates below Scripture's authority.",
+      "arguments": [
+        {
+          "claim": "Do not despise prophecies assumes prophecies occur.",
+          "detail": "The paired commands, do not quench the Spirit and do not despise prophecies, address a standing temptation to suppress the gift. Testing is the alternative to both suppression and gullibility.",
+          "references": [
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 5,
+              "verse_start": 19,
+              "verse_end": 21,
+              "reference": "1 Thessalonians 5:19-21"
+            }
+          ]
+        },
+        {
+          "claim": "Weighing marks a lower-authority gift.",
+          "detail": "Let the others weigh what is said, Paul tells Corinth. Prophecy subject to evaluation and correction does not compete with canonical Scripture, so its continuation does not threaten the canon's sufficiency.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "1 Corinthians 14:29"
+            },
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 5,
+              "verse_start": 21,
+              "verse_end": 21,
+              "reference": "1 Thessalonians 5:21"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the dilemma: continuationists answer that edification, exhortation, and consolation are the gift's stated purposes, and a weighed, fallible word can serve them without binding the conscience as Scripture does. The New Testament itself commands this middle way of neither despising nor swallowing prophecies."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "sbennymi",
+      "language": "Greek",
+      "original": "σβέννυμι",
+      "note": "To quench or extinguish. Do not quench the Spirit in verse 19."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Wayne A. Grudem",
+      "title": "The Gift of Prophecy in the New Testament and Today",
+      "year": 2000,
+      "note": "Continuationist case that congregational prophecy continues at lower authority than Scripture."
+    },
+    {
+      "author": "Richard B. Gaffin Jr.",
+      "title": "Perspectives on Pentecost: New Testament Teaching on the Gifts of the Holy Spirit",
+      "year": 1979,
+      "note": "Reformed cessationist account of the gifts and redemptive history."
+    },
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/1-corinthians-14-1-5",
+    "cessationism-vs-continuationism/1-corinthians-13-8-12"
+  ]
+}

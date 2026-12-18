@@ -1,0 +1,143 @@
+{
+  "id": "calvinism-vs-arminianism/romans-9-6-23",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Jacob I loved, but Esau I hated",
+  "passages": [
+    {
+      "book": "ROM",
+      "book_slug": "romans",
+      "chapter": 9,
+      "verse_start": 6,
+      "verse_end": 23,
+      "reference": "Romans 9:6-23"
+    }
+  ],
+  "question": "Is Romans 9 about God's unconditional election of individuals to salvation, or about his freedom in assigning covenant roles to peoples?",
+  "framing": "Paul is answering whether God's word to Israel has failed, given that many Israelites have not believed. He appeals to Isaac over Ishmael, Jacob over Esau before either had done good or bad, Moses, Pharaoh, and the potter and the clay. This is the most contested chapter in the debate.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "Paul grounds election in God's purpose alone, before birth and apart from works, and answers the charge of injustice by asserting God's freedom to have mercy on whom he wills.",
+      "arguments": [
+        {
+          "claim": "Election precedes anything in the person.",
+          "detail": "Before the twins were born or had done anything good or bad, God's purpose of election stood, not by works but by him who calls. Verse 16 sums up: it depends not on human will or exertion, but on God who has mercy.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 11,
+              "verse_end": 16,
+              "reference": "Romans 9:11-16"
+            }
+          ]
+        },
+        {
+          "claim": "Paul anticipates the moral objection.",
+          "detail": "What shall we say, is there injustice on God's part? The objection only arises if Paul is teaching unconditional individual election, and his answer is not to soften it but to assert the potter's right over the clay.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 14,
+              "verse_end": 21,
+              "reference": "Romans 9:14-21"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the corporate reading: Jacob and Esau are individuals before they are nations, Paul stresses the timing before birth precisely to exclude human factors, and the vessels of wrath and mercy in verses 22 and 23 concern final destinies, destruction and glory, not merely historical roles."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "Paul defends God's freedom to constitute his covenant people as he wills, including Gentiles without the law. Jacob and Esau represent nations, and Pharaoh a historical role.",
+      "arguments": [
+        {
+          "claim": "The quoted texts concern nations.",
+          "detail": "The older will serve the younger cites Genesis 25:23, which says explicitly, two nations are in your womb. Esau never personally served Jacob, but Edom served Israel, which fits national election to covenant role.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "Romans 9:12"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 25,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Genesis 25:23"
+            }
+          ]
+        },
+        {
+          "claim": "Paul's question is about Israel and the Gentiles.",
+          "detail": "Has God's word failed, given Israel's unbelief and Gentile inclusion? God's freedom to assign covenant roles and to harden Pharaoh as an instrument in the Exodus is the prerogative Paul needs. Individual predestination to heaven or hell is not required for his argument.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Romans 9:6"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 17,
+              "verse_end": 18,
+              "reference": "Romans 9:17-18"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the injustice objection: it also arises on the corporate reading, since God's bypassing ethnic Israel and including Gentiles struck Paul's contemporaries as unjust. The potter image in Jeremiah 18, its source, explicitly concerns nations that can repent and be reshaped, which fits conditional dealing with peoples."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ekloge",
+      "language": "Greek",
+      "original": "ἐκλογή",
+      "note": "Election or choosing. Paul speaks of God's purpose of election in verse 11."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John Piper",
+      "title": "The Justification of God: An Exegetical and Theological Study of Romans 9:1-23",
+      "year": 1993,
+      "note": "Exegetical defense of unconditional individual election in Romans 9."
+    },
+    {
+      "author": "William W. Klein",
+      "title": "The New Chosen People: A Corporate View of Election",
+      "year": 1990,
+      "note": "Exegetical case for corporate election in the Pauline epistles."
+    },
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/romans-8-28-30",
+    "calvinism-vs-arminianism/ephesians-1-3-14",
+    "calvinism-vs-arminianism/2-peter-3-9"
+  ]
+}

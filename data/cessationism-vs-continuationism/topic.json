@@ -1,0 +1,126 @@
+{
+  "id": "cessationism-vs-continuationism",
+  "schema_version": "0.3.0",
+  "title": "Cessationism vs. Continuationism: Do the Miraculous Gifts Continue?",
+  "question": "Did the miraculous gifts of tongues, prophecy, healing, and miracles cease with the apostolic age, or does the Spirit still distribute them to the church today?",
+  "description": "In plain terms: should Christians today expect the Spirit to give gifts like prophecy, tongues, and healing as in the New Testament, or were those gifts given for the founding of the church and then withdrawn? Both views affirm Scripture's authority, the Spirit's present work in regeneration and sanctification, that the gifts were real in the New Testament, and that church practice needs biblical warrant rather than experience alone. They disagree about duration. Cessationism says the miraculous or sign gifts confirmed the apostolic message and laid the church's foundation, and ceased at or near the close of the apostolic age when that purpose was fulfilled. Continuationism says no text imposes an end date before Christ's return, so the Spirit still distributes all the gifts as he wills. The debate is not about whether God can heal or act miraculously today, which both sides can affirm, but about whether the specific gifts described in 1 Corinthians 12 continue as the Spirit's regular distribution to the church.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Cessationism",
+      "plain": "The belief that the miraculous gifts, such as tongues, prophecy, healing, and miracles, ceased at or near the end of the apostolic age.",
+      "detail": "Cessationists differ among themselves. Some identify the perfect in 1 Corinthians 13 with the completed canon. Others agree that passage points to Christ's return and argue from the gifts' purpose and the apostolic foundation instead. The shared claim is the end date, not one single argument for it."
+    },
+    {
+      "term": "Continuationism",
+      "plain": "The belief that all the spiritual gifts listed in the New Testament remain available to the church today, distributed by the Spirit as he wills.",
+      "detail": "Continuationists range from Pentecostal and charismatic churches, where the gifts are expected regularly, to cautious continuationists who affirm the gifts in principle while testing claims strictly."
+    },
+    {
+      "term": "Sign gifts",
+      "also_called": "Miraculous gifts",
+      "plain": "Gifts such as tongues, prophecy, healing, and miracles, which served as signs confirming God's message and messengers.",
+      "detail": "Sign gifts and miraculous gifts are used for roughly the same group. The debate concerns these gifts in particular. Both sides affirm that gifts like teaching, serving, and mercy continue."
+    },
+    {
+      "term": "Apostle",
+      "plain": "In its narrow sense, one of the Twelve or Paul, eyewitnesses commissioned by the risen Christ. In a broader sense, a sent one or missionary church planter.",
+      "detail": "Both sides agree the narrow, foundational apostolic office has ended. They disagree about whether the gifts tied to that office ended with it, and about how the broader use of the word applies today."
+    },
+    {
+      "term": "Prophecy",
+      "plain": "Spirit-prompted speech that edifies, exhorts, and consoles the church, as Paul describes it in 1 Corinthians 14.",
+      "detail": "Whether New Testament congregational prophecy is the same category as Old Testament canonical prophecy, carrying the same authority, or a lower-authority gift subject to weighing, is one of the central disputes. The two must not be assumed identical or assumed different without argument."
+    },
+    {
+      "term": "The perfect",
+      "plain": "Paul's phrase in 1 Corinthians 13:10 for what comes and ends the partial gifts of prophecy, tongues, and knowledge.",
+      "detail": "Continuationists and many cessationists read it as Christ's return, when believers see face to face. Some cessationists read it as the completed canon or the mature church. Which reading is right does not by itself settle the whole debate."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Cessationism vs. Continuationism",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "The miraculous gifts confirmed the apostolic message and authenticated the apostles while the church's foundation was being laid. That purpose fulfilled, the sign gifts ceased at or near the close of the apostolic age, and the completed Scripture is the church's sufficient norm. This claim is called cessationism. It is held strongly in Reformed and dispensational traditions, though it is not the majority position in global Christianity today, where Pentecostal and charismatic churches are large and growing.",
+      "proponents": {
+        "historical": [
+          "B. B. Warfield",
+          "Westminster Confession of Faith"
+        ],
+        "modern": [
+          "Richard B. Gaffin Jr.",
+          "Thomas R. Edgar",
+          "John MacArthur"
+        ]
+      }
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "No biblical text imposes an end date on the gifts before Christ's return, so the Spirit still distributes tongues, prophecy, healing, and the other gifts as he wills, for the church's edification and witness. This claim is called continuationism. It is the position of Pentecostal and charismatic churches worldwide and of many evangelicals outside them, who differ over how regularly the gifts should be expected and how claims should be tested.",
+      "proponents": {
+        "historical": [
+          "Irenaeus (tentatively)"
+        ],
+        "modern": [
+          "Wayne A. Grudem",
+          "Sam Storms",
+          "Jack Deere"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "B. B. Warfield",
+      "title": "Counterfeit Miracles",
+      "year": 1918,
+      "note": "Classical cessationist argument from the purpose of miracles."
+    },
+    {
+      "author": "Richard B. Gaffin Jr.",
+      "title": "Perspectives on Pentecost: New Testament Teaching on the Gifts of the Holy Spirit",
+      "year": 1979,
+      "note": "Reformed cessationist account of the gifts and redemptive history."
+    },
+    {
+      "author": "Thomas R. Edgar",
+      "title": "Satisfied by the Promise of the Spirit: Affirming the Fullness of God's Provision for Spiritual Living",
+      "year": 1996,
+      "note": "Cessationist treatment of the sign gifts."
+    },
+    {
+      "author": "Wayne A. Grudem",
+      "title": "The Gift of Prophecy in the New Testament and Today",
+      "year": 2000,
+      "note": "Continuationist case that congregational prophecy continues at lower authority than Scripture."
+    },
+    {
+      "author": "Sam Storms",
+      "title": "Practicing the Power: Welcoming the Gifts of the Holy Spirit in Your Life",
+      "year": 2017,
+      "note": "Continuationist guide to the gifts in church life."
+    },
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    },
+    {
+      "author": "Jack Deere",
+      "title": "Surprised by the Power of the Spirit",
+      "year": 1993,
+      "note": "Continuationist argument that miraculous gifts continue today."
+    }
+  ]
+}

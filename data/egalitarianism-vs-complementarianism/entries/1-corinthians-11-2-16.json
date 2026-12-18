@@ -1,0 +1,154 @@
+{
+  "id": "egalitarianism-vs-complementarianism/1-corinthians-11-2-16",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Head, covering, and women praying and prophesying",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 11,
+      "verse_start": 2,
+      "verse_end": 16,
+      "reference": "1 Corinthians 11:2-16"
+    }
+  ],
+  "question": "Does 1 Corinthians 11 teach a lasting order of male headship expressed in a cultural symbol, or a culturally situated practice that assumes women speak in the assembly?",
+  "framing": "In plain terms, Paul discusses head coverings while women pray and prophesy, and speaks of God as head of Christ, Christ as head of man, and man as head of woman. Both views note that women are assumed to pray and prophesy. They disagree about what head means, and about whether the covering is a lasting requirement or a cultural symbol of an order that may or may not still bind.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "The passage assumes women speak publicly and regulates how, in terms of local custom. Head can mean source, and the covering argument shows creation reasoning being applied to a cultural practice.",
+      "arguments": [
+        {
+          "claim": "Women praying and prophesying is assumed, not forbidden.",
+          "detail": "Paul corrects the manner, not the fact, of women's public speech. That sits awkwardly with a permanent ban on women's authoritative speech in the assembly.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 16,
+              "reference": "1 Corinthians 11:2-16"
+            },
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 16,
+              "verse_end": 18,
+              "reference": "Acts 2:16-18"
+            }
+          ]
+        },
+        {
+          "claim": "Kephale can mean source.",
+          "detail": "The argument that woman came from man and man through woman fits a source sense, and Paul immediately qualifies any one-sided reading by stressing mutual dependence in the Lord.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 16,
+              "reference": "1 Corinthians 11:2-16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the symbol and principle reply: if the symbol can change with culture, the burden is to show why the underlying order must still fix office by sex, rather than being expressed in mutual, gifted service."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "The passage teaches ordered headship grounded in creation, expressed then through head coverings. The symbol may vary by culture while the principle of male headship remains.",
+      "arguments": [
+        {
+          "claim": "The headship sequence is stated as a principle.",
+          "detail": "God, Christ, man, woman is presented as an order, and the covering signifies it. Complementarians distinguish the lasting principle from its cultural expression.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 16,
+              "reference": "1 Corinthians 11:2-16"
+            }
+          ]
+        },
+        {
+          "claim": "Creation reasoning supports the order.",
+          "detail": "Appeals to woman made from man and for man are read as grounding headship in creation, the same pattern later used in 1 Timothy 2 for the teaching office.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 16,
+              "reference": "1 Corinthians 11:2-16"
+            },
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the source reading of kephale: lexical studies are disputed, and even a source sense would not by itself remove ordered relation. Prophesying under a sign of order is distinguished from holding the governing teaching office."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "kephale",
+      "language": "Greek",
+      "original": "κεφαλή",
+      "note": "Head. Disputed between authority over, source, and prominence. The sense chosen shapes readings of this passage and Ephesians 5."
+    },
+    {
+      "term": "propheteuo",
+      "language": "Greek",
+      "original": "προφητεύω",
+      "note": "To prophesy. Women prophesying is assumed in 1 Corinthians 11:5. How prophecy relates to the teaching office is disputed."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "John Piper and Wayne Grudem, eds.",
+      "title": "Recovering Biblical Manhood and Womanhood: A Response to Evangelical Feminism",
+      "year": 2006,
+      "note": "A landmark complementarian collection."
+    },
+    {
+      "author": "Craig S. Keener",
+      "title": "Paul, Women and Wives: Marriage and Women's Ministry in the Letters of Paul",
+      "year": 1992,
+      "note": "An egalitarian study with close attention to cultural setting."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/galatians-3-26-29",
+    "egalitarianism-vs-complementarianism/1-corinthians-14-33-36"
+  ]
+}

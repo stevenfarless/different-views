@@ -1,0 +1,154 @@
+{
+  "id": "instruments-vs-a-cappella-worship/2-chronicles-29-25-28",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "Levites stationed with instruments",
+  "passages": [
+    {
+      "book": "2CH",
+      "book_slug": "2-chronicles",
+      "chapter": 29,
+      "verse_start": 25,
+      "verse_end": 28,
+      "reference": "2 Chronicles 29:25-28"
+    }
+  ],
+  "question": "Does Hezekiah's restoration of temple music by prophetic command show instruments as a lasting part of worship, or as part of the old-covenant temple order that has passed?",
+  "framing": "In plain terms, when Hezekiah reopened the temple, Levites were stationed with cymbals, harps, and lyres according to the command associated with David and the prophets, and singing and trumpets accompanied the burnt offering. This is the clearest picture of instruments as an appointed part of Israel's worship, which is exactly why both sides claim it.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "Instrumental worship was instituted by God's command through his prophets, not invented by human preference. Divine institution counts in favor of continued use unless it is withdrawn.",
+      "arguments": [
+        {
+          "claim": "The practice rests on command, not custom.",
+          "detail": "The text traces the arrangement to David, Gad, and Nathan and calls it the command of the Lord through his prophets. That is stronger authorization than mere example.",
+          "references": [
+            {
+              "book": "2CH",
+              "book_slug": "2-chronicles",
+              "chapter": 29,
+              "verse_start": 25,
+              "verse_end": 28,
+              "reference": "2 Chronicles 29:25-28"
+            }
+          ]
+        },
+        {
+          "claim": "Accompaniment served the singing and offering.",
+          "detail": "Instruments supported the congregation's song in an ordered way, the same subordinate function instrumental advocates claim for accompaniment today.",
+          "references": [
+            {
+              "book": "2CH",
+              "book_slug": "2-chronicles",
+              "chapter": 29,
+              "verse_start": 25,
+              "verse_end": 28,
+              "reference": "2 Chronicles 29:25-28"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the ceremonial reply: the command concerned praise as well as sacrifice. Ending the sacrificial system does not by itself end every musical means that once accompanied it."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "This passage proves the covenantal point. Instruments were assigned to Levites, tied to burnt offerings, and ordered within the temple system that Christ fulfilled.",
+      "arguments": [
+        {
+          "claim": "Instruments are bound to Levitical and sacrificial service.",
+          "detail": "The musicians are Levites, the occasion is the burnt offering, and the whole arrangement belongs to the temple administration. That is ceremonial worship, not a general congregational pattern.",
+          "references": [
+            {
+              "book": "2CH",
+              "book_slug": "2-chronicles",
+              "chapter": 29,
+              "verse_start": 25,
+              "verse_end": 28,
+              "reference": "2 Chronicles 29:25-28"
+            }
+          ]
+        },
+        {
+          "claim": "The new covenant changes that administration.",
+          "detail": "Hebrews presents priesthood and sacrifice as fulfilled in Christ. A feature appointed within that order needs new-covenant warrant before the church revives it.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 13,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 13:15"
+            },
+            {
+              "book": "2CH",
+              "book_slug": "2-chronicles",
+              "chapter": 29,
+              "verse_start": 25,
+              "verse_end": 28,
+              "reference": "2 Chronicles 29:25-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the divine-command reply: sacrifices were also divinely commanded. Command under the old covenant settles that God approved the practice then. It does not settle its status now."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "levi",
+      "language": "Hebrew",
+      "original": "לֵוִי",
+      "note": "Levite. Temple musicians were Levites appointed for the service, which is central to the covenantal argument."
+    },
+    {
+      "term": "olah",
+      "language": "Hebrew",
+      "original": "עֹלָה",
+      "note": "Burnt offering. The music in this passage accompanies the offering, linking instruments to the sacrificial order in the a cappella reading."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "Ashby L. Camp",
+      "title": "Beyond the Argument from Silence: A Covenantal View of A Cappella Worship",
+      "year": 2006,
+      "note": "Develops the covenantal argument linking temple instruments to the old-covenant order."
+    },
+    {
+      "author": "James W. McKinnon",
+      "title": "The Temple, the Church Fathers and Early Western Chant",
+      "year": 1998,
+      "note": "Historical study emphasizing the vocal character of early Western worship."
+    },
+    {
+      "author": "Westminster Confession of Faith",
+      "title": "Chapters 1.6 and 21.1",
+      "year": 1646,
+      "note": "Confessional statement of the regulative principle and of circumstances of worship."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/psalm-150-1-6",
+    "instruments-vs-a-cappella-worship/matthew-26-30"
+  ]
+}

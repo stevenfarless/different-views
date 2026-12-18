@@ -1,0 +1,156 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/genesis-1-26-28",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "Let us make humankind in our image",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 1,
+      "verse_start": 26,
+      "verse_end": 28,
+      "reference": "Genesis 1:26-28"
+    }
+  ],
+  "question": "Does the plural speech of Genesis 1, read with later revelation, hint at ordered authority among the persons, or only at shared divine action?",
+  "framing": "In plain terms, God says let us make humankind in our image, and then creates male and female in his image. Christians have long read the plural in light of the Trinity, though the verse does not name Father, Son, and Spirit. In this debate the passage matters because some complementarian arguments move from order in God to order between men and women, a move whose premise is exactly what is disputed here.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "The text shows shared divine action and a shared image given to male and female. It states no authority relation among the persons and no rank between the sexes.",
+      "arguments": [
+        {
+          "claim": "Creation is the undivided work of the one God.",
+          "detail": "Classical theology reads let us as fitting the triune God's inseparable operation. The persons act together without command and obedience being described.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            }
+          ]
+        },
+        {
+          "claim": "The image is given to male and female together.",
+          "detail": "Using this passage to ground male authority over women, by analogy from the Trinity, adds both an eternal hierarchy the text does not state and an analogy it does not draw.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the analogy reply: if eternal authority and submission do not hold, the analogy from Father and Son to men and women loses its premise. That constrains one argument in the gender debate without settling that debate, which is argued on other grounds."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "The plural speech fits a God who is eternally ordered, Father, Son, and Spirit acting in ordered relation. Order in God can then fittingly be reflected in ordered human relations without inequality of worth.",
+      "arguments": [
+        {
+          "claim": "Ordered plurality is present from the first page.",
+          "detail": "God speaks as us and creates as one. EFS reads that ordered unity as consistent with persons who are equal in essence and ordered in relation.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        },
+        {
+          "claim": "Equality with order is the pattern claimed for both doctrines.",
+          "detail": "Just as the Son's submission would not make him less God, ordered roles between men and women would not make women less in worth. The analogy depends on the trinitarian claim and stands or falls with it.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "1 Corinthians 11:2-3"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the shared-action reply: inseparable operation does not exclude personal order. The Father creating through the Son is itself an ordered pattern, which EFS takes to reflect eternal relations."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "naaseh",
+      "language": "Hebrew",
+      "original": "נַעֲשֶׂה",
+      "note": "Let us make. The plural verb in Genesis 1:26 has been read in several ways, including as a hint of plurality in God."
+    },
+    {
+      "term": "tselem",
+      "language": "Hebrew",
+      "original": "צֶלֶם",
+      "note": "Image. Male and female are created in God's image together, a shared dignity both views affirm."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Wayne Grudem",
+      "title": "Systematic Theology: An Introduction to Biblical Doctrine",
+      "year": 2020,
+      "note": "Presents eternal functional subordination within a complementarian framework."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    },
+    {
+      "author": "Robert Letham",
+      "title": "The Holy Trinity: In Scripture, History, Theology, and Worship",
+      "year": 2019,
+      "note": "A broad historical and theological account, critical of eternal subordination."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/hebrews-1-1-4",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/john-5-17-23",
+    "colorblind-equality-vs-race-conscious-justice/genesis-1-26-28",
+    "egalitarianism-vs-complementarianism/genesis-1-26-28"
+  ]
+}

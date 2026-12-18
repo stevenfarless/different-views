@@ -1,0 +1,137 @@
+{
+  "id": "monism-vs-dualism/philippians-1-21-24",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "To depart and be with Christ",
+  "passages": [
+    {
+      "book": "PHP",
+      "book_slug": "philippians",
+      "chapter": 1,
+      "verse_start": 21,
+      "verse_end": 24,
+      "reference": "Philippians 1:21-24"
+    }
+  ],
+  "question": "When Paul calls departing to be with Christ far better than living, does that require a surviving soul, or only God's keeping of the person?",
+  "framing": "Paul weighs staying alive for fruitful work against departing. Departure wins on personal grounds because it means being with Christ, though he expects to stay for the Philippians' sake. The comparison is the engine of the argument on both sides.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "Paul compares two outcomes, fruitful life and fellowship with Christ, without describing what carries him between death and resurrection. God's action, not a separable substance, can bridge the gap.",
+      "arguments": [
+        {
+          "claim": "The text gives an experience, not a mechanism.",
+          "detail": "Depart and be with Christ joins death and fellowship. It does not say a soul departs a body, and monist accounts such as God sustaining the person or immediate resurrection preserve the experience without substance dualism.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Philippians 1:23"
+            }
+          ]
+        },
+        {
+          "claim": "Paul's settled hope elsewhere is resurrection.",
+          "detail": "In the same letter Paul strains toward the resurrection from the dead and the transformation of the body. Departure language should be read inside that resurrection frame rather than as a rival hope of soul survival.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 3,
+              "verse_start": 10,
+              "verse_end": 11,
+              "reference": "Philippians 3:10-11"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 3,
+              "verse_start": 20,
+              "verse_end": 21,
+              "reference": "Philippians 3:20-21"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the far better argument: monists who affirm conscious fellowship agree departure is immediately better. They deny only that a naturally separable soul is the required explanation, since the text does not specify one."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "Departure is far better because Paul himself will be with Christ. A person who has wholly ceased to exist is not better off, so something of Paul persists.",
+      "arguments": [
+        {
+          "claim": "The comparison requires a persisting subject.",
+          "detail": "Remaining means fruitful labor, departing means being with Christ, and the second is far better for Paul. Non-existence or unconsciousness is not obviously far better than apostolic ministry, while conscious fellowship plainly is.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 23,
+              "reference": "Philippians 1:21-23"
+            }
+          ]
+        },
+        {
+          "claim": "Departure language implies leaving something behind.",
+          "detail": "Paul speaks of departing as one leaves a place, and pairs it with presence elsewhere. Read with 2 Corinthians 5, the natural picture is the person leaving the body to be with the Lord.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Philippians 1:23"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the mechanism reply: dualists argue the alternatives are reconstructions. Immediate resurrection conflicts with the dead receiving bodies at Christ's return, and a divinely sustained conscious self apart from the body is functionally the surviving soul under another name."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "analysai",
+      "language": "Greek",
+      "original": "ἀναλῦσαι",
+      "note": "To depart, loosen, or break camp. Paul uses it for his death in verse 23."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    },
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/luke-23-43",
+    "monism-vs-dualism/2-corinthians-5-6-8",
+    "conscious-intermediate-state-vs-soul-sleep/philippians-1-21-24"
+  ]
+}

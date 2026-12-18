@@ -1,0 +1,161 @@
+{
+  "id": "classical-theism-vs-open-theism/james-1-17",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "No variation or shifting shadow",
+  "passages": [
+    {
+      "book": "JAS",
+      "book_slug": "james",
+      "chapter": 1,
+      "verse_start": 17,
+      "verse_end": 17,
+      "reference": "James 1:17"
+    }
+  ],
+  "question": "Does the Father of lights, with whom there is no variation, teach metaphysical immutability and impassibility, or God's unchanging goodness as the giver of good gifts?",
+  "framing": "In plain terms, James says every good gift comes from the Father of lights, with whom there is no variation or shadow due to change. The image is astronomical: unlike the shifting lights of heaven, God does not flicker. The dispute is how much metaphysics the image carries.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "James, writing in the first century, states God's unchangeableness as a settled truth about God. It is not a later Greek import but part of the New Testament's own teaching.",
+      "arguments": [
+        {
+          "claim": "The statement is about God, not only his gifts.",
+          "detail": "No variation or shifting shadow describes the Father himself as the source of gifts. A God acquiring knowledge or new emotional states would vary in a way the text denies.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 1,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "James 1:17"
+            },
+            {
+              "book": "MAL",
+              "book_slug": "malachi",
+              "chapter": 3,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Malachi 3:6"
+            }
+          ]
+        },
+        {
+          "claim": "It answers the Hellenistic import charge.",
+          "detail": "Whatever Greek philosophy later contributed, unchangeableness is taught in Hebrew and New Testament texts. Origin does not settle truth in any case; the texts must be read on their own terms.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 1,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "James 1:17"
+            },
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the goodness reply: goodness is the application, but the premise is broader. James grounds trust in what God is, and classical theism takes that premise at full strength."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "James assures readers that God is reliably good and does not tempt them or shift between generosity and malice. That moral constancy does not settle whether God experiences change in relationship.",
+      "arguments": [
+        {
+          "claim": "The argument concerns temptation and gifts.",
+          "detail": "James is denying that God tempts anyone and affirming that good gifts come from him. The unchangeableness serves that pastoral point about God's character.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 1,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "James 1:17"
+            }
+          ]
+        },
+        {
+          "claim": "Moral constancy is compatible with responsiveness.",
+          "detail": "A God who never varies in goodness can still grieve over evil, relent after intercession, and rejoice over repentance, as the narrative texts describe.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 1,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "James 1:17"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 6,
+              "verse_start": 5,
+              "verse_end": 7,
+              "reference": "Genesis 6:5-7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the premise reply: the question is what kind of variation James denies. Reading in a full doctrine of impassibility and timeless knowledge loads a pastoral assurance with more than its argument requires."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "parallage",
+      "language": "Greek",
+      "original": "παραλλαγή",
+      "note": "Variation or change. James denies it of God, and its scope is disputed."
+    },
+    {
+      "term": "tropes aposkiasma",
+      "language": "Greek",
+      "original": "τροπῆς ἀποσκίασμα",
+      "note": "Shadow due to turning or change. An image from the shifting heavenly lights, contrasted with God's constancy."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Clark H. Pinnock, Richard Rice, John Sanders, William Hasker, and David Basinger",
+      "title": "The Openness of God: A Biblical Challenge to the Traditional Understanding of God",
+      "year": 1994,
+      "note": "The landmark multi-author statement of open theism."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "James E. Dolezal",
+      "title": "All That Is in God: Evangelical Theology and the Challenge of Classical Christian Theism",
+      "year": 2017,
+      "note": "A modern defense of classical attributes such as simplicity and impassibility."
+    },
+    {
+      "author": "Thomas Aquinas",
+      "title": "Summa Theologiae, Part I, Questions 2-26",
+      "note": "The classic scholastic treatment of the divine attributes. Public domain in older translations."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/malachi-3-6",
+    "classical-theism-vs-open-theism/acts-2-23"
+  ]
+}

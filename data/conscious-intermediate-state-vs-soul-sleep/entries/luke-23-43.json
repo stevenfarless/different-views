@@ -1,0 +1,137 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/luke-23-43",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "Today you will be with me in paradise",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 23,
+      "verse_start": 43,
+      "verse_end": 43,
+      "reference": "Luke 23:43"
+    }
+  ],
+  "question": "Did Jesus promise the criminal fellowship in paradise that very day, or make a solemn promise that day about the future kingdom?",
+  "framing": "The criminal asks Jesus to remember him when he comes into his kingdom. Jesus answers with paradise. Ancient Greek manuscripts did not use modern punctuation consistently, so whether today belongs with I tell you or with you will be with me is an interpretive decision, and both sides know it.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "On the natural punctuation, the criminal will be with Jesus in paradise that day, consciously, before any resurrection.",
+      "arguments": [
+        {
+          "claim": "Today adds information only in the second position.",
+          "detail": "Truly I tell you already identifies the present act of speaking. Placing today with you will be gives the answer its pointed contrast: you asked about the future kingdom, and I promise fellowship this very day.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 23,
+              "verse_start": 42,
+              "verse_end": 43,
+              "reference": "Luke 23:42-43"
+            }
+          ]
+        },
+        {
+          "claim": "The promise fits Paul's expectation.",
+          "detail": "Departing to be with Christ and being away from the body at home with the Lord describe the same immediate fellowship Jesus promises here, from independent witnesses.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 24,
+              "reference": "Philippians 1:21-24"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the minority punctuation: it is grammatically possible and honest defenders concede that. They argue it is less natural, since Luke uses today elsewhere for the day a promise is fulfilled, as in today salvation has come to this house."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "The Greek permits the punctuation, Truly I tell you today, you will be with me in paradise, with fulfillment in the kingdom the criminal asked about.",
+      "arguments": [
+        {
+          "claim": "The criminal asked about the future kingdom.",
+          "detail": "His request looks ahead to Jesus coming in his kingdom. An answer promising paradise at that coming, solemnly declared today in apparent defeat, fits the exchange without requiring same-day consciousness.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 23,
+              "verse_start": 42,
+              "verse_end": 43,
+              "reference": "Luke 23:42-43"
+            }
+          ]
+        },
+        {
+          "claim": "A disputed comma should not carry a doctrine.",
+          "detail": "Where punctuation is an editorial judgment, the verse cannot override direct statements that the dead sleep and know nothing. At most it is ambiguous evidence.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 9,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "Ecclesiastes 9:5-6"
+            },
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the naturalness argument: soul sleep defenders concede the conventional punctuation reads more smoothly to most ears. They argue smoothness is not proof, and that the canonical pattern of sleep and resurrection should decide an ambiguous comma."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "paradeisos",
+      "language": "Greek",
+      "original": "παράδεισος",
+      "note": "Paradise, a garden or park. Used for the place of blessed fellowship with God."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/luke-16-19-31",
+    "conscious-intermediate-state-vs-soul-sleep/philippians-1-21-24",
+    "monism-vs-dualism/luke-23-43"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "monism-vs-dualism/1-thessalonians-5-23",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "Spirit, soul, and body kept blameless",
+  "passages": [
+    {
+      "book": "1TH",
+      "book_slug": "1-thessalonians",
+      "chapter": 5,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "1 Thessalonians 5:23"
+    }
+  ],
+  "question": "When Paul prays that spirit, soul, and body be kept blameless, is he listing parts of a person or describing the whole person in full?",
+  "framing": "This verse is the classic proof text for trichotomy, the view that a person has three parts, spirit, soul, and body. Both monists and most dualists resist that reading, which makes the verse a useful test of how part-language works in Scripture.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "The three words pile up to mean the whole person, completely. Paul is praying for total sanctification, not giving an anatomy lesson.",
+      "arguments": [
+        {
+          "claim": "Similar lists vary too much to be anatomy.",
+          "detail": "Jesus sums up loving God with heart, soul, mind, and strength, and the lists differ from passage to passage. If these were fixed parts, the parts would not change between sayings.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 22,
+              "verse_start": 37,
+              "verse_end": 37,
+              "reference": "Matthew 22:37"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 12,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "Mark 12:30"
+            }
+          ]
+        },
+        {
+          "claim": "Soul and spirit are often interchangeable.",
+          "detail": "Mary's soul magnifies the Lord and her spirit rejoices in God in parallel lines. Scripture uses the terms flexibly for the inner life of the one person rather than for distinct substances.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 1,
+              "verse_start": 46,
+              "verse_end": 47,
+              "reference": "Luke 1:46-47"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To any partitive reading: if spirit, soul, and body are three separable components here, consistency demands treating heart, soul, mind, and strength the same way elsewhere. The rhetoric of completeness explains both lists better."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "Most dualists agree this is not three separable parts. They hold dichotomy, body and soul or spirit, and read the verse as whole-person language that still allows a body-soul distinction.",
+      "arguments": [
+        {
+          "claim": "Dichotomy does not need trichotomy.",
+          "detail": "Dualism requires only that the immaterial aspect of the person can survive death. Whether soul and spirit name one constituent or two functions of it is a separate question most dualists answer with one.",
+          "references": [
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 5,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "1 Thessalonians 5:23"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        },
+        {
+          "claim": "Whole-person rhetoric does not erase distinction.",
+          "detail": "Praying for the whole person under several names is compatible with those names marking distinguishable aspects. The verse settles neither side, and dualists rest their case on the departure texts instead.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 24,
+              "reference": "Philippians 1:21-24"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the monist use of the verse: dualists agree it refutes crude trichotomy, not dualism. Showing that part-language can be rhetorical does not show that every body-soul distinction in Scripture is only rhetorical."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "pneuma",
+      "language": "Greek",
+      "original": "πνεῦμα",
+      "note": "Spirit, breath, or wind. Paired with psyche here, and used interchangeably with it elsewhere."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    },
+    {
+      "author": "Hans Walter Wolff",
+      "title": "Anthropology of the Old Testament",
+      "year": 1974,
+      "note": "Standard study of Hebrew words for the person."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/genesis-2-7",
+    "monism-vs-dualism/hebrews-4-12"
+  ]
+}

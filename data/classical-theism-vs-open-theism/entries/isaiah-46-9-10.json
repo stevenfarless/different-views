@@ -1,0 +1,154 @@
+{
+  "id": "classical-theism-vs-open-theism/isaiah-46-9-10",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "Declaring the end from the beginning",
+  "passages": [
+    {
+      "book": "ISA",
+      "book_slug": "isaiah",
+      "chapter": 46,
+      "verse_start": 9,
+      "verse_end": 10,
+      "reference": "Isaiah 46:9-10"
+    }
+  ],
+  "question": "Does God's declaring the end from the beginning require knowledge of every future free choice, or does it declare what God himself purposes and will accomplish?",
+  "framing": "In plain terms, against idols that cannot predict or save, God says he declares the end from the beginning and that his purpose will stand. Classical theists hear exhaustive foreknowledge of history. Open theists hear a God announcing his own intentions, which he is powerful enough to carry out without knowing every free choice in advance.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "The boast only works if God's knowledge covers history, including the free choices that make it up. Knowing only his own intentions would not distinguish him from a determined human planner.",
+      "arguments": [
+        {
+          "claim": "The contrast with idols requires predictive scope.",
+          "detail": "Idols are mocked for being unable to declare what is coming. God's superiority is shown by declaring things not yet done across ancient times, which includes events involving human choices.",
+          "references": [
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        },
+        {
+          "claim": "Specific prophecy involves named people's choices.",
+          "detail": "Prophecies naming Cyrus and describing the crucifixion involve decisions by people not yet born. On the traditional dating, such specificity requires foreknowledge beyond God's own acts, though the dating of Isaiah 40-55 is disputed and that premise should be flagged.",
+          "references": [
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            },
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Acts 2:23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the intentions reply: history is constituted by creaturely choices, so declaring its end from its beginning while ignorant of those choices would be a far smaller claim than the passage's rhetoric suggests."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "God declares what he purposes and will accomplish. Sovereign power to bring about his ends, working through and around free choices, does not require knowing each choice beforehand.",
+      "arguments": [
+        {
+          "claim": "The verse's own explanation is purpose.",
+          "detail": "The declaration is immediately explained as my purpose will stand and I will accomplish my good pleasure. The ground is God's intention and power, not a survey of future free acts.",
+          "references": [
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        },
+        {
+          "claim": "Prophecy is often conditional or determined by God.",
+          "detail": "Jeremiah 18 frames prophecy as responsive to repentance or rebellion, and unconditional prophecy can rest on God's determination to bring an outcome about, as with Cyrus, without foreknowing every intervening choice.",
+          "references": [
+            {
+              "book": "JER",
+              "book_slug": "jeremiah",
+              "chapter": 18,
+              "verse_start": 7,
+              "verse_end": 10,
+              "reference": "Jeremiah 18:7-10"
+            },
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the rhetoric reply: a God who knows every possibility, every probability, and his own unstoppable purpose can declare the end with certainty. The idols can do none of that, so the contrast stands."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "nagad",
+      "language": "Hebrew",
+      "original": "נָגַד",
+      "note": "To declare or announce. God declares the end from the beginning, and the scope of that declaration is disputed."
+    },
+    {
+      "term": "etsah",
+      "language": "Hebrew",
+      "original": "עֵצָה",
+      "note": "Purpose or counsel. God's purpose standing is the verse's own explanation of his declaration."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Gregory A. Boyd",
+      "title": "God of the Possible: A Biblical Introduction to the Open View of God",
+      "year": 2000,
+      "note": "A biblical introduction to the open view."
+    },
+    {
+      "author": "John Sanders",
+      "title": "The God Who Risks: A Theology of Divine Providence",
+      "year": 2007,
+      "note": "A major open theist account of providence and risk."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "Paul Helm",
+      "title": "Eternal God: A Study of God without Time",
+      "year": 2010,
+      "note": "A defense of divine timelessness."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/1-samuel-15-10-29",
+    "classical-theism-vs-open-theism/psalm-139-1-6"
+  ]
+}

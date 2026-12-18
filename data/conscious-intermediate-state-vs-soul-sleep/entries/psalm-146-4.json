@@ -1,0 +1,142 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/psalm-146-4",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "His breath departs, his plans perish",
+  "passages": [
+    {
+      "book": "PSA",
+      "book_slug": "psalm",
+      "chapter": 146,
+      "verse_start": 4,
+      "verse_end": 4,
+      "reference": "Psalm 146:4"
+    }
+  ],
+  "question": "When a person's breath departs and his plans perish that same day, does that describe the end of conscious thought until resurrection?",
+  "framing": "Psalm 146 warns against trusting princes who cannot save. The reason given is their mortality: breath departs, they return to the earth, and their plans perish. The verse is short, but its cognitive language, plans perishing, is what the debate turns on.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "The psalm describes the end of earthly influence. A dead ruler's plans for this world perish, which says nothing about awareness before God.",
+      "arguments": [
+        {
+          "claim": "The context is political trust, not the afterlife.",
+          "detail": "Do not trust in princes, because they die and cannot help you. The perishing plans are the schemes and promises the living were relying on, which death cancels in this world.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 146,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Psalm 146:3-4"
+            }
+          ]
+        },
+        {
+          "claim": "Poetry about death's earthly finality is not a full doctrine.",
+          "detail": "The Psalms also speak of the dead not praising God in the congregation. That is the loss of public worship on earth, and later New Testament texts about being with Christ fill in what the psalm does not address.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 115,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "Psalm 115:17"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 24,
+              "reference": "Philippians 1:21-24"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the cognitive language argument: plans perishing most naturally means the plans come to nothing, not that the planner's mind is extinguished. The verse must be stretched to become a statement about consciousness itself."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "Breath departs, the person returns to earth, and thinking stops. The verse describes the whole person ceasing conscious activity at death.",
+      "arguments": [
+        {
+          "claim": "Plans are acts of a conscious mind.",
+          "detail": "The psalm does not only say the body returns to earth. It says the person's plans perish on that very day, which is the language of thought and intention ending.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 146,
+              "verse_start": 4,
+              "verse_end": 4,
+              "reference": "Psalm 146:4"
+            }
+          ]
+        },
+        {
+          "claim": "The verse fits a consistent wisdom pattern.",
+          "detail": "Ecclesiastes says the dead know nothing and their love and hatred have perished. Psalm 146 says the same in miniature, without dividing earthly awareness from heavenly awareness.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 9,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "Ecclesiastes 9:5-6"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 146,
+              "verse_start": 4,
+              "verse_end": 4,
+              "reference": "Psalm 146:4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the earthly-sphere restriction: the text itself gives no such restriction. Reading one in requires assuming the conscious state from other passages and then limiting this verse to protect it, which is the very question at issue."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ruach",
+      "language": "Hebrew",
+      "original": "רוּחַ",
+      "note": "Breath or spirit. Here the breath that departs at death, returning the person to the earth."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Holistic account of the person from biblical studies and neuroscience."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/ecclesiastes-9-5-6",
+    "conscious-intermediate-state-vs-soul-sleep/daniel-12-2"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "calvinism-vs-arminianism/ephesians-1-3-14",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Chosen in him before the foundation of the world",
+  "passages": [
+    {
+      "book": "EPH",
+      "book_slug": "ephesians",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 14,
+      "reference": "Ephesians 1:3-14"
+    }
+  ],
+  "question": "When Paul says God chose us in Christ before the foundation of the world, is the election of specific individuals or of the body in Christ that people enter by faith?",
+  "framing": "Paul opens Ephesians with a long blessing listing what God has done in Christ: chosen, predestined for adoption, redeemed, sealed with the Spirit. The repeated phrase in him or in Christ, more than ten times in the passage, is where the two readings part.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "God chose specific people, us, before creation, and predestined them for adoption according to the purpose of his will. In Christ names the sphere and mediator of that election.",
+      "arguments": [
+        {
+          "claim": "The choosing is of persons, before time.",
+          "detail": "He chose us in him before the foundation of the world, that we should be holy and blameless. The objects chosen are people, and the timing excludes anything they had done, including foreseen response as the basis.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 1,
+              "verse_start": 4,
+              "verse_end": 5,
+              "reference": "Ephesians 1:4-5"
+            }
+          ]
+        },
+        {
+          "claim": "The ground given is God's will and grace.",
+          "detail": "Predestined according to the purpose of his will, to the praise of his glorious grace. Paul repeatedly assigns the reason to God's purpose, never to the quality or foresight of human faith.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "Ephesians 1:5-6"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 1,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "Ephesians 1:11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the corporate reading: in him most naturally marks Christ as the one in whom election is realized and through whom its blessings come. It does not turn the chosen us into an empty class that individuals join by their own decision, since Paul says the choosing happened before the world began."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "Election is in Christ before it is individual. Christ is the elect one, God determined to save all who are in him, and people enter that elected body through faith.",
+      "arguments": [
+        {
+          "claim": "In him is the load-bearing phrase.",
+          "detail": "Chosen in him, predestined through Jesus Christ, redemption in him, sealed in him. The blessings belong to Christ and to people as they are united to him, which is corporate election stated in Paul's own grammar.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 1,
+              "verse_start": 3,
+              "verse_end": 7,
+              "reference": "Ephesians 1:3-7"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 1,
+              "verse_start": 13,
+              "verse_end": 14,
+              "reference": "Ephesians 1:13-14"
+            }
+          ]
+        },
+        {
+          "claim": "Entry into the blessings is by believing.",
+          "detail": "In him you also, when you heard the word of truth and believed in him, were sealed with the promised Holy Spirit. The sequence in time is hearing, believing, sealing, which fits participation by faith in an election settled in Christ beforehand.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 1,
+              "verse_start": 13,
+              "verse_end": 14,
+              "reference": "Ephesians 1:13-14"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the before-creation argument: Arminians agree the election is before creation. What was settled then, on their reading, is God's purpose to save a people in Christ through faith. The antiquity of the plan does not by itself prove unconditional selection of individuals apart from that faith."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "proorizo",
+      "language": "Greek",
+      "original": "προορίζω",
+      "note": "To predestine or determine beforehand. Used in verses 5 and 11 for predestination to adoption and inheritance."
+    }
+  ],
+  "sources": [
+    {
+      "author": "William W. Klein",
+      "title": "The New Chosen People: A Corporate View of Election",
+      "year": 1990,
+      "note": "Exegetical case for corporate election in the Pauline epistles."
+    },
+    {
+      "author": "John Calvin",
+      "title": "Institutes of the Christian Religion",
+      "year": 1559,
+      "note": "Primary systematic source for the Reformed doctrine of election."
+    },
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/romans-9-6-23",
+    "calvinism-vs-arminianism/romans-8-28-30"
+  ]
+}

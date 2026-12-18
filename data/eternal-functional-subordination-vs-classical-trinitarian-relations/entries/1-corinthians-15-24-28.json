@@ -1,0 +1,162 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/1-corinthians-15-24-28",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "The Son subjected to the Father",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 15,
+      "verse_start": 24,
+      "verse_end": 28,
+      "reference": "1 Corinthians 15:24-28"
+    }
+  ],
+  "question": "Does the Son's final subjection to the Father, after handing over the kingdom, manifest an eternal relation of authority, or complete his mediatorial reign?",
+  "framing": "In plain terms, Paul describes the end: Christ hands the kingdom to God the Father after destroying every opposing rule, death last of all, and then the Son himself is subjected to the one who subjected all things to him, so that God may be all in all. This is often treated as the strongest single text for EFS, and its setting in the resurrection chapter is the classical reply.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "The subjection belongs to the completion of Christ's mediatorial reign. A future act at the consummation does not by itself establish an eternal authority structure.",
+      "arguments": [
+        {
+          "claim": "The context is resurrection and the defeat of death.",
+          "detail": "Paul is describing the messianic kingdom reaching its goal. The Son hands over a completed reign, which is an act of the mediator, not a disclosure of eternal rank.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "1 Corinthians 15:24-28"
+            }
+          ]
+        },
+        {
+          "claim": "Eternity is not stated in the passage.",
+          "detail": "Nothing says the subjection described here has always obtained or defines the Son's eternal identity. That inference must be imported from a wider pattern whose reading is itself disputed.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "1 Corinthians 15:24-28"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the manifestation reply: the consummation can manifest the Son's filial relation of origin without manifesting eternal command and obedience. Origin and authority remain different claims."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "The end reveals what has always been true. The Son's handing over the kingdom and being subjected is the public completion of his eternal filial order, not a new relation created at the end.",
+      "arguments": [
+        {
+          "claim": "Subjection is stated of the Son himself.",
+          "detail": "Paul does not say only that the kingdom is handed over. The Son himself is subjected, language EFS reads as personal relation rather than mere administration.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "1 Corinthians 15:24-28"
+            }
+          ]
+        },
+        {
+          "claim": "The act fits the wider Father-Son pattern.",
+          "detail": "Sent, obeying, receiving, and finally handing over and being subjected form one consistent direction of relation. Reading the last act as unrelated to the pattern fragments the evidence.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "1 Corinthians 15:24-28"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 14,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 14:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the mediatorial reply: EFS agrees the passage describes the kingdom's completion. It argues completion manifests enduring order rather than creating it, while granting the passage does not use the word eternal and the inference depends on the wider pattern."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "hypotasso",
+      "language": "Greek",
+      "original": "ὑποτάσσω",
+      "note": "To subject or subordinate. Used of all things subjected to Christ and of the Son subjected to the Father in verse 28."
+    },
+    {
+      "term": "basileia",
+      "language": "Greek",
+      "original": "βασιλεία",
+      "note": "Kingdom or reign. Christ hands the kingdom to the Father, the mediatorial act at the center of the passage."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Fred Sanders",
+      "title": "The Triune God",
+      "year": 2016,
+      "note": "A classical account of the Trinity and the missions of the persons."
+    },
+    {
+      "author": "Wayne Grudem",
+      "title": "Systematic Theology: An Introduction to Biblical Doctrine",
+      "year": 2020,
+      "note": "Presents eternal functional subordination within a complementarian framework."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/1-corinthians-11-2-3",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/philippians-2-5-11"
+  ]
+}

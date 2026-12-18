@@ -1,0 +1,154 @@
+{
+  "id": "classical-theism-vs-open-theism/acts-2-23",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "Delivered up by God's plan and foreknowledge",
+  "passages": [
+    {
+      "book": "ACT",
+      "book_slug": "acts",
+      "chapter": 2,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Acts 2:23"
+    }
+  ],
+  "question": "Does the crucifixion happening by God's definite plan and foreknowledge require exhaustive foreknowledge of free acts, or God's sovereign determination to accomplish redemption through them?",
+  "framing": "In plain terms, Peter tells the crowd that Jesus was delivered up according to God's definite plan and foreknowledge, and that they crucified him by the hands of lawless men. Plan and human guilt stand together. The verse is a compact test of foreknowledge, providence, and freedom at the center of the faith.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "The cross was neither accident nor improvisation. God's plan and foreknowledge encompassed the free, guilty acts that carried it out, which is exhaustive foreknowledge in action.",
+      "arguments": [
+        {
+          "claim": "Foreknowledge is named alongside plan.",
+          "detail": "Peter does not say God merely reacted well. Definite plan and foreknowledge together present the event as known and purposed before it happened, including the human acts involved.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Acts 2:23"
+            },
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        },
+        {
+          "claim": "Eschatological certainty needs the same ground.",
+          "detail": "Christ's return, resurrection, and judgment are promised as certainties. A God who cannot foreknow free choices must either override freedom or offer probabilities, neither of which matches the promises.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Acts 2:23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the determination reply: determining to accomplish redemption through particular betrayals, trials, and executions, centuries in advance, either foreknows those free acts or overrides the freedom involved. Classical theism names the foreknowledge Peter names."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "God determined to redeem through the cross and accomplished that purpose through free human acts he did not need to foreknow as settled certainties. His power and resourcefulness guarantee his ends.",
+      "arguments": [
+        {
+          "claim": "Plan can rest on determination, not exhaustive foreknowledge.",
+          "detail": "God purposed the crucifixion and worked through the choices of Judas, the council, and Pilate as they were made. Knowing every possibility, he could ensure the outcome without each act being eternally fixed.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Acts 2:23"
+            }
+          ]
+        },
+        {
+          "claim": "Certainty can rest on power rather than foreknowledge.",
+          "detail": "A sufficiently powerful and wise agent can guarantee an end while adapting means. Eschatological promises rest on what God will do, not on his foreknowing every free choice along the way.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Acts 2:23"
+            },
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the foreknowledge reply: foreknowledge in Peter's sermon can mean God's prior purpose and knowledge of his own plan. The verse affirms sovereignty and human guilt together without specifying the metaphysics open theism questions."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "prognosis",
+      "language": "Greek",
+      "original": "πρόγνωσις",
+      "note": "Foreknowledge. Acts 2:23 joins it with God's definite plan, and its scope is a central hinge."
+    },
+    {
+      "term": "horismene boule",
+      "language": "Greek",
+      "original": "ὡρισμένῃ βουλῇ",
+      "note": "Definite or determined plan. Peter presents the cross as purposed, not accidental."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Gregory A. Boyd",
+      "title": "God of the Possible: A Biblical Introduction to the Open View of God",
+      "year": 2000,
+      "note": "A biblical introduction to the open view."
+    },
+    {
+      "author": "John Sanders",
+      "title": "The God Who Risks: A Theology of Divine Providence",
+      "year": 2007,
+      "note": "A major open theist account of providence and risk."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "Paul Helm",
+      "title": "Eternal God: A Study of God without Time",
+      "year": 2010,
+      "note": "A defense of divine timelessness."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/james-1-17",
+    "classical-theism-vs-open-theism/genesis-6-5-7"
+  ]
+}

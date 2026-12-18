@@ -1,0 +1,134 @@
+{
+  "id": "calvinism-vs-arminianism",
+  "schema_version": "0.3.0",
+  "title": "Calvinism vs. Arminianism: Election, Grace, and Human Response",
+  "question": "Does God unconditionally choose specific individuals for salvation and effectually bring them to faith, or does he choose in Christ those who freely respond to grace given to all?",
+  "description": "In plain terms: why does one person believe and another not? Both views affirm that Scripture is authoritative, that all human beings are sinful, that salvation is by God's grace through Christ's atoning work, and that all persons face final judgment. They disagree about how grace works. Calvinism says God chose specific individuals for salvation before creation, on the basis of his will alone, and that his grace effectually produces faith in them so that they certainly persevere. Arminianism says God genuinely wills the salvation of every person, gives grace that restores the ability to respond, and elects in Christ those who freely believe, so that grace can be resisted and genuine believers can finally fall away. The debate is often summarized in five points on each side, from the Dutch controversy of the early 1600s. Other frameworks, including Lutheran, Eastern Orthodox, and Amyraldist accounts, answer some of these questions differently and are noted where they bear on a passage, but the entries cover the two main views.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Total depravity",
+      "plain": "The belief that sin has corrupted every part of human nature, so no one can come to God without grace.",
+      "detail": "Both views affirm thorough corruption. They differ on what follows. Calvinism holds the fallen will cannot respond until God regenerates it. Arminianism holds that prevenient grace, explained below, restores sufficient ability to respond. Total does not mean as sinful as possible."
+    },
+    {
+      "term": "Unconditional election",
+      "plain": "The belief that God chose specific individuals for salvation on the basis of his will alone, not on the basis of foreseen faith or merit.",
+      "detail": "Its counterpart is conditional election, the belief that God elects those he foreknows will believe, often stated corporately: God elects Christ and, in him, all who are united to Christ by faith. The two are related but distinct claims about who or what is elected and on what basis."
+    },
+    {
+      "term": "Definite atonement",
+      "also_called": "Limited atonement",
+      "plain": "The belief that Christ's death was designed to secure the salvation of the elect in particular, and accomplishes what it was designed to do.",
+      "detail": "Definite and limited name the same doctrine from different angles, design and extent. Many Calvinists prefer definite because they affirm Christ's death is sufficient for all. Its counterpart is universal atonement, the belief that Christ died for every person without exception, with its benefits received through faith."
+    },
+    {
+      "term": "Irresistible grace",
+      "also_called": "Effectual calling",
+      "plain": "The belief that God's regenerating grace, given to the elect, certainly produces faith and cannot be finally resisted.",
+      "detail": "Calvinists do not mean people are dragged against their wills. They mean the Spirit transforms the will so the person freely chooses Christ. Arminians hold that grace can be resisted and rejected, which they call resistible grace."
+    },
+    {
+      "term": "Perseverance of the saints",
+      "also_called": "Eternal security",
+      "plain": "The belief that all who are truly regenerate will persevere in faith to the end and cannot finally fall away.",
+      "detail": "Perseverance and eternal security overlap but are not exact synonyms. Perseverance stresses that believers keep believing by God's preserving grace. Eternal security is often used more loosely for the claim that a past profession guarantees salvation regardless of later life, which classical Calvinism does not teach."
+    },
+    {
+      "term": "Prevenient grace",
+      "plain": "Grace that comes before conversion, restoring a person's ability to respond to the gospel.",
+      "detail": "In Arminian theology this grace is given universally through Christ, so that commands to repent and believe address people genuinely able to respond. Calvinists dispute that Scripture teaches a universal restoration of ability prior to election."
+    },
+    {
+      "term": "Foreknowledge",
+      "plain": "God's knowing beforehand, including his knowing who will believe.",
+      "detail": "The dispute is over what the word carries in texts like Romans 8:29. Arminians often argue it is relational, God knowing persons in covenant relationship. Calvinists argue it cannot mean bare foresight of faith without making election depend on the creature."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Calvinism, Arminianism, and the Soteriological Spectrum",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "God chose specific individuals for salvation before the foundation of the world, on the basis of his will alone. That claim is called unconditional election. Because fallen people cannot and will not come to God on their own, the Spirit's regenerating grace effectually produces faith in the elect, which is called irresistible grace or effectual calling, and those truly regenerate certainly persevere to the end. Calvinism is the confessional teaching of Reformed and many Presbyterian and Baptist churches, with roots in Augustine and the Reformation. Within it, Christians differ over the extent of the atonement and the logical order of God's decrees.",
+      "proponents": {
+        "historical": [
+          "Augustine of Hippo (antecedent)",
+          "John Calvin",
+          "Canons of Dort"
+        ],
+        "modern": [
+          "John Piper",
+          "Thomas R. Schreiner",
+          "R. C. Sproul"
+        ]
+      }
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "God genuinely wills the salvation of every person and gives prevenient grace that restores the ability to respond to the gospel. Election is in Christ: God determined to save all who are united to Christ by faith, and individuals participate by freely believing. That claim is called conditional or corporate election. Grace can be resisted, Christ died for all without exception, and genuine believers can finally fall away. Arminianism takes its name from James Arminius and is the historic teaching of Methodist and Wesleyan churches and many others.",
+      "proponents": {
+        "historical": [
+          "James Arminius",
+          "John Wesley"
+        ],
+        "modern": [
+          "Roger E. Olson",
+          "I. Howard Marshall",
+          "William W. Klein"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "John Calvin",
+      "title": "Institutes of the Christian Religion",
+      "year": 1559,
+      "note": "Primary systematic source for the Reformed doctrine of election."
+    },
+    {
+      "author": "James Arminius",
+      "title": "The Works of James Arminius",
+      "note": "Primary source for Arminian theology on election and grace."
+    },
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    },
+    {
+      "author": "John Piper",
+      "title": "The Justification of God: An Exegetical and Theological Study of Romans 9:1-23",
+      "year": 1993,
+      "note": "Exegetical defense of unconditional individual election in Romans 9."
+    },
+    {
+      "author": "William W. Klein",
+      "title": "The New Chosen People: A Corporate View of Election",
+      "year": 1990,
+      "note": "Exegetical case for corporate election in the Pauline epistles."
+    },
+    {
+      "author": "John Owen",
+      "title": "The Death of Death in the Death of Christ",
+      "year": 1647,
+      "note": "Classical defense of definite atonement."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Kept by the Power of God: A Study of Perseverance and Falling Away",
+      "year": 1969,
+      "note": "Exegetical case that genuine apostasy is possible."
+    }
+  ]
+}

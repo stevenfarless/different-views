@@ -1,0 +1,170 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/john-14-28",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "The Father is greater than I",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 14,
+      "verse_start": 28,
+      "verse_end": 28,
+      "reference": "John 14:28"
+    }
+  ],
+  "question": "Does Jesus saying the Father is greater than I describe his incarnate condition, an eternal order of authority, or both?",
+  "framing": "In plain terms, comforting his disciples before his departure, Jesus says they should rejoice that he is going to the Father, for the Father is greater than I. The same Gospel says the Word was God and that Jesus and the Father are one. Readers must fit greater together with one, and the two views fit them differently.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "Greater describes the Son in his incarnate mission and humiliation, on his way back to the Father's glory. It does not state an eternal rank within God.",
+      "arguments": [
+        {
+          "claim": "The setting is departure and return.",
+          "detail": "Jesus is speaking as the sent, soon-to-suffer mediator who will return to the Father. Comparison with the Father in glory fits that incarnate condition.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 14,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 14:28"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 11,
+              "reference": "Philippians 2:5-11"
+            }
+          ]
+        },
+        {
+          "claim": "John also states unity and equality.",
+          "detail": "I and the Father are one, and the Son is honored just as the Father. Greater cannot mean lesser in deity, and classical theology locates the difference in the economy rather than eternal authority.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the eternal-order reply: a single comparative in a farewell discourse, without any statement that it holds eternally, is a thin basis for restructuring the doctrine of God. The incarnate reading follows the passage's own setting."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "The saying is consistent with an eternal order in which the Father holds authority and the Son submits, without the Son being lesser in essence. It should not be explained away as only about the incarnation.",
+      "arguments": [
+        {
+          "claim": "Greater is stated without qualification in the text.",
+          "detail": "Jesus does not say greater than my human nature. EFS argues the plain statement should be allowed to describe the Father-Son relation, with equality of essence supplied by other texts.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 14,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 14:28"
+            }
+          ]
+        },
+        {
+          "claim": "The pattern is cumulative.",
+          "detail": "Greater here, sent and obeying elsewhere, headship in 1 Corinthians 11, and subjection in 1 Corinthians 15 form a pattern that EFS reads as one eternal relation showing itself in the mission.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 14,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 14:28"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "1 Corinthians 11:2-3"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "1 Corinthians 15:24-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the incarnate reply: EFS agrees the Son speaks as incarnate mediator. The question is whether the mission conceals the eternal relation or reveals it, and the density of the pattern favors revelation."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "meizon",
+      "language": "Greek",
+      "original": "μείζων",
+      "note": "Greater. The comparative in John 14:28. Whether it compares essence, glory, role, or incarnate condition is the dispute."
+    },
+    {
+      "term": "poreuomai",
+      "language": "Greek",
+      "original": "πορεύομαι",
+      "note": "To go or depart. Jesus speaks of going to the Father, the mission setting classical readers stress."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Kevin Giles",
+      "title": "The Eternal Generation of the Son",
+      "year": 2012,
+      "note": "Defends eternal generation against subordinationist accounts."
+    },
+    {
+      "author": "Wayne Grudem",
+      "title": "Systematic Theology: An Introduction to Biblical Doctrine",
+      "year": 2020,
+      "note": "Presents eternal functional subordination within a complementarian framework."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/john-5-17-23",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/john-10-30"
+  ]
+}

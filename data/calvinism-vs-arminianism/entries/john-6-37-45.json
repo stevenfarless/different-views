@@ -1,0 +1,142 @@
+{
+  "id": "calvinism-vs-arminianism/john-6-37-45",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "All the Father gives me will come",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 6,
+      "verse_start": 37,
+      "verse_end": 45,
+      "reference": "John 6:37-45"
+    }
+  ],
+  "question": "When Jesus says all the Father gives him will come and no one can come unless drawn, is the drawing an effectual act for specific people or a universal appeal?",
+  "framing": "After feeding the crowd, Jesus tells them they seek him for bread, not because they saw signs. He then speaks of the Father giving people to him, of coming and never being cast out, and of being drawn by the Father. The chain from giving to coming to being raised is the heart of the dispute.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "The Father gives specific people to the Son, all of them come, none is cast out or lost, and the drawn are raised at the last day. The movement is effectual throughout.",
+      "arguments": [
+        {
+          "claim": "Giving precedes and guarantees coming.",
+          "detail": "All that the Father gives me will come to me, and whoever comes I will never cast out. The giving is the Father's act toward definite people, and its outcome, coming, is stated without exception.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 6,
+              "verse_start": 37,
+              "verse_end": 39,
+              "reference": "John 6:37-39"
+            }
+          ]
+        },
+        {
+          "claim": "Drawing ends in resurrection.",
+          "detail": "No one can come unless the Father draws him, and Jesus adds, I will raise him up at the last day. The drawn person arrives at glorification, which fits an effectual drawing rather than a resistible invitation many refuse.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 6,
+              "verse_start": 44,
+              "verse_end": 44,
+              "reference": "John 6:44"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the universal drawing of John 12:32: Calvinists argue the contexts differ. There Christ lifted up draws all people in the sense of all kinds, Jew and Gentile, as the surrounding verses about Greeks seeking Jesus suggest. John 6 speaks of a giving and drawing that unfailingly results in coming and resurrection."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "Jesus describes the reliability of God's purpose and provision, not a mechanism that overrides the will. The drawing is God's universal appeal through the gospel.",
+      "arguments": [
+        {
+          "claim": "The same drawing verb is used of all people.",
+          "detail": "Jesus later says, when I am lifted up, I will draw all people to myself, using the same verb as John 6:44. Drawing therefore need not be a selective irresistible act.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 12,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "John 12:32"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 6,
+              "verse_start": 44,
+              "verse_end": 44,
+              "reference": "John 6:44"
+            }
+          ]
+        },
+        {
+          "claim": "Coming remains a genuine human act in the passage.",
+          "detail": "Whoever comes, whoever believes, has eternal life, and the crowd is rebuked for not believing. The passage addresses real refusal, which fits a drawing that can be resisted.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 6,
+              "verse_start": 35,
+              "verse_end": 36,
+              "reference": "John 6:35-36"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 6,
+              "verse_start": 40,
+              "verse_end": 40,
+              "reference": "John 6:40"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the unbroken chain: Arminians read all the Father gives me will come as describing God's purpose from his side. Everyone the Father intends to give, within his sovereign plan that salvation is through faith, does in fact come, because the provision in Christ is adequate and the offer genuine. The text states the outcome, not the irresistibility of the means."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "helkuo",
+      "language": "Greek",
+      "original": "ἑλκύω",
+      "note": "To draw or drag. Used in John 6:44 for the Father drawing people to the Son, and in John 12:32 for Christ drawing all people."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John Piper",
+      "title": "The Justification of God: An Exegetical and Theological Study of Romans 9:1-23",
+      "year": 1993,
+      "note": "Exegetical defense of unconditional individual election in Romans 9."
+    },
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    },
+    {
+      "author": "John Calvin",
+      "title": "Institutes of the Christian Religion",
+      "year": 1559,
+      "note": "Primary systematic source for the Reformed doctrine of election."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/john-10-27-29",
+    "calvinism-vs-arminianism/1-timothy-2-3-6"
+  ]
+}

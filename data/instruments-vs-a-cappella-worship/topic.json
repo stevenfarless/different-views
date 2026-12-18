@@ -1,0 +1,125 @@
+{
+  "id": "instruments-vs-a-cappella-worship",
+  "schema_version": "0.3.0",
+  "title": "Instruments vs. A Cappella Worship",
+  "question": "May musical instruments accompany congregational singing in the public worship of the church, or should that singing be unaccompanied?",
+  "description": "In plain terms: everyone in this debate agrees the congregation should sing. The question is whether instruments may accompany that singing. Instrumental worship says yes, usually on the ground that the Old Testament authorizes instrumental praise and that accompaniment helps the commanded singing without adding a new act of worship. A cappella worship, singing with voices only, says public worship should follow the forms authorized for the new-covenant church, and that instruments, tied to Israel's temple service and never prescribed for the church, lack that authorization. Two related terms need care. An element of worship is an act that constitutes worship, such as singing or prayer. A circumstance is a practical arrangement around an element, such as the time and place of meeting. Much of the debate is whether accompaniment is a circumstance of singing or an added element. A cappella practice also comes in two forms that should not be confused: a preference for unaccompanied singing, and the stronger claim that instruments are not permitted. Only the stronger claim is the position in this topic. Instrumental worship is the dominant practice in most churches today. Exclusive a cappella worship is a minority position, held with different reasoning in traditions such as Churches of Christ and some Reformed Presbyterian churches, and early Christian practice is disputed evidence rather than a settled record.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Instrumental worship",
+      "plain": "Congregational singing accompanied or supported by musical instruments.",
+      "detail": "Its defenders usually say the instrument serves the singing rather than becoming a separate act of worship. Whether that description settles its status is the contested point."
+    },
+    {
+      "term": "A cappella worship",
+      "plain": "Congregational singing with human voices only, without instrumental accompaniment.",
+      "detail": "As a preference it is compatible with permitting instruments. As the position in this topic it is exclusive: instruments should not be used in public worship."
+    },
+    {
+      "term": "Regulative principle of worship",
+      "plain": "The principle that the church must worship God according to the forms he has appointed in Scripture, not forms invented by the church.",
+      "detail": "It is related to, but stricter than, the normative principle, which permits what Scripture does not forbid. Both sides in this topic often affirm the regulative principle and disagree about how it classifies accompaniment."
+    },
+    {
+      "term": "Element and circumstance",
+      "plain": "An element is an act that constitutes worship, such as singing, prayer, or preaching. A circumstance is a practical condition around an element, such as time, place, or seating.",
+      "detail": "These are introduced together because the classification decides much of the argument. If accompaniment is a circumstance of singing, it needs no separate command. If it is an element, it does."
+    },
+    {
+      "term": "Ceremonial worship",
+      "plain": "The appointed temple service of Israel, including priesthood, sacrifices, and Levitical musicians, fulfilled and ended in Christ on the usual Christian reading.",
+      "detail": "The dispute is whether temple instruments belonged to this temporary order in a way that prevents their use as accompaniment now, or whether praise with instruments can be distinguished from the sacrificial system."
+    },
+    {
+      "term": "Psallo",
+      "also_called": "Psallō",
+      "plain": "A Greek verb used for singing praise, with an older history of plucking strings.",
+      "detail": "Its history does not settle its meaning in the New Testament. Neither side can rest its case on this word alone, which is why it is flagged here rather than treated as decisive."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Instruments vs. A Cappella Worship",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "Instruments may accompany congregational singing. The Old Testament positively authorizes instrumental praise, the New Testament commands singing without requiring it to be unaccompanied, and accompaniment that supports the congregation's voice is a circumstance of the commanded element of singing rather than a new element. This is the dominant practice in most churches today, including many that affirm the regulative principle of worship.",
+      "proponents": {
+        "historical": [
+          "Martin Luther",
+          "Isaac Watts"
+        ],
+        "modern": [
+          "Dan G. McCartney"
+        ]
+      }
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "Public worship should be sung with voices only. New-covenant worship follows new-covenant authorization, temple instruments belonged to Israel's ceremonial order, and the New Testament prescribes vocal singing without prescribing accompaniment. This is a minority position today. Its defenders reason in more than one way: some rest mainly on New Testament silence under the regulative principle, others mainly on the covenantal status of temple music, and the two rationales should not be treated as identical.",
+      "proponents": {
+        "historical": [
+          "John Calvin",
+          "Huldrych Zwingli"
+        ],
+        "modern": [
+          "Everett Ferguson",
+          "Ashby L. Camp",
+          "G. I. Williamson"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Dan G. McCartney",
+      "title": "Music and the Worship of the Living God",
+      "year": 2002,
+      "note": "Argues accompaniment can be a circumstance of congregational singing."
+    },
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "Ashby L. Camp",
+      "title": "Beyond the Argument from Silence: A Covenantal View of A Cappella Worship",
+      "year": 2006,
+      "note": "Develops the covenantal argument linking temple instruments to the old-covenant order."
+    },
+    {
+      "author": "James W. McKinnon",
+      "title": "The Temple, the Church Fathers and Early Western Chant",
+      "year": 1998,
+      "note": "Historical study emphasizing the vocal character of early Western worship."
+    },
+    {
+      "author": "David Shirt",
+      "title": "Sing Psalms to the Lord with the Harp: Attitudes to Musical Instruments in Early Christianity to 680 A.D.",
+      "year": 2016,
+      "note": "Challenges broad claims of universal early non-use of instruments."
+    },
+    {
+      "author": "Westminster Confession of Faith",
+      "title": "Chapters 1.6 and 21.1",
+      "year": 1646,
+      "note": "Confessional statement of the regulative principle and of circumstances of worship."
+    },
+    {
+      "author": "Second London Baptist Confession of Faith",
+      "title": "Chapter 22, Of Religious Worship and the Sabbath Day",
+      "year": 1689,
+      "note": "Baptist confessional statement that acceptable worship is limited by God's revealed will."
+    }
+  ]
+}

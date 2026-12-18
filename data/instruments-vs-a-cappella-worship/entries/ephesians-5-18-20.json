@@ -1,0 +1,162 @@
+{
+  "id": "instruments-vs-a-cappella-worship/ephesians-5-18-20",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "Singing and making melody",
+  "passages": [
+    {
+      "book": "EPH",
+      "book_slug": "ephesians",
+      "chapter": 5,
+      "verse_start": 18,
+      "verse_end": 20,
+      "reference": "Ephesians 5:18-20"
+    }
+  ],
+  "question": "Does the command to sing and make melody to the Lord leave room for instrumental accompaniment, or prescribe vocal praise as the church's music?",
+  "framing": "In plain terms, Paul contrasts drunkenness with being filled with the Spirit, speaking to one another in psalms, hymns, and spiritual songs, singing and making melody in the heart to the Lord. The phrase making melody uses the verb psallo, whose history involves strings. Readers dispute both the word and the silence about instruments.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "The command establishes singing and its mutual, thankful character. It does not say unaccompanied, and accompaniment can serve the speaking to one another that Paul describes.",
+      "arguments": [
+        {
+          "claim": "No exclusive arrangement is prescribed.",
+          "detail": "Paul specifies the songs, the direction, and the heart. He does not specify voices only, so an exclusive rule must come from a broader principle rather than this text.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            }
+          ]
+        },
+        {
+          "claim": "Psallo at least does not exclude instruments.",
+          "detail": "The verb's background in string playing means the vocabulary of praise was not originally voice-only, even if the word cannot prove accompaniment was used.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the silence reply: silence excludes accompaniment only if accompaniment is an element needing its own command. If it is a circumstance of singing, the command to sing is the warrant it needs."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "The passage prescribes vocal, mutual, word-filled praise. In its New Testament usage psallo means singing, and no instrument is authorized alongside it.",
+      "arguments": [
+        {
+          "claim": "Psallo here means singing, not playing.",
+          "detail": "By this period the verb is used for singing praise, including in contexts with no instrument in view. Lexical history cannot supply an authorization the text does not give.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "1 Corinthians 14:15"
+            }
+          ]
+        },
+        {
+          "claim": "The pattern is consistently vocal.",
+          "detail": "Speaking to one another, singing in the heart, and giving thanks describe the congregation's own voices. Read with the regulative principle, that appointed pattern excludes an unappointed addition.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 20,
+              "reference": "Ephesians 5:18-20"
+            },
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the no-exclusion reply: the regulative principle does not require an explicit prohibition. It requires positive warrant, and this text gives warrant for singing, not for accompaniment as a separate musical act."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "psallo",
+      "language": "Greek",
+      "original": "ψάλλω",
+      "note": "To sing praise, from an older sense of plucking strings. Its meaning in Ephesians 5:19 is disputed and cannot carry either case alone."
+    },
+    {
+      "term": "kardia",
+      "language": "Greek",
+      "original": "καρδία",
+      "note": "Heart. Making melody in the heart stresses inward, sincere praise, which a cappella readers connect with vocal worship and instrumental readers with the manner of singing."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Dan G. McCartney",
+      "title": "Music and the Worship of the Living God",
+      "year": 2002,
+      "note": "Argues accompaniment can be a circumstance of congregational singing."
+    },
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "Ashby L. Camp",
+      "title": "Beyond the Argument from Silence: A Covenantal View of A Cappella Worship",
+      "year": 2006,
+      "note": "Develops the covenantal argument linking temple instruments to the old-covenant order."
+    },
+    {
+      "author": "Second London Baptist Confession of Faith",
+      "title": "Chapter 22, Of Religious Worship and the Sabbath Day",
+      "year": 1689,
+      "note": "Baptist confessional statement that acceptable worship is limited by God's revealed will."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/1-corinthians-14-15",
+    "instruments-vs-a-cappella-worship/colossians-3-16"
+  ]
+}

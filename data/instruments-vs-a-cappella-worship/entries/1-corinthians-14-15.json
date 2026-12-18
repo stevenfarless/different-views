@@ -1,0 +1,146 @@
+{
+  "id": "instruments-vs-a-cappella-worship/1-corinthians-14-15",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "Sing with spirit and understanding",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 14,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "1 Corinthians 14:15"
+    }
+  ],
+  "question": "Does Paul's concern for intelligible, edifying singing support accompaniment that helps the congregation, or point to voices and words as the appointed means?",
+  "framing": "In plain terms, in a chapter about order and edification in the assembly, Paul says he will sing with his spirit and with his understanding. Both views claim the verse's principle: worship should build up the congregation intelligibly. They disagree about whether instruments serve that principle or add something beyond the appointed vocal means.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "The test Paul gives is edification and understanding. Accompaniment that helps a congregation sing together, in tune and in time, serves that test.",
+      "arguments": [
+        {
+          "claim": "Accompaniment can aid intelligible participation.",
+          "detail": "Pitch, rhythm, and musical structure help ordinary singers join in. On the circumstance account, that aid belongs with other practical arrangements for orderly worship.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "1 Corinthians 14:15"
+            }
+          ]
+        },
+        {
+          "claim": "Paul regulates manner, not musical means.",
+          "detail": "The chapter restricts uninterpreted tongues and disorder. It does not address instruments, so it cannot be used as a direct prohibition of accompaniment.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "1 Corinthians 14:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the appointed-means reply: usefulness alone is not the argument. The argument is that accompaniment serves the commanded element, and Paul's edification test is then met rather than bypassed."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "Paul locates the value of singing in words understood by the mind and shared for edification. An added musical performance contributes sound without words and needs its own warrant.",
+      "arguments": [
+        {
+          "claim": "The emphasis falls on voice, words, and understanding.",
+          "detail": "Singing teaches and admonishes because words are heard and grasped. Instruments add a distinct musical component that does none of that work.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "1 Corinthians 14:15"
+            },
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            }
+          ]
+        },
+        {
+          "claim": "Usefulness does not equal authorization.",
+          "detail": "Many helpful additions could be imagined. Under the regulative principle, a practice must be shown to be a circumstance of singing, not merely beneficial, before it belongs in public worship.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "1 Corinthians 14:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the circumstance reply: support does not automatically make something a circumstance. Instruments are optional, audible, and musically distinct, so their classification must be argued rather than assumed from their helpfulness."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "psallo",
+      "language": "Greek",
+      "original": "ψάλλω",
+      "note": "To sing praise. Its older sense involved plucking strings, but by New Testament times it commonly meant singing. The word alone settles neither side."
+    },
+    {
+      "term": "nous",
+      "language": "Greek",
+      "original": "νοῦς",
+      "note": "Mind or understanding. Paul insists singing engage the mind, which both sides use in arguing about edification."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Dan G. McCartney",
+      "title": "Music and the Worship of the Living God",
+      "year": 2002,
+      "note": "Argues accompaniment can be a circumstance of congregational singing."
+    },
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "Ashby L. Camp",
+      "title": "Beyond the Argument from Silence: A Covenantal View of A Cappella Worship",
+      "year": 2006,
+      "note": "Develops the covenantal argument linking temple instruments to the old-covenant order."
+    },
+    {
+      "author": "Westminster Confession of Faith",
+      "title": "Chapters 1.6 and 21.1",
+      "year": 1646,
+      "note": "Confessional statement of the regulative principle and of circumstances of worship."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/matthew-26-30",
+    "instruments-vs-a-cappella-worship/ephesians-5-18-20"
+  ]
+}

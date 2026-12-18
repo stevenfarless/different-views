@@ -1,0 +1,198 @@
+{
+  "id": "egalitarianism-vs-complementarianism/1-timothy-2-11-15",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "I do not permit a woman to teach",
+  "passages": [
+    {
+      "book": "1TI",
+      "book_slug": "1-timothy",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 15,
+      "reference": "1 Timothy 2:11-15"
+    }
+  ],
+  "question": "Is the restriction on women teaching or exercising authority over men a permanent rule grounded in creation, or a targeted response to false teaching in Ephesus?",
+  "framing": "In plain terms, this is the most direct text in the debate. Paul says a woman should learn quietly, that he does not permit a woman to teach or to exercise authority over a man, and he appeals to Adam being formed first and Eve being deceived. Everything turns on the rare word authentein, on the letter's false-teaching setting, and on whether the Genesis appeal makes the rule permanent.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "The restriction targets domineering, false teaching by particular women in Ephesus. Authentein suggests usurping authority, and the Genesis appeal is applied to that occasion.",
+      "arguments": [
+        {
+          "claim": "Authentein is rare and often negative.",
+          "detail": "The word occurs nowhere else in the New Testament, and much of its wider usage involves domineering or acting on one's own authority. That fits a ban on abusive self-assertion rather than ordinary teaching office.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            }
+          ]
+        },
+        {
+          "claim": "The letter's occasion is false teaching involving women.",
+          "detail": "First Timothy warns about people led astray and spreading error, and women in Ephesus appear among those targeted and propagating it. A targeted restriction fits that setting.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            },
+            {
+              "book": "2TI",
+              "book_slug": "2-timothy",
+              "chapter": 3,
+              "verse_start": 6,
+              "verse_end": 7,
+              "reference": "2 Timothy 3:6-7"
+            }
+          ]
+        },
+        {
+          "claim": "Creation appeals can serve cultural applications.",
+          "detail": "Paul also uses creation reasoning for head coverings in 1 Corinthians 11, which most complementarians do not treat as a permanent dress rule. So a Genesis appeal alone does not prove permanence.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 16,
+              "reference": "1 Corinthians 11:2-16"
+            },
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the lexical reply: even if authentein can mean ordinary authority in some texts, its rarity and the Ephesian occasion keep the narrower reading live, and the wider pattern of women teaching and prophesying must be weighed rather than set aside."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "The restriction is stated plainly and grounded in creation and the fall, not in Ephesian culture. It reserves the authoritative teaching office for men in every church.",
+      "arguments": [
+        {
+          "claim": "The grounds given are creation and fall.",
+          "detail": "Paul does not say because of the false teachers or because of local custom. He says Adam was formed first and Eve was deceived, which signals a lasting order.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 18,
+              "verse_end": 24,
+              "reference": "Genesis 2:18-24"
+            }
+          ]
+        },
+        {
+          "claim": "Authentein can mean ordinary authority.",
+          "detail": "Surveys of the word's usage include having authority over and ruling, not only domineering. The negative-only reading is lexically thinner than egalitarian arguments often suggest.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            }
+          ]
+        },
+        {
+          "claim": "The next chapter assumes male elders.",
+          "detail": "The qualifications that follow describe the overseer as a one-woman man managing his household, fitting a male officeholder and confirming the restriction's scope.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 3,
+              "verse_start": 1,
+              "verse_end": 7,
+              "reference": "1 Timothy 3:1-7"
+            },
+            {
+              "book": "TIT",
+              "book_slug": "titus",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 9,
+              "reference": "Titus 1:5-9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the occasion reading: false teaching explains why Paul wrote, not why he grounded the rule in Genesis. A local problem can prompt a general instruction, and the elder qualifications show the instruction taking institutional form."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "authentein",
+      "language": "Greek",
+      "original": "αὐθεντεῖν",
+      "note": "To exercise authority, domineer, or usurp, depending on the reading. It occurs once in the New Testament, and its sense is a central hinge."
+    },
+    {
+      "term": "didasko",
+      "language": "Greek",
+      "original": "διδάσκω",
+      "note": "To teach. Whether the teaching restricted here is all teaching of men, or authoritative doctrinal teaching in the assembly, is disputed."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "Andreas J. Köstenberger and Thomas R. Schreiner, eds.",
+      "title": "Women in the Church: An Analysis and Application of 1 Timothy 2:9-15",
+      "year": 2016,
+      "note": "A major complementarian study of the central restriction passage."
+    },
+    {
+      "author": "Philip B. Payne",
+      "title": "Man and Woman, One in Christ: An Exegetical and Theological Study of Paul's Letters",
+      "year": 2009,
+      "note": "An egalitarian reading of Paul's letters."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/1-corinthians-14-33-36",
+    "egalitarianism-vs-complementarianism/romans-16-1-7"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/revelation-6-9-11",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "Souls under the altar cry, How long?",
+  "passages": [
+    {
+      "book": "REV",
+      "book_slug": "revelation",
+      "chapter": 6,
+      "verse_start": 9,
+      "verse_end": 11,
+      "reference": "Revelation 6:9-11"
+    }
+  ],
+  "question": "Do the martyrs' souls under the altar depict conscious dead awaiting vindication, or symbolize shed blood calling for justice?",
+  "framing": "When the fifth seal opens, John sees the souls of those slain for the word of God under the altar. They cry out for judgment, receive white robes, and are told to rest a little longer until the number of martyrs is complete. The scene is apocalyptic vision, and how its symbolism maps to reality is the dispute.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "Deceased martyrs remember, speak, petition, receive robes, and wait while history continues. Symbolism in the imagery does not make the consciousness unreal.",
+      "arguments": [
+        {
+          "claim": "The martyrs act as conscious persons.",
+          "detail": "They remember their deaths, ask how long, understand the answer, and wait for a future completion. That is memory, speech, and expectation before the final judgment.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 6,
+              "verse_start": 9,
+              "verse_end": 11,
+              "reference": "Revelation 6:9-11"
+            }
+          ]
+        },
+        {
+          "claim": "Symbolic form can depict real conditions.",
+          "detail": "The altar location evokes sacrificial blood, but a vision can use sacrificial imagery to show actual martyrs consciously awaiting public vindication, just as Hebrews places perfected righteous spirits in the present heavenly assembly.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 6,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Revelation 6:9"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 12,
+              "verse_start": 22,
+              "verse_end": 24,
+              "reference": "Hebrews 12:22-24"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the personified-blood reading: Abel's blood cries from the ground as a figure of speech in a narrative. Here the souls converse, receive garments, and are told to rest, which is a sustained depiction of persons, not a single idiom."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "Souls under an altar evoke sacrificial blood poured at its base. The cry is the biblical idiom of innocent blood calling for justice, not a report on the intermediate state.",
+      "arguments": [
+        {
+          "claim": "The imagery is sacrificial, not anthropological.",
+          "detail": "Blood was poured at the base of the altar, and Scripture already pictures shed blood crying out, as Abel's did. Souls under the altar is that idiom in visionary form.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 6,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Revelation 6:9-10"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 4,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "Genesis 4:10"
+            }
+          ]
+        },
+        {
+          "claim": "Apocalyptic visions should not override direct statements.",
+          "detail": "Revelation's beasts, horns, and seals are symbols requiring interpretation. A doctrine of the dead's consciousness built on a vision, against Ecclesiastes and the sleep pattern, reverses the order of evidence.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 9,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "Ecclesiastes 9:5-6"
+            },
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the sustained-depiction argument: visions sustain symbolic action throughout Revelation, including a Lamb with seven eyes and a woman clothed with the sun. Sustained depiction inside a vision does not by itself settle what is literal outside it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "psyche",
+      "language": "Greek",
+      "original": "ψυχή",
+      "note": "Soul or life. The souls of the martyrs in verse 9, slain for the word of God."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "Anthony A. Hoekema",
+      "title": "The Bible and the Future",
+      "year": 1979,
+      "note": "Reformed account distinguishing the intermediate state from the final state."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/luke-16-19-31",
+    "conscious-intermediate-state-vs-soul-sleep/philippians-1-21-24",
+    "conscious-intermediate-state-vs-soul-sleep/ecclesiastes-9-5-6"
+  ]
+}

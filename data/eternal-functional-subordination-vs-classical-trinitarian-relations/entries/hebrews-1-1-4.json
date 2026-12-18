@@ -1,0 +1,162 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/hebrews-1-1-4",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "The radiance of God's glory",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 4,
+      "reference": "Hebrews 1:1-4"
+    }
+  ],
+  "question": "Does the Son as radiance of God's glory and exact imprint of his nature support distinction by eternal generation, or leave room for eternal authority alongside equality?",
+  "framing": "In plain terms, Hebrews opens by saying God has spoken by his Son, through whom he made the ages, who is the radiance of God's glory and exact imprint of his nature, upholding the universe, and who sat down after making purification. The passage is a classic source for eternal generation language and for the Son's full deity.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "Radiance and imprint language describes the Son's eternal relation of origin: from the Father, sharing his exact nature, without rank or lesser glory.",
+      "arguments": [
+        {
+          "claim": "Radiance implies origin without inferiority.",
+          "detail": "As radiance is from light and shares its nature, the Son is from the Father eternally and is exactly what the Father is. That is eternal generation in picture form.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "Hebrews 1:1-4"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            }
+          ]
+        },
+        {
+          "claim": "The Son upholds the universe and receives worship.",
+          "detail": "Creator, sustainer, and seated in majesty, the Son is presented with divine works and honor. No authority over him is stated in God's eternal life.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "Hebrews 1:1-4"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the supplementation reply: if generation already distinguishes Father and Son while preserving equality, adding eternal authority is an extra category that must justify itself and show it does not alter the structure confessed here."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "The passage secures equality of essence, which EFS affirms. It does not address personal order, so it neither states nor excludes eternal authority and submission.",
+      "arguments": [
+        {
+          "claim": "Equality is common ground, not the disputed point.",
+          "detail": "Exact imprint rules out ontological subordination. EFS denies that as firmly as classical theology does, so the passage does not decide between them.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "Hebrews 1:1-4"
+            }
+          ]
+        },
+        {
+          "claim": "Origin language and order language can coexist.",
+          "detail": "Some EFS defenders retain eternal generation and treat submission as how the Son's origin relation is expressed. On that formulation Hebrews 1 is fully affirmed alongside the obedience pattern.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "Hebrews 1:1-4"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "1 Corinthians 15:24-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the extra-category reply: specification is not necessarily addition. If authority language names how the begotten Son eternally relates to the Father, the question is whether that specification is legitimate, not whether Hebrews states it in so many words."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "apaugasma",
+      "language": "Greek",
+      "original": "ἀπαύγασμα",
+      "note": "Radiance or effulgence. The Son is the radiance of God's glory, classic language for eternal generation."
+    },
+    {
+      "term": "charakter",
+      "language": "Greek",
+      "original": "χαρακτήρ",
+      "note": "Exact imprint or representation. The Son is the exact imprint of God's nature, affirming full equality of essence."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Kevin Giles",
+      "title": "The Eternal Generation of the Son",
+      "year": 2012,
+      "note": "Defends eternal generation against subordinationist accounts."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    },
+    {
+      "author": "Lewis Ayres",
+      "title": "Nicaea and Its Legacy: An Approach to Fourth-Century Trinitarian Theology",
+      "year": 2004,
+      "note": "A historical study of Nicene trinitarian theology."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/philippians-2-5-11",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/genesis-1-26-28"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "monism-vs-dualism",
+  "schema_version": "0.3.0",
+  "title": "Monism (Holism) vs. Dualism: What a Human Person Is",
+  "question": "Is a human person one unified embodied whole with no separable soul, or a body and a soul that can exist apart for a time?",
+  "description": "In plain terms: when a person dies, does the whole person cease to live until God raises them, or does a soul or spirit leave the body and live on while awaiting resurrection? Both views affirm that God created human beings, that the body is good and not a prison, and that bodily resurrection, not escape from the body, is the final hope. They disagree about what a person is made of. Monism, in the form covered here, says the person is one unified embodied whole, so there is no immaterial soul able to exist on its own apart from the body. Dualism says the person has a material body and an immaterial soul or spirit, and that the soul can exist apart from the body between death and resurrection. A related but distinct question is whether the dead are conscious in that interval, covered in the soul sleep topic. The two questions overlap but are not identical, since some monists hold that God sustains conscious fellowship after death without a naturally separable soul.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Monism",
+      "also_called": "Anthropological monism",
+      "plain": "The belief that a human person is one unified embodied whole, with no immaterial soul that can exist apart from the body.",
+      "detail": "In this dataset the word is about human beings, not about reality as a whole. The form developed here is a physicalist form, explained next."
+    },
+    {
+      "term": "Physicalism",
+      "plain": "The belief that everything about a person, including thought and spiritual life, is physical or wholly dependent on the physical.",
+      "detail": "Physicalism is one form of monism, not a synonym for it. Monism in philosophy is broader and does not by itself say the one reality is physical."
+    },
+    {
+      "term": "Holism",
+      "plain": "The belief that a human being is an integrated whole, body and inner life together, rather than a soul temporarily housed in a body.",
+      "detail": "Holism by itself does not settle the debate. A holistic dualist also affirms the integrated whole during embodied life, while holding that the soul can survive death in an incomplete state. That is why holism and monism are related but distinct terms."
+    },
+    {
+      "term": "Dualism",
+      "also_called": "Substance dualism",
+      "plain": "The belief that a person consists of two distinct things, a material body and an immaterial soul or spirit, and that the soul can exist apart from the body.",
+      "detail": "Classical substance dualism treats the soul as the seat of personal identity. It has been the dominant view through most of church history."
+    },
+    {
+      "term": "Holistic dualism",
+      "plain": "The belief that body and soul form one integrated person in normal life, but that the soul can survive bodily death in a reduced, incomplete state until resurrection.",
+      "detail": "This is a qualified form of dualism, not a midpoint that avoids the question. It answers yes to a separable soul and yes to the body's importance, where monism answers no to the first."
+    },
+    {
+      "term": "Intermediate state",
+      "plain": "The time between a person's death and the general resurrection, and the question of what condition the person is in during that time.",
+      "detail": "Whether that state is conscious is a separate topic. This topic asks what kind of being could be in such a state at all."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Monism vs. Dualism - Biblical Anthropology",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "A person is a unified embodied whole. Words like soul and spirit in Scripture describe the living person, their life, or God's breath in them, not a separable immaterial substance. This claim is called anthropological monism, and in its physicalist form it holds that mental and spiritual life is mediated through the body. Death is therefore the death of the whole person, and resurrection is God restoring the whole person. This is a minority position in church history, though it has gained ground in recent biblical scholarship.",
+      "proponents": {
+        "historical": [],
+        "modern": [
+          "Joel B. Green",
+          "Nancey Murphy",
+          "Kevin Corcoran"
+        ]
+      }
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "A person is a body and an immaterial soul or spirit, genuinely united in earthly life but capable of separation at death. This claim is called dualism, and its qualified form, holistic dualism, stresses that the separated soul is incomplete and awaits reunion with the body at resurrection. Dualism in some form has been the dominant teaching of the church through most of its history.",
+      "proponents": {
+        "historical": [
+          "Augustine of Hippo",
+          "Thomas Aquinas",
+          "Westminster Confession of Faith"
+        ],
+        "modern": [
+          "John W. Cooper",
+          "J. P. Moreland",
+          "Richard Swinburne"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    },
+    {
+      "author": "Hans Walter Wolff",
+      "title": "Anthropology of the Old Testament",
+      "year": 1974,
+      "note": "Standard study of Hebrew words for the person."
+    },
+    {
+      "author": "J. P. Moreland and Scott B. Rae",
+      "title": "Body and Soul: Human Nature and the Crisis in Ethics",
+      "year": 2000,
+      "note": "Philosophical and ethical case for substance dualism."
+    },
+    {
+      "author": "Nancey Murphy",
+      "title": "Bodies and Souls, or Spirited Bodies?",
+      "year": 2006,
+      "note": "Defense of non-reductive physicalism."
+    },
+    {
+      "author": "Kevin Corcoran",
+      "title": "Rethinking Human Nature: A Christian Materialist Alternative to the Soul",
+      "year": 2006,
+      "note": "Constitution-view physicalism aimed at preserving resurrection and identity."
+    }
+  ]
+}

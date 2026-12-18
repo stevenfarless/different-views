@@ -1,0 +1,154 @@
+{
+  "id": "classical-theism-vs-open-theism/psalm-139-1-6",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "You know my thoughts from afar",
+  "passages": [
+    {
+      "book": "PSA",
+      "book_slug": "psalm",
+      "chapter": 139,
+      "verse_start": 1,
+      "verse_end": 6,
+      "reference": "Psalm 139:1-6"
+    }
+  ],
+  "question": "Does God's complete knowledge of the psalmist, including words not yet spoken, extend to certain knowledge of all future free choices?",
+  "framing": "In plain terms, the psalmist marvels that God has searched and known him, knows his sitting and rising, perceives his thoughts, and knows a word before it is on his tongue. Both views affirm God's intimate, perfect knowledge of persons. They disagree about whether knowledge of present thoughts and character settles knowledge of future free acts.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "The psalm's picture of total knowledge, reaching even to unspoken words, fits a God whose knowledge is complete and unchanging, not one who waits to see what creatures do.",
+      "arguments": [
+        {
+          "claim": "Knowledge precedes the act described.",
+          "detail": "A word is known before it is spoken. That priority in the text matches eternal knowledge registering what free creatures will do, without causing them to do it.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 139,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 139:1-6"
+            }
+          ]
+        },
+        {
+          "claim": "Such knowledge is too wonderful, not revisable.",
+          "detail": "The psalmist treats God's knowledge as a fixed wonder beyond attainment, not as a running update. Classical theism reads that as one more witness to exhaustive, unchanging knowledge.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 139,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 139:1-6"
+            },
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 46,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the present-knowledge reply: the psalm may not be a treatise on the future, but its direction is toward more knowledge, not less, and it gives no hint of a boundary at future free acts."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "The psalm celebrates God's perfect knowledge of the psalmist as he is. Knowing thoughts, character, and even a word about to be spoken does not by itself prove knowledge of every future free choice as settled.",
+      "arguments": [
+        {
+          "claim": "The knowledge described is present and personal.",
+          "detail": "Sitting, rising, paths, thoughts, and a word forming on the tongue are present realities God knows exhaustively. Open theism affirms all of that without remainder.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 139,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 139:1-6"
+            }
+          ]
+        },
+        {
+          "claim": "Character knowledge yields certain prediction only where character settles the act.",
+          "detail": "God knows each person perfectly and knows every possibility and probability. Where a choice is genuinely free, perfect knowledge of the person still leaves the choice open until made.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 139,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 139:1-6"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 6,
+              "verse_start": 5,
+              "verse_end": 7,
+              "reference": "Genesis 6:5-7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the direction reply: moving from intimate present knowledge to exhaustive future certainty is an inference, and the freedom question decides whether that inference holds. The psalm itself does not state it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "chaqar",
+      "language": "Hebrew",
+      "original": "חָקַר",
+      "note": "To search or examine. God has searched and known the psalmist, language of complete personal knowledge."
+    },
+    {
+      "term": "yada",
+      "language": "Hebrew",
+      "original": "יָדַע",
+      "note": "To know. Used throughout the psalm for God's knowledge of the psalmist's ways, thoughts, and words."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Clark H. Pinnock, Richard Rice, John Sanders, William Hasker, and David Basinger",
+      "title": "The Openness of God: A Biblical Challenge to the Traditional Understanding of God",
+      "year": 1994,
+      "note": "The landmark multi-author statement of open theism."
+    },
+    {
+      "author": "Gregory A. Boyd",
+      "title": "God of the Possible: A Biblical Introduction to the Open View of God",
+      "year": 2000,
+      "note": "A biblical introduction to the open view."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "James E. Dolezal",
+      "title": "All That Is in God: Evangelical Theology and the Challenge of Classical Christian Theism",
+      "year": 2017,
+      "note": "A modern defense of classical attributes such as simplicity and impassibility."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/isaiah-46-9-10",
+    "classical-theism-vs-open-theism/malachi-3-6"
+  ]
+}

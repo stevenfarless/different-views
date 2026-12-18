@@ -1,0 +1,188 @@
+{
+  "id": "egalitarianism-vs-complementarianism/romans-16-1-7",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Phoebe, Priscilla, and Junia",
+  "passages": [
+    {
+      "book": "ROM",
+      "book_slug": "romans",
+      "chapter": 16,
+      "verse_start": 1,
+      "verse_end": 7,
+      "reference": "Romans 16:1-7"
+    }
+  ],
+  "question": "Do the named women of Romans 16 show women holding recognized ministry office, or honored ministry that stops short of the elder office?",
+  "framing": "In plain terms, Paul commends Phoebe as a diakonos and patron, greets Priscilla and Aquila as fellow workers, and names Junia as prominent among the apostles. Both views honor these women. They disagree about what titles and functions prove: whether the same words used of men should be read the same way here, and whether any of these roles is the elder office under dispute.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "Named women hold titles and do work that would count as office if men held them. Consistent reading treats Phoebe, Priscilla, and Junia as recognized ministers and leaders.",
+      "arguments": [
+        {
+          "claim": "Phoebe is called diakonos and prostatis.",
+          "detail": "Diakonos is used for Paul and Apollos in official ministry senses, and prostatis adds patron or leader. Deflating both words only for Phoebe applies a double standard.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 16,
+              "verse_start": 1,
+              "verse_end": 7,
+              "reference": "Romans 16:1-7"
+            }
+          ]
+        },
+        {
+          "claim": "Junia is prominent among the apostles.",
+          "detail": "Junia is a well-attested female name, and the phrase most naturally places her within the apostolic circle. Early readers, including Chrysostom, read her as a female apostle.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 16,
+              "verse_start": 1,
+              "verse_end": 7,
+              "reference": "Romans 16:1-7"
+            }
+          ]
+        },
+        {
+          "claim": "Priscilla teaches and is named first.",
+          "detail": "Priscilla and Aquila explain the way of God to Apollos, and she is often named before her husband. Women teaching men accurately is presented approvingly.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 18,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "Acts 18:24-28"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 16,
+              "verse_start": 1,
+              "verse_end": 7,
+              "reference": "Romans 16:1-7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the office distinction reply: if apostleship, diaconal office, patronage, and teaching a gifted man do not count, the definition of office is doing the work, and it should be justified from texts rather than assumed."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "These women exercised real, commended ministry. None is called elder, overseer, or pastor, so the examples affirm women's ministry without settling the elder office question.",
+      "arguments": [
+        {
+          "claim": "No named woman holds the elder title.",
+          "detail": "Across the New Testament every named elder or overseer is male. Phoebe, Junia, and Priscilla are not given those titles, which is the specific office 1 Timothy 2 and 3 regulate.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 16,
+              "verse_start": 1,
+              "verse_end": 7,
+              "reference": "Romans 16:1-7"
+            },
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 3,
+              "verse_start": 1,
+              "verse_end": 7,
+              "reference": "1 Timothy 3:1-7"
+            }
+          ]
+        },
+        {
+          "claim": "Apostle has a broad sense.",
+          "detail": "Apostolos also describes missionary messengers such as Barnabas and Epaphroditus. Junia may belong to that wider circle without holding the settled local governing office.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 16,
+              "verse_start": 1,
+              "verse_end": 7,
+              "reference": "Romans 16:1-7"
+            }
+          ]
+        },
+        {
+          "claim": "Priscilla's teaching was private and joint.",
+          "detail": "Acts 18 describes the couple taking Apollos aside. Private instruction, even of a man, differs from public governing teaching of the assembled congregation.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 18,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "Acts 18:24-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the double standard charge: the distinction is between kinds of ministry, not between the worth of men and women. Diaconal service, prophecy, patronage, and private teaching are affirmed while eldership is treated as a separate, restricted office."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "diakonos",
+      "language": "Greek",
+      "original": "διάκονος",
+      "note": "Servant, minister, or deacon. Applied to Phoebe in Romans 16:1. Whether it names an office here is disputed."
+    },
+    {
+      "term": "prostatis",
+      "language": "Greek",
+      "original": "προστάτις",
+      "note": "Patron, benefactor, or leader. Applied to Phoebe in Romans 16:2, it adds weight to readings that see recognized standing."
+    },
+    {
+      "term": "apostolos",
+      "language": "Greek",
+      "original": "ἀπόστολος",
+      "note": "Apostle or messenger. Junia is called prominent among the apostles, and the breadth of the term is part of the dispute."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "Philip B. Payne",
+      "title": "Man and Woman, One in Christ: An Exegetical and Theological Study of Paul's Letters",
+      "year": 2009,
+      "note": "An egalitarian reading of Paul's letters."
+    },
+    {
+      "author": "Craig S. Keener",
+      "title": "Paul, Women and Wives: Marriage and Women's Ministry in the Letters of Paul",
+      "year": 1992,
+      "note": "An egalitarian study with close attention to cultural setting."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/1-timothy-2-11-15",
+    "egalitarianism-vs-complementarianism/genesis-1-26-28"
+  ]
+}

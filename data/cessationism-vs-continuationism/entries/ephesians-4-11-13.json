@@ -1,0 +1,142 @@
+{
+  "id": "cessationism-vs-continuationism/ephesians-4-11-13",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "Until we all attain to the unity of the faith",
+  "passages": [
+    {
+      "book": "EPH",
+      "book_slug": "ephesians",
+      "chapter": 4,
+      "verse_start": 11,
+      "verse_end": 13,
+      "reference": "Ephesians 4:11-13"
+    }
+  ],
+  "question": "Do the gifted people Christ gave, including apostles and prophets, serve until the church reaches maturity, and does that until extend to today?",
+  "framing": "Christ gave apostles, prophets, evangelists, shepherds, and teachers to equip the saints and build up the body, until we all attain to the unity of the faith and mature manhood. The until clause and the presence of apostles and prophets in the list are both contested.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "Apostles and prophets belong to the foundation, as Ephesians 2:20 states. The until describes the goal their foundational work serves, not the duration of every office in the list.",
+      "arguments": [
+        {
+          "claim": "The same letter places apostles and prophets in the foundation.",
+          "detail": "Built on the foundation of the apostles and prophets, with Christ as cornerstone. Foundations are laid once, and the offices that laid this one have no successors.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 19,
+              "verse_end": 20,
+              "reference": "Ephesians 2:19-20"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 4,
+              "verse_start": 11,
+              "verse_end": 13,
+              "reference": "Ephesians 4:11-13"
+            }
+          ]
+        },
+        {
+          "claim": "The list mixes foundational and ongoing roles.",
+          "detail": "Evangelists, shepherds, and teachers continue the building work the foundation supports. The passage does not say every gift in the list lasts equally long, and the church's maturity is reached through the whole ministry across the age.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 4,
+              "verse_start": 11,
+              "verse_end": 16,
+              "reference": "Ephesians 4:11-16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the until argument: a goal clause states what the ministry aims at, not that each instrument persists until the goal is reached. Scaffolding serves until a building is complete without remaining for the whole construction."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "Christ gave these gifts until the church attains unity and maturity, which has not yet happened. The giving therefore continues, including prophets.",
+      "arguments": [
+        {
+          "claim": "The until has not been reached.",
+          "detail": "Until we all attain to the unity of the faith and to the measure of the stature of the fullness of Christ. The church plainly has not attained that, so the stated duration of Christ's giving has not expired.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 4,
+              "verse_start": 13,
+              "verse_end": 13,
+              "reference": "Ephesians 4:13"
+            }
+          ]
+        },
+        {
+          "claim": "The foundation metaphor need not mean expiry.",
+          "detail": "A foundation permanently bears the building's weight. Ephesians 2:20 establishes the doctrinal primacy of apostolic and prophetic witness without stating the prophetic gift expired when the canon closed.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 20,
+              "verse_end": 20,
+              "reference": "Ephesians 2:20"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 4,
+              "verse_start": 11,
+              "verse_end": 13,
+              "reference": "Ephesians 4:11-13"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the mixed-list reply: continuationists note Paul gives one until for the whole list without distinguishing durations. Splitting the list into expired and continuing offices imports a distinction the passage itself does not make, though both sides agree the foundational apostolic office in its narrow sense has ended."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "katartismos",
+      "language": "Greek",
+      "original": "καταρτισμός",
+      "note": "Equipping or preparing. The gifted people equip the saints for the work of ministry in verse 12."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Richard B. Gaffin Jr.",
+      "title": "Perspectives on Pentecost: New Testament Teaching on the Gifts of the Holy Spirit",
+      "year": 1979,
+      "note": "Reformed cessationist account of the gifts and redemptive history."
+    },
+    {
+      "author": "Sam Storms",
+      "title": "Practicing the Power: Welcoming the Gifts of the Holy Spirit in Your Life",
+      "year": 2017,
+      "note": "Continuationist guide to the gifts in church life."
+    },
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/hebrews-2-3-4",
+    "cessationism-vs-continuationism/acts-2-16-21"
+  ]
+}

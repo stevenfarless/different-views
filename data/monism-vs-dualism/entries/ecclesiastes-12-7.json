@@ -1,0 +1,142 @@
+{
+  "id": "monism-vs-dualism/ecclesiastes-12-7",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "Dust returns to earth, spirit returns to God",
+  "passages": [
+    {
+      "book": "ECC",
+      "book_slug": "ecclesiastes",
+      "chapter": 12,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Ecclesiastes 12:7"
+    }
+  ],
+  "question": "When the dust returns to the earth and the spirit returns to God who gave it, is a personal soul going back to God, or is God's breath being withdrawn?",
+  "framing": "Ecclesiastes ends its picture of aging and death by reversing Genesis 2:7. The same breath given at creation returns to God. The question is whether the returning spirit is the person, conscious before God, or the life-giving breath that was never a separate self.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "Death undoes creation. The body returns to dust and the breath returns to God, so the living person ceases until God raises them.",
+      "arguments": [
+        {
+          "claim": "The verse mirrors Genesis 2:7 in reverse.",
+          "detail": "What was joined at creation comes apart at death: dust to earth, breath to God. If the breath was God's animating gift rather than a personal substance, its return is simply life being withdrawn.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Genesis 2:7"
+            },
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 12,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Ecclesiastes 12:7"
+            }
+          ]
+        },
+        {
+          "claim": "Ecclesiastes elsewhere says the dead know nothing.",
+          "detail": "The same book says the dead know nothing and have no more share in what happens under the sun. Read together, the returning spirit is not pictured as a conscious self enjoying fellowship.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 9,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "Ecclesiastes 9:5-6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that returning to God implies conscious presence: a gift returning to its giver need not be a person arriving somewhere. The verse says where the breath goes, not that anyone experiences the journey."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "Something of the person, the spirit, returns to God rather than simply ceasing. Read with New Testament texts, this fits a soul that survives bodily death.",
+      "arguments": [
+        {
+          "claim": "The spirit is treated as distinguishable from the dust.",
+          "detail": "The body and the spirit have different destinations in the verse. Dualists argue that this distinction, however briefly stated, is hard to square with the person being nothing but the body.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 12,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Ecclesiastes 12:7"
+            }
+          ]
+        },
+        {
+          "claim": "Later revelation fills in what Ecclesiastes leaves spare.",
+          "detail": "Ecclesiastes does not describe the spirit's condition with God. Dualists read it alongside Stephen asking Jesus to receive his spirit and Paul expecting to be with Christ, which supply the conscious content this verse omits.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 7,
+              "verse_start": 59,
+              "verse_end": 59,
+              "reference": "Acts 7:59"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 24,
+              "reference": "Philippians 1:21-24"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the reversal argument: dualists agree death reverses the created union. That is exactly their claim. The question is whether the returning spirit is personal, and Ecclesiastes alone does not settle it either way."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ruach",
+      "language": "Hebrew",
+      "original": "רוּחַ",
+      "note": "Breath, wind, or spirit. Its range is wide, so context has to decide whether it means God's animating breath or a person's spirit."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Hans Walter Wolff",
+      "title": "Anthropology of the Old Testament",
+      "year": 1974,
+      "note": "Standard study of Hebrew words for the person."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    },
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/genesis-2-7",
+    "monism-vs-dualism/matthew-10-28"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "calvinism-vs-arminianism/2-peter-3-9",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Not wishing that any should perish",
+  "passages": [
+    {
+      "book": "2PE",
+      "book_slug": "2-peter",
+      "chapter": 3,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "2 Peter 3:9"
+    }
+  ],
+  "question": "When Peter says the Lord is patient, not wishing that any should perish but that all should reach repentance, who are the any and the all?",
+  "framing": "Scoffers ask where the promise of Christ's coming is. Peter answers that the delay is patience, giving time for repentance. The patience is toward you, the letter's readers, which Calvinists stress, while the wish that none perish sounds universal, which Arminians stress.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "God is patient toward you, his people, not wishing any of them to perish. The delay of judgment lasts until the full number of the elect repents.",
+      "arguments": [
+        {
+          "claim": "The patience has a stated direction.",
+          "detail": "The Lord is patient toward you, not wishing that any should perish. The any most naturally refers to the you just named, the beloved readers Peter addresses throughout the chapter.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 3,
+              "verse_start": 8,
+              "verse_end": 9,
+              "reference": "2 Peter 3:8-9"
+            }
+          ]
+        },
+        {
+          "claim": "The delay has a definite purpose and end.",
+          "detail": "Patience explains why judgment has not yet fallen. On the Calvinist reading it lasts exactly as long as gathering the elect requires, and then the day of the Lord comes like a thief, which the next verse states.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 3,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "2 Peter 3:9-10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the universal reading: if God wishes every individual without exception to repent and that wish governs the delay, the delay would never end while anyone remains unrepentant. The verse ties patience to a purpose that will be completed."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "Peter states God's character: he does not wish any to perish and wishes all to reach repentance. The patience toward the readers illustrates a universal unwillingness that people be lost.",
+      "arguments": [
+        {
+          "claim": "Any and all are unrestricted in the sentence.",
+          "detail": "Not wishing that any should perish, but that all should reach repentance. The natural reading of the wish is universal, matching 1 Timothy 2:4 and Ezekiel's insistence that God takes no pleasure in the death of the wicked.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 3,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "2 Peter 3:9"
+            },
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 4,
+              "verse_end": 4,
+              "reference": "1 Timothy 2:4"
+            },
+            {
+              "book": "EZK",
+              "book_slug": "ezekiel",
+              "chapter": 33,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "Ezekiel 33:11"
+            }
+          ]
+        },
+        {
+          "claim": "Patience toward you does not restrict the wish.",
+          "detail": "Peter writes to believers, so of course the patience is experienced toward them. That the delay benefits the readers does not mean God's unwillingness that people perish extends only to them.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 3,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "2 Peter 3:9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the completed-purpose argument: Arminians answer that God set the day of judgment in his own wisdom while genuinely desiring the repentance of all who live before it. The delay ending at his appointed time does not make the desire for each person's repentance insincere."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "makrothymeo",
+      "language": "Greek",
+      "original": "μακροθυμέω",
+      "note": "To be patient or long-suffering. Used here for the Lord's patience in delaying judgment."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    },
+    {
+      "author": "John Calvin",
+      "title": "Institutes of the Christian Religion",
+      "year": 1559,
+      "note": "Primary systematic source for the Reformed doctrine of election."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Kept by the Power of God: A Study of Perseverance and Falling Away",
+      "year": 1969,
+      "note": "Exegetical case that genuine apostasy is possible."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/1-timothy-2-3-6",
+    "calvinism-vs-arminianism/romans-9-6-23"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "egalitarianism-vs-complementarianism/genesis-1-26-28",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Male and female in the image of God",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 1,
+      "verse_start": 26,
+      "verse_end": 28,
+      "reference": "Genesis 1:26-28"
+    }
+  ],
+  "question": "Does the shared image of God and shared rule over creation in Genesis 1 point to shared leadership in the church, or does it establish equal worth while leaving roles to be defined elsewhere?",
+  "framing": "In plain terms, Genesis 1 says God made humankind in his image, male and female, and gave them rule over creation together. Both views affirm equal worth from this text. They disagree about what follows for office: whether shared image and shared dominion set the pattern for shared leadership, or whether later texts assign different roles to people of equal worth.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "The starting point is shared. Image, blessing, and dominion are given to male and female together, with no rank stated between them, so a sex-based bar to office needs strong warrant from elsewhere.",
+      "arguments": [
+        {
+          "claim": "Image and dominion are given jointly.",
+          "detail": "The text blesses both and commissions both to fill, subdue, and rule. Nothing in the passage assigns governing authority to the man over the woman, so hierarchy has to be imported from another text rather than read out of this one.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        },
+        {
+          "claim": "The new creation restores this shared standing.",
+          "detail": "Paul's statement that there is neither male nor female in Christ is read as recovering the Genesis 1 pattern, where sex does not rank people for covenant standing or service.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the reply that Genesis 2 adds order: sequence and helper language do not by themselves state a permanent office restriction, and Genesis 1 remains the programmatic statement of what men and women are."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "Genesis 1 establishes equal worth and shared dominion over creation. It does not discuss church office, and equal worth is compatible with different roles defined in Genesis 2 and the New Testament.",
+      "arguments": [
+        {
+          "claim": "Equal worth does not settle role.",
+          "detail": "Complementarians affirm the full image of God in women from this text. Their claim is about differentiated roles, so a text about worth and dominion over creation does not by itself decide who may hold elder office.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        },
+        {
+          "claim": "Genesis 2 supplies the relational detail Genesis 1 omits.",
+          "detail": "Read together, the creation accounts describe the woman made as a helper corresponding to the man, which complementarians take as the beginning of an ordered relation rather than identical roles.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 18,
+              "verse_end": 24,
+              "reference": "Genesis 2:18-24"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the argument from shared dominion: ruling creation together is not the same act as governing the congregation. The office question is answered by texts that address office directly."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "tselem",
+      "language": "Hebrew",
+      "original": "צֶלֶם",
+      "note": "Image. Both views agree male and female bear God's image equally. They disagree over whether that shared image implies shared eligibility for office."
+    },
+    {
+      "term": "radah",
+      "language": "Hebrew",
+      "original": "רָדָה",
+      "note": "To rule or have dominion. The commission in Genesis 1:26-28 is addressed to humankind, male and female together."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "John Piper and Wayne Grudem, eds.",
+      "title": "Recovering Biblical Manhood and Womanhood: A Response to Evangelical Feminism",
+      "year": 2006,
+      "note": "A landmark complementarian collection."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/romans-16-1-7",
+    "egalitarianism-vs-complementarianism/genesis-2-18-24",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/genesis-1-26-28",
+    "colorblind-equality-vs-race-conscious-justice/genesis-1-26-28"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/john-5-17-23",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "The Son does what he sees the Father doing",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 5,
+      "verse_start": 17,
+      "verse_end": 23,
+      "reference": "John 5:17-23"
+    }
+  ],
+  "question": "Does the Son's doing nothing on his own, yet doing everything the Father does, reveal eternal submission, or the shared divine action of equal persons in the mission?",
+  "framing": "In plain terms, Jesus says his Father is working and he is working, that the Son can do nothing on his own but only what he sees the Father doing, and that the Father has given judgment to the Son so that all may honor the Son just as they honor the Father. Dependence and equality stand side by side, which is why both views claim the passage.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "The passage teaches shared divine works and equal honor. The Son's dependence language reflects his eternal origin and his mission, not a rank of authority over him.",
+      "arguments": [
+        {
+          "claim": "Whatever the Father does, the Son does likewise.",
+          "detail": "Giving life and judging are divine works performed by the Son in the same way. That is equality of operation, grounded in one essence and one will.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            }
+          ]
+        },
+        {
+          "claim": "Honor is explicitly equal.",
+          "detail": "The stated purpose is that all honor the Son just as they honor the Father. An eternal structure of command and obedience sits uneasily beside that stated equality of honor.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the dependence reply: the Son is from the Father eternally, so dependence of origin is classical teaching. What the text does not state is that the Father eternally commands and the Son eternally obeys."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "The passage shows an ordered pattern: the Father shows, gives, and sends, and the Son sees, receives, and does. That pattern, repeated across John, reveals how Father and Son eternally relate.",
+      "arguments": [
+        {
+          "claim": "Reception language runs through the passage.",
+          "detail": "The Father shows the Son his works, gives him judgment, and gives him life in himself. EFS reads this consistent direction, from Father to Son, as personal order rather than temporary arrangement.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            }
+          ]
+        },
+        {
+          "claim": "Equality and order appear together, as EFS predicts.",
+          "detail": "Equal honor and ordered relation are not competitors on this view. The passage models exactly the combination EFS claims: full deity with eternal role distinction.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 14,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 14:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the origin reply: origin alone can feel too thin to explain the concrete pattern of showing, giving, sending, and obeying. EFS argues the texts deserve a category that names that pattern directly."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "poieo",
+      "language": "Greek",
+      "original": "ποιέω",
+      "note": "To do or make. Whatever the Father does, the Son does likewise, language of shared divine action."
+    },
+    {
+      "term": "timao",
+      "language": "Greek",
+      "original": "τιμάω",
+      "note": "To honor. The Son is to be honored just as the Father is honored, a statement of equal honor both views must accommodate."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Fred Sanders",
+      "title": "The Triune God",
+      "year": 2016,
+      "note": "A classical account of the Trinity and the missions of the persons."
+    },
+    {
+      "author": "Wayne Grudem",
+      "title": "Systematic Theology: An Introduction to Biblical Doctrine",
+      "year": 2020,
+      "note": "Presents eternal functional subordination within a complementarian framework."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/genesis-1-26-28",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/john-14-28"
+  ]
+}

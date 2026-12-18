@@ -1,0 +1,143 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/daniel-12-2",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "Those who sleep in the dust will awake",
+  "passages": [
+    {
+      "book": "DAN",
+      "book_slug": "daniel",
+      "chapter": 12,
+      "verse_start": 2,
+      "verse_end": 2,
+      "reference": "Daniel 12:2"
+    }
+  ],
+  "question": "Does Daniel's picture of the dead sleeping in the dust and awakening describe unconscious waiting, or only the body's condition?",
+  "framing": "Daniel 12 is one of the clearest Old Testament resurrection texts. Many who sleep in the dust of the earth awake, some to everlasting life and some to shame. The sequence sleep, then awakening, is the pattern soul sleep appeals to across Scripture.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "The body sleeps in the dust. Daniel describes resurrection from the standpoint of the grave, without describing the soul's condition in the interval.",
+      "arguments": [
+        {
+          "claim": "Sleep is located in the dust, where bodies are.",
+          "detail": "What sleeps in the dust of the earth is the buried body. The verse says nothing about where the person is or what they experience before the awakening.",
+          "references": [
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        },
+        {
+          "claim": "Sleep language marks death as temporary and reversible.",
+          "detail": "Calling death sleep comforts the bereaved because sleepers wake. That point of comparison, temporary rest before awakening, does not by itself define the soul's awareness.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 11,
+              "verse_end": 14,
+              "reference": "John 11:11-14"
+            },
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 4,
+              "verse_start": 13,
+              "verse_end": 18,
+              "reference": "1 Thessalonians 4:13-18"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the sequence argument: a sequence of burial and resurrection is common ground. The disputed interval is precisely what Daniel does not describe, so the verse cannot settle it without help from elsewhere."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "Persons sleep, then persons awake. Daniel's sequence is the biblical pattern: death as sleep, resurrection as awakening, with no conscious life between.",
+      "arguments": [
+        {
+          "claim": "The subjects who sleep are the ones who awake.",
+          "detail": "Many who sleep in the dust will awake. The same persons pass from sleep to waking, with resurrection as the transition. No intermediate conscious stage appears in the sequence.",
+          "references": [
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        },
+        {
+          "claim": "The pattern repeats across both Testaments.",
+          "detail": "Kings sleep with their fathers, Jesus calls Lazarus asleep and then dead, and Paul calls deceased Christians those who sleep in Christ. A metaphor used this consistently, always paired with awakening, most naturally describes the person's condition.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 11,
+              "verse_end": 14,
+              "reference": "John 11:11-14"
+            },
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 4,
+              "verse_start": 13,
+              "verse_end": 18,
+              "reference": "1 Thessalonians 4:13-18"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the body-only reading: Daniel does not say bodies sleep while persons are elsewhere. That division is imported from the conscious-state system. The text presents whole persons sleeping and awakening."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "yashen",
+      "language": "Hebrew",
+      "original": "יָשֵׁן",
+      "note": "To sleep. Daniel uses the participle for those sleeping in the dust who will awake."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "Anthony A. Hoekema",
+      "title": "The Bible and the Future",
+      "year": 1979,
+      "note": "Reformed account distinguishing the intermediate state from the final state."
+    },
+    {
+      "author": "Oscar Cullmann",
+      "title": "Immortality of the Soul or Resurrection of the Dead? The Witness of the New Testament",
+      "year": 1958,
+      "note": "Influential contrast between Greek soul-immortality and biblical resurrection hope."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/ecclesiastes-9-5-6",
+    "conscious-intermediate-state-vs-soul-sleep/1-thessalonians-4-13-18",
+    "conscious-intermediate-state-vs-soul-sleep/psalm-146-4"
+  ]
+}

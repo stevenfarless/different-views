@@ -1,0 +1,154 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/1-corinthians-11-2-3",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "God is the head of Christ",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 11,
+      "verse_start": 2,
+      "verse_end": 3,
+      "reference": "1 Corinthians 11:2-3"
+    }
+  ],
+  "question": "Does Paul's chain, God head of Christ, Christ head of man, man head of woman, teach eternal authority of Father over Son, or order in worship involving the incarnate Christ?",
+  "framing": "In plain terms, introducing instructions about head coverings, Paul states a chain of headship ending with God as head of Christ. Because the chain links the Father-Son relation with man-woman relations, the verse is used in both this debate and the gender debate. The meaning of head and the identity of Christ in the chain, incarnate mediator or eternal Son, are the hinges.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "Christ here is the incarnate mediator, and headship language in a worship-order passage does not establish eternal authority within God.",
+      "arguments": [
+        {
+          "claim": "The passage concerns worship practice and human relations.",
+          "detail": "Paul is ordering the assembly, not defining eternal trinitarian structure. Building an eternal hierarchy on a passing link in that argument reverses the passage's purpose.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "1 Corinthians 11:2-3"
+            }
+          ]
+        },
+        {
+          "claim": "Head need not mean authority over.",
+          "detail": "Kephale can carry senses such as source or prominence, and its meaning here is disputed. A contested word in a practical passage cannot bear the weight of a new trinitarian category.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "1 Corinthians 11:2-3"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the chain reply: analogies between God-Christ and man-woman must be handled carefully, since Christ's headship over man and God's headship over the incarnate Christ are not the same kind of relation as an eternal rank."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "Paul grounds human order in a chain that reaches into God himself. If God is head of Christ in a way parallel to man as head of woman, ordered authority is not merely temporary.",
+      "arguments": [
+        {
+          "claim": "The chain is presented as a theological ground.",
+          "detail": "Paul does not offer the chain as local custom. He states it as something to know, linking worship order to relations that include God and Christ.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "1 Corinthians 11:2-3"
+            }
+          ]
+        },
+        {
+          "claim": "Headship as authority fits the parallel structure.",
+          "detail": "If head means authority in the man-woman link, consistency suggests it means authority in the God-Christ link, which EFS reads as eternal personal order.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "1 Corinthians 11:2-3"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 14,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 14:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the incarnate reply: even if Christ is named as mediator, the mission reveals eternal relations on the principle both sides accept in some form. The question is why this link in the chain should reveal nothing eternal."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "kephale",
+      "language": "Greek",
+      "original": "κεφαλή",
+      "note": "Head. Disputed between authority over, source, and prominence, here and in Ephesians 5."
+    },
+    {
+      "term": "christos",
+      "language": "Greek",
+      "original": "Χριστός",
+      "note": "Christ, the anointed one. Whether the title here points to the incarnate mediator or the eternal Son shapes the reading."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Kevin Giles",
+      "title": "The Eternal Generation of the Son",
+      "year": 2012,
+      "note": "Defends eternal generation against subordinationist accounts."
+    },
+    {
+      "author": "Wayne Grudem",
+      "title": "Systematic Theology: An Introduction to Biblical Doctrine",
+      "year": 2020,
+      "note": "Presents eternal functional subordination within a complementarian framework."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/john-10-30",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/1-corinthians-15-24-28"
+  ]
+}

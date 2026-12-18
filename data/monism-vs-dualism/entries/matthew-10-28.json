@@ -1,0 +1,142 @@
+{
+  "id": "monism-vs-dualism/matthew-10-28",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "Kill the body but cannot kill the soul",
+  "passages": [
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 10,
+      "verse_start": 28,
+      "verse_end": 28,
+      "reference": "Matthew 10:28"
+    }
+  ],
+  "question": "When Jesus says persecutors can kill the body but cannot kill the soul, is he distinguishing two parts of a person, or contrasting human power with God's?",
+  "framing": "Jesus is sending out the apostles and telling them not to fear those who can kill them. The saying distinguishes body and soul in a way few other texts do, which is why dualists treat it as central and monists work hardest to read it in context.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "Psyche here means the person's true life or self, which human killers cannot ultimately destroy. The point is where ultimate security lies, not the anatomy of the person.",
+      "arguments": [
+        {
+          "claim": "Psyche often means life or self, not a separable substance.",
+          "detail": "Across the New Testament psyche can mean life, self, or person as a whole. Jesus elsewhere says whoever loses his psyche for his sake will find it, using the word for the whole life a disciple gives up.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 39,
+              "verse_end": 39,
+              "reference": "Matthew 10:39"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 16,
+              "verse_start": 25,
+              "verse_end": 25,
+              "reference": "Matthew 16:25"
+            }
+          ]
+        },
+        {
+          "claim": "The contrast is between two powers, not two substances.",
+          "detail": "Humans can end bodily life. They cannot decide the person's ultimate existence, which rests with God, who can destroy both soul and body in Gehenna. That is a claim about God's authority over the whole person.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the distinction argument: a contrast in what can be reached does not by itself prove separable substances. The verse never says the soul lives on consciously after the body is killed, which is the point dualism needs."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "Jesus distinguishes what human beings can kill from what they cannot. That distinction fits a soul that is not identical with the body and survives its killing.",
+      "arguments": [
+        {
+          "claim": "Body and soul are affected differently by the same act.",
+          "detail": "Killing reaches the body and stops there. If soul simply meant the whole person, saying killers cannot kill the soul while they kill the body would be an odd way to put it.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        },
+        {
+          "claim": "God destroying both implies both can be objects of judgment.",
+          "detail": "Gehenna threatens soul and body together, which fits two distinguishable aspects of the person being reunited for judgment rather than a single undifferentiated whole.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the whole-self reading: dualists agree psyche has a wide range and that the verse is about fear and security. They argue the specific contrast in this sentence still presupposes a real body-soul distinction, even if it does not spell out how the two relate."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "psyche",
+      "language": "Greek",
+      "original": "ψυχή",
+      "note": "Soul, life, or self. Its meaning shifts with context, which is the heart of the dispute over this verse."
+    },
+    {
+      "term": "soma",
+      "language": "Greek",
+      "original": "σῶμα",
+      "note": "Body. In Paul especially, soma can mean the whole embodied person, not merely a physical shell."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    },
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    },
+    {
+      "author": "J. P. Moreland and Scott B. Rae",
+      "title": "Body and Soul: Human Nature and the Crisis in Ethics",
+      "year": 2000,
+      "note": "Philosophical and ethical case for substance dualism."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/ecclesiastes-12-7",
+    "monism-vs-dualism/luke-23-43",
+    "monism-vs-dualism/hebrews-4-12",
+    "monism-vs-dualism/genesis-2-7"
+  ]
+}

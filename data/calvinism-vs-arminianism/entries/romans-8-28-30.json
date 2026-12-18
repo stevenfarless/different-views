@@ -1,0 +1,143 @@
+{
+  "id": "calvinism-vs-arminianism/romans-8-28-30",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Foreknew, predestined, called, justified, glorified",
+  "passages": [
+    {
+      "book": "ROM",
+      "book_slug": "romans",
+      "chapter": 8,
+      "verse_start": 28,
+      "verse_end": 30,
+      "reference": "Romans 8:28-30"
+    }
+  ],
+  "question": "Does Paul's chain from foreknowledge to glorification describe specific individuals God unconditionally chose, with no one lost along the way?",
+  "framing": "Paul is comforting suffering believers that God works all things for good for those called according to his purpose. He then gives the sequence, often called the golden chain, in past-tense verbs, including glorified, though glorification is still future.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "The same group passes through every link. Everyone foreknown is predestined, called, justified, and glorified, with no dropout, which grounds assurance in God's purpose.",
+      "arguments": [
+        {
+          "claim": "The chain has no losses.",
+          "detail": "Those whom he predestined he also called, and those whom he called he also justified, and those whom he justified he also glorified. The repeated those whom keeps the group identical at every stage.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 8,
+              "verse_start": 29,
+              "verse_end": 30,
+              "reference": "Romans 8:29-30"
+            }
+          ]
+        },
+        {
+          "claim": "Foreknowledge is of persons, not of their faith.",
+          "detail": "Paul says whom he foreknew, not whose faith he foresaw. In Scripture God's knowing persons often carries covenantal, choosing force, as when God says to Israel, you only have I known of all the families of the earth.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 8,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "Romans 8:29"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Romans 11:2"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the corporate reading: even if the chain describes the destiny of the body in Christ, Paul applies it to suffering individuals for their assurance, and the verbs track persons through to glorification. A group whose members can drop out would not give the comfort the passage is built to give."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "Paul describes God's settled purpose for those in Christ: conformity to his Son, ending in glory. Foreknowledge is relational, and the chain states the destiny of the elect body.",
+      "arguments": [
+        {
+          "claim": "Foreknowledge is relational knowing.",
+          "detail": "God foreknows persons he will know in covenant relationship through Christ. The order is God's sovereign determination that salvation is through faith, his knowledge of who will believe, and his predestining them to be conformed to Christ.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 8,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "Romans 8:29"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Romans 11:2"
+            }
+          ]
+        },
+        {
+          "claim": "The goal named is conformity, not selection for faith.",
+          "detail": "Those foreknown are predestined to be conformed to the image of his Son. The text states what God predestines believers to become, and does not say he predestined some to believe and passed over others.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 8,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "Romans 8:29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the no-dropout argument: the chain describes everyone who is in Christ reaching glory, which Arminians affirm. It does not address whether a person can cease to be in Christ through final unbelief, the question the warning passages raise."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "proginosko",
+      "language": "Greek",
+      "original": "προγινώσκω",
+      "note": "To know beforehand. Whether it means foresight of faith or relational, covenantal knowing is disputed between the views."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John Piper",
+      "title": "The Justification of God: An Exegetical and Theological Study of Romans 9:1-23",
+      "year": 1993,
+      "note": "Exegetical defense of unconditional individual election in Romans 9."
+    },
+    {
+      "author": "William W. Klein",
+      "title": "The New Chosen People: A Corporate View of Election",
+      "year": 1990,
+      "note": "Exegetical case for corporate election in the Pauline epistles."
+    },
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/romans-9-6-23",
+    "calvinism-vs-arminianism/ephesians-1-3-14",
+    "calvinism-vs-arminianism/philippians-2-12-13"
+  ]
+}

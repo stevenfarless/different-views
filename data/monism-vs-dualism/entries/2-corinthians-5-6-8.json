@@ -1,0 +1,135 @@
+{
+  "id": "monism-vs-dualism/2-corinthians-5-6-8",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "Away from the body, at home with the Lord",
+  "passages": [
+    {
+      "book": "2CO",
+      "book_slug": "2-corinthians",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 8,
+      "reference": "2 Corinthians 5:6-8"
+    }
+  ],
+  "question": "When Paul contrasts being at home in the body with being away from the body and at home with the Lord, is he describing a disembodied state?",
+  "framing": "Paul has just said he groans for the resurrection body and does not want to be found naked, meaning unclothed or disembodied. Yet he also says he would prefer to be away from the body and at home with the Lord. Both sides claim the tension in the passage.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "Paul's real desire is resurrection clothing, not nakedness. Being at home with the Lord describes the outcome death leads to, without specifying a disembodied mechanism.",
+      "arguments": [
+        {
+          "claim": "Nakedness is what Paul does not want.",
+          "detail": "He groans to be further clothed so that mortality is swallowed by life. A permanently or even temporarily unclothed state is presented as undesirable, which sits awkwardly with celebrating soul survival.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 2,
+              "verse_end": 4,
+              "reference": "2 Corinthians 5:2-4"
+            }
+          ]
+        },
+        {
+          "claim": "The passage names destinations, not constituents.",
+          "detail": "At home in the body and at home with the Lord contrast two conditions of the whole person. Paul does not say a soul leaves a body, and God's sustaining action can account for the fellowship described.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the away-from-the-body wording: monists concede it is the strongest dualist phrase in Paul. They argue it still describes where the person is, with the Lord, rather than what the person is made of, and that Paul's dread of nakedness must be given equal weight."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "Paul can imagine himself existing away from his body and with the Lord, and prefers it to present life. That is a person existing apart from the body.",
+      "arguments": [
+        {
+          "claim": "Away from the body is explicit.",
+          "detail": "Paul does not say away from earthly life or away from suffering. He says away from the body, paired with at home with the Lord, which presupposes the person can be somewhere the body is not.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:8"
+            }
+          ]
+        },
+        {
+          "claim": "Three conditions fit the passage best.",
+          "detail": "Mortal embodiment now, temporary disembodiment with the Lord, and resurrection embodiment to come. Holistic dualism expects exactly this: the intermediate state is real but naked and incomplete, so resurrection remains necessary.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "2 Corinthians 5:1-4"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the nakedness argument: dualists agree Paul does not desire disembodiment as a final state. Preferring it to mortal life while groaning for resurrection is precisely the holistic dualist position, not a problem for it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ekdemeo",
+      "language": "Greek",
+      "original": "ἐκδημέω",
+      "note": "To be away from home, absent. Paul pairs it with endemeo, to be at home, in verses 6 to 9."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    },
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    },
+    {
+      "author": "J. P. Moreland and Scott B. Rae",
+      "title": "Body and Soul: Human Nature and the Crisis in Ethics",
+      "year": 2000,
+      "note": "Philosophical and ethical case for substance dualism."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/philippians-1-21-24",
+    "monism-vs-dualism/luke-23-43",
+    "conscious-intermediate-state-vs-soul-sleep/2-corinthians-5-6-8"
+  ]
+}

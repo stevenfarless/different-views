@@ -1,0 +1,154 @@
+{
+  "id": "classical-theism-vs-open-theism/1-samuel-15-10-29",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "God regretted, and God does not change his mind",
+  "passages": [
+    {
+      "book": "1SA",
+      "book_slug": "1-samuel",
+      "chapter": 15,
+      "verse_start": 10,
+      "verse_end": 11,
+      "reference": "1 Samuel 15:10-11"
+    },
+    {
+      "book": "1SA",
+      "book_slug": "1-samuel",
+      "chapter": 15,
+      "verse_start": 29,
+      "verse_end": 29,
+      "reference": "1 Samuel 15:29"
+    }
+  ],
+  "question": "How should readers hold together one chapter saying God regretted making Saul king and that God does not lie or change his mind?",
+  "framing": "In plain terms, this chapter contains both kinds of statement. God says he regrets making Saul king because Saul turned back from following him. Samuel later tells Saul that the Glory of Israel does not lie or change his mind, for he is not a man. Each view uses one statement to interpret the other, which makes the chapter a clear window into their rules of reading.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "Verse 29 gives the rule and verse 11 gives the relational description. God does not change his mind as humans do, so regret language describes Saul's changed standing before an unchanging God.",
+      "arguments": [
+        {
+          "claim": "The chapter supplies its own interpretive key.",
+          "detail": "Samuel's statement is general in form, grounding God's reliability in his not being human. That signal tells readers how to take the regret statement earlier in the chapter.",
+          "references": [
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 15,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "1 Samuel 15:29"
+            },
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 15,
+              "verse_start": 10,
+              "verse_end": 11,
+              "reference": "1 Samuel 15:10-11"
+            }
+          ]
+        },
+        {
+          "claim": "Saul changed, and God's judgment followed.",
+          "detail": "Saul disobeyed and was rejected. A king who was appointed is now removed, which from the creature's side looks like regret, while God's purpose stands.",
+          "references": [
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 15,
+              "verse_start": 10,
+              "verse_end": 11,
+              "reference": "1 Samuel 15:10-11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the contextual reply: verse 29 is spoken to Saul about this judgment, but its reasoning, that God is not a man, reaches beyond the occasion and matches Numbers 23:19."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "Verse 11 reports God's genuine response to Saul's disobedience, and verse 29 assures Saul that this particular judgment will not be reneged on. Neither should be flattened into the other.",
+      "arguments": [
+        {
+          "claim": "Verse 29 has a specific pastoral function.",
+          "detail": "Samuel is telling Saul that pleading will not reverse his rejection. Read in context, it is about God not going back on this decision, not a treatise on divine metaphysics.",
+          "references": [
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 15,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "1 Samuel 15:29"
+            }
+          ]
+        },
+        {
+          "claim": "The regret is narrated as God's own word.",
+          "detail": "God himself says he regrets making Saul king and gives Saul's disobedience as the reason. Treating God's self-description as non-literal while treating Samuel's assurance as literal needs justification.",
+          "references": [
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 15,
+              "verse_start": 10,
+              "verse_end": 11,
+              "reference": "1 Samuel 15:10-11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the interpretive-key reply: choosing which verse governs is itself the hermeneutical decision. Open theism argues the narrative of responsiveness should set the default, with non-repentance texts read in their settings."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "nacham",
+      "language": "Hebrew",
+      "original": "נָחַם",
+      "note": "To regret or change one's mind. The same word stands behind both the regret of verse 11 and the denial of verse 29, which sharpens the tension."
+    },
+    {
+      "term": "netsach",
+      "language": "Hebrew",
+      "original": "נֵצַח",
+      "note": "Glory, splendor, or enduring one. Samuel calls God the Glory of Israel in verse 29."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Clark H. Pinnock, Richard Rice, John Sanders, William Hasker, and David Basinger",
+      "title": "The Openness of God: A Biblical Challenge to the Traditional Understanding of God",
+      "year": 1994,
+      "note": "The landmark multi-author statement of open theism."
+    },
+    {
+      "author": "Gregory A. Boyd",
+      "title": "God of the Possible: A Biblical Introduction to the Open View of God",
+      "year": 2000,
+      "note": "A biblical introduction to the open view."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "James E. Dolezal",
+      "title": "All That Is in God: Evangelical Theology and the Challenge of Classical Christian Theism",
+      "year": 2017,
+      "note": "A modern defense of classical attributes such as simplicity and impassibility."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/exodus-32-9-14",
+    "classical-theism-vs-open-theism/isaiah-46-9-10"
+  ]
+}

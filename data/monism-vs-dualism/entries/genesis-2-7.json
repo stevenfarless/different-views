@@ -1,0 +1,157 @@
+{
+  "id": "monism-vs-dualism/genesis-2-7",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "Dust and breath: the man became a living being",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 2,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Genesis 2:7"
+    }
+  ],
+  "question": "When God breathes into the formed man and he becomes a living being, is a soul being added to a body, or is the whole creature becoming alive?",
+  "framing": "This is the creation text both sides start from. The Hebrew says the man became a nephesh hayyah, a living being or living creature, the same phrase used of animals in Genesis 1. The dispute is whether the verse describes two components being joined or one creature being made alive.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "The man does not receive a soul as a separate part. Formed dust plus God's breath becomes one living creature, and nephesh names that whole living being.",
+      "arguments": [
+        {
+          "claim": "The text says the man became a living being, not that he received one.",
+          "detail": "Nephesh is used of animals as well as humans, and across the Old Testament it most often means a living being, a person, or a life. That pattern fits a word for the whole animated creature rather than a separable immaterial substance.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 20,
+              "verse_end": 24,
+              "reference": "Genesis 1:20-24"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Genesis 2:7"
+            }
+          ]
+        },
+        {
+          "claim": "Breath language describes God's life-giving action, not a component.",
+          "detail": "Ruach and neshamah, breath or spirit, describe the animating gift God gives and withdraws. Nothing in the verse presents the breath as a personal self that could later exist on its own.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Genesis 2:7"
+            },
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 12,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Ecclesiastes 12:7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that two ingredients imply two substances: ingredients of a recipe are not separable persons. Dust and breath together make one living creature, and the verse names the result, not a soul added to a body. A dualist reading has to import the separable soul from elsewhere."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "The verse distinguishes the formed body from the God-given breath that animates it. That distinction, read with later texts, supports a person who is more than the body alone.",
+      "arguments": [
+        {
+          "claim": "Body and breath are distinguishable in the account itself.",
+          "detail": "The man is first formed from dust, then enlivened by breath from God. Dualists argue this already shows the person is not reducible to the physical material, since life comes by a gift distinct from the dust.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Genesis 2:7"
+            }
+          ]
+        },
+        {
+          "claim": "Holism in creation does not rule out separation at death.",
+          "detail": "Holistic dualism gladly affirms that the created person is one integrated whole. Its claim is narrower: what God joined can be torn apart by death, with the soul surviving in an incomplete state. Genesis 2:7 describes the joining, not what death can or cannot undo.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Genesis 2:7"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the nephesh argument: dualists agree the word usually means the living person and does not by itself prove a separable soul. Their case rests on later texts about death and being with Christ, not on squeezing dualism out of this verse alone."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "nephesh",
+      "language": "Hebrew",
+      "original": "נֶפֶשׁ",
+      "note": "Living being, person, life, or self. Used of animals and humans alike. Both sides agree it rarely if ever plainly means a separable immaterial soul, and they disagree about how much that settles."
+    },
+    {
+      "term": "neshamah",
+      "language": "Hebrew",
+      "original": "נְשָׁמָה",
+      "note": "Breath. In Genesis 2:7, the breath of life God breathes into the man."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    },
+    {
+      "author": "Hans Walter Wolff",
+      "title": "Anthropology of the Old Testament",
+      "year": 1974,
+      "note": "Standard study of Hebrew words for the person."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/ecclesiastes-12-7",
+    "monism-vs-dualism/1-thessalonians-5-23",
+    "monism-vs-dualism/matthew-10-28"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "cessationism-vs-continuationism/1-corinthians-12-4-11",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "The Spirit distributes to each as he wills",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 12,
+      "verse_start": 4,
+      "verse_end": 11,
+      "reference": "1 Corinthians 12:4-11"
+    }
+  ],
+  "question": "Does Paul's statement that the Spirit distributes gifts to each believer as he wills carry any time limit, or does the list itself belong to the founding era?",
+  "framing": "Paul lists manifestations of the Spirit given for the common good: wisdom, knowledge, faith, healing, miracles, prophecy, distinguishing spirits, tongues, and interpretation. He says one and the same Spirit empowers all these, distributing to each one individually as he wills. No expiration is mentioned in the passage.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "The list describes the Spirit's distribution in the apostolic church. That the Spirit distributes as he wills is exactly why he could will to distribute the sign gifts then and not now, once their purpose was fulfilled.",
+      "arguments": [
+        {
+          "claim": "Sovereign distribution includes the freedom to cease.",
+          "detail": "As he wills cuts both ways. A sovereign Spirit is not obligated to distribute every gift in every era, and the passage states his freedom, not a promise of permanent identical distribution.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 12,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "1 Corinthians 12:11"
+            }
+          ]
+        },
+        {
+          "claim": "The passage must be read with the purpose texts.",
+          "detail": "Hebrews 2 ties signs and gifts to confirming the salvation first announced by eyewitnesses, and Ephesians 2 places apostles and prophets in the foundation. Those texts supply the time frame 1 Corinthians 12 does not address.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 19,
+              "verse_end": 20,
+              "reference": "Ephesians 2:19-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the no-expiration argument: silence about duration in a passage about distribution is not a promise of permanence. Instructions and descriptions govern the gifts while they operate, and other texts address why they were given."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "Paul grounds distribution in the Spirit's will toward each believer, with no temporal restriction. Cessation requires claiming the Spirit systematically withholds certain gifts after a date no text states.",
+      "arguments": [
+        {
+          "claim": "The distribution is to each one, without time index.",
+          "detail": "To each is given the manifestation of the Spirit for the common good, and the Spirit distributes to each individually as he wills. Paul writes ongoing instruction for the assembled church, not a description of a transitional phase.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 12,
+              "verse_start": 7,
+              "verse_end": 11,
+              "reference": "1 Corinthians 12:7-11"
+            }
+          ]
+        },
+        {
+          "claim": "The gifts are for the common good, a standing need.",
+          "detail": "Healing, prophecy, and tongues with interpretation serve the body's edification, a need that does not expire with the apostles. Restricting them to the founding era needs a text, and none is offered in the gift chapters themselves.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 12,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "1 Corinthians 12:7"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 1,
+              "verse_end": 5,
+              "reference": "1 Corinthians 14:1-5"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the sovereign-freedom reply: continuationists agree the Spirit distributes as he wills and may give or withhold in any case. Their objection is to a systematic, era-wide withholding inferred from purpose, where Paul states the distribution principle without any such restriction."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "charisma",
+      "language": "Greek",
+      "original": "χάρισμα",
+      "note": "A gift of grace. Paul's word for the spiritual gifts distributed by the Spirit."
+    }
+  ],
+  "sources": [
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    },
+    {
+      "author": "Wayne A. Grudem",
+      "title": "The Gift of Prophecy in the New Testament and Today",
+      "year": 2000,
+      "note": "Continuationist case that congregational prophecy continues at lower authority than Scripture."
+    },
+    {
+      "author": "Richard B. Gaffin Jr.",
+      "title": "Perspectives on Pentecost: New Testament Teaching on the Gifts of the Holy Spirit",
+      "year": 1979,
+      "note": "Reformed cessationist account of the gifts and redemptive history."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/acts-2-16-21",
+    "cessationism-vs-continuationism/1-corinthians-14-1-5"
+  ]
+}

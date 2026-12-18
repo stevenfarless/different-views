@@ -1,0 +1,126 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "schema_version": "0.3.0",
+  "title": "Eternal Functional Subordination vs. Classical Trinitarian Relations",
+  "question": "Is the Son eternally under the Father's authority, submitting to him forever while remaining fully God, or are the persons distinguished only by relations of origin, with obedience belonging to the Son's earthly mission?",
+  "description": "In plain terms: both views confess one God in three persons, Father, Son, and Holy Spirit, each fully God, equal in essence and glory. Both reject the ancient teaching that the Son is a lesser god. They disagree about what distinguishes the persons and how to read the Son's obedience. Classical trinitarian relations says the persons are distinguished by origin: the Father begets the Son eternally and the Spirit proceeds eternally, and obedience language belongs to the Son's mission as incarnate mediator. Eternal functional subordination, often shortened to EFS, says the Son also eternally submits to the Father's authority in role or function, while remaining equal in essence, and that his earthly obedience reveals that eternal pattern. Two related distinctions matter. Eternal generation, the Son being eternally begotten of the Father, is not the same claim as eternal submission, and EFS defenders differ over whether to retain generation alongside submission or to sideline it. Likewise, functional subordination, difference in role, is distinguished by its defenders from ontological subordination, difference in being, and whether that distinction holds eternally is exactly what is disputed. The classical account has been the dominant teaching since the early church councils. EFS is a modern minority position, most visible in some evangelical complementarian circles, and whether it is a reformulation of historic teaching or a departure from it is itself contested.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Classical trinitarian relations",
+      "plain": "The view that the divine persons are distinguished by relations of origin, not by rank or authority: the Father begets the Son, and the Spirit proceeds.",
+      "detail": "On this account the Son is from the Father without being under the Father in deity, glory, will, or authority in God's eternal life."
+    },
+    {
+      "term": "Eternal functional subordination",
+      "also_called": "EFS, or eternal relations of authority and submission (ERAS)",
+      "plain": "The view that the Son is equal to the Father in essence yet eternally submits to the Father's authority in role or function.",
+      "detail": "The two names are used for the same position. Functional is meant to distinguish role difference from difference in being, and critics dispute whether that distinction can bear eternal weight."
+    },
+    {
+      "term": "Eternal generation and procession",
+      "plain": "Eternal generation: the Son is eternally begotten of the Father, not made, sharing the same divine essence. Procession: the Spirit eternally comes forth from the Father, and in Western teaching from the Father and the Son.",
+      "detail": "Generation and procession are related but distinct relations of origin, for Son and Spirit respectively. They are also distinct from submission, which is a relation of authority rather than origin."
+    },
+    {
+      "term": "Immanent and economic Trinity",
+      "plain": "The immanent Trinity is God in his eternal life. The economic Trinity is God acting in history to create and redeem, in the missions of Son and Spirit.",
+      "detail": "Both sides agree the missions reveal something true about God's eternal life. They disagree about whether obedience in the mission reveals eternal authority or only eternal origin."
+    },
+    {
+      "term": "Taxis",
+      "plain": "Order among the divine persons, such as Father, Son, and Spirit being named and acting in an ordered way.",
+      "detail": "Order is related to, but not identical with, hierarchy of authority. Classical theology affirms taxis while denying eternal command and obedience. EFS reads the order as including authority and submission."
+    },
+    {
+      "term": "One divine will",
+      "plain": "The classical claim that because God has one undivided essence, he has one divine will, rather than three wills that could be ranked over and under one another.",
+      "detail": "The incarnate Son also has a true human will, which belongs to the incarnation. Whether eternal submission can be stated without dividing the one divine will is a central hinge."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Eternal Functional Subordination vs. Classical Trinitarian Relations",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "The persons are distinguished by eternal relations of origin: the Father begets the Son eternally, which is eternal generation, and the Spirit proceeds eternally. That order, or taxis, involves no rank of authority in God's eternal life, and because there is one divine essence there is one divine will. The Son's obedience, suffering, and reception of command belong to his mission as incarnate mediator, the economic Trinity, and reveal his eternal origin rather than eternal submission. This has been the dominant account since the Nicene councils.",
+      "proponents": {
+        "historical": [
+          "Athanasius of Alexandria",
+          "Basil of Caesarea",
+          "Augustine of Hippo",
+          "Niceno-Constantinopolitan Creed"
+        ],
+        "modern": [
+          "Matthew Barrett",
+          "Fred Sanders",
+          "Kevin Giles",
+          "Robert Letham"
+        ]
+      }
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "The Son is eternally equal to the Father in essence, deity, and worth, yet eternally submits to the Father's authority in role or function. His being sent, obeying, and handing the kingdom to the Father reveal an eternal pattern rather than a merely temporary arrangement. Defenders differ in formulation: some retain eternal generation and present submission as expressing the Son's relation of origin, while others treat generation as underdetermined and rest more directly on the obedience pattern. This is a modern minority position, and its relation to Nicene teaching is disputed.",
+      "proponents": {
+        "historical": [],
+        "modern": [
+          "Wayne Grudem",
+          "Bruce A. Ware"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Fred Sanders",
+      "title": "The Triune God",
+      "year": 2016,
+      "note": "A classical account of the Trinity and the missions of the persons."
+    },
+    {
+      "author": "Kevin Giles",
+      "title": "The Eternal Generation of the Son",
+      "year": 2012,
+      "note": "Defends eternal generation against subordinationist accounts."
+    },
+    {
+      "author": "Wayne Grudem",
+      "title": "Systematic Theology: An Introduction to Biblical Doctrine",
+      "year": 2020,
+      "note": "Presents eternal functional subordination within a complementarian framework."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "Father, Son, and Holy Spirit: Relationships, Roles, and Relevance",
+      "year": 2005,
+      "note": "A leading statement of eternal relations of authority and submission."
+    },
+    {
+      "author": "Robert Letham",
+      "title": "The Holy Trinity: In Scripture, History, Theology, and Worship",
+      "year": 2019,
+      "note": "A broad historical and theological account, critical of eternal subordination."
+    },
+    {
+      "author": "Lewis Ayres",
+      "title": "Nicaea and Its Legacy: An Approach to Fourth-Century Trinitarian Theology",
+      "year": 2004,
+      "note": "A historical study of Nicene trinitarian theology."
+    }
+  ]
+}

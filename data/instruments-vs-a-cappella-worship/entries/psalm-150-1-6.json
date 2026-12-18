@@ -1,0 +1,162 @@
+{
+  "id": "instruments-vs-a-cappella-worship/psalm-150-1-6",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "Praise him with trumpet and harp",
+  "passages": [
+    {
+      "book": "PSA",
+      "book_slug": "psalm",
+      "chapter": 150,
+      "verse_start": 1,
+      "verse_end": 6,
+      "reference": "Psalm 150:1-6"
+    }
+  ],
+  "question": "Does Psalm 150's call to praise God with instruments authorize accompaniment in the church today, or does it belong to Israel's temple worship?",
+  "framing": "In plain terms, the last psalm calls for praise with trumpet, harp, lyre, tambourine, strings, pipe, and cymbals, in God's sanctuary. Both views agree instruments were used in Israel's worship with God's approval. They disagree about whether that approval carries into new-covenant congregational worship.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "Scripture itself commands instrumental praise. A practice God commanded for his people's praise should not be treated as forbidden for the church without a clear restriction.",
+      "arguments": [
+        {
+          "claim": "The authorization is positive and explicit.",
+          "detail": "This is not a mere mention of instruments in ordinary life. The psalm summons praise with named instruments, so the burden lies on showing that the new covenant withdrew that permission.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            }
+          ]
+        },
+        {
+          "claim": "Temple location does not make every use ceremonial.",
+          "detail": "Prayer, singing, and Scripture reading also belonged to Israel's worship and continue. Instruments in praise can likewise be distinguished from sacrifices and priesthood.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 13,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 13:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the covenant reply: association with the temple shows context, not expiry. The New Testament never classifies instrumental praise itself as a discontinued ceremony."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "The psalm addresses worship in the sanctuary under the old covenant. Its instruments belonged to the appointed temple order, so the text does not by itself authorize accompaniment in the church.",
+      "arguments": [
+        {
+          "claim": "The setting is the sanctuary and its appointed service.",
+          "detail": "Organized instrumental music in Israel was assigned to Levitical musicians within the temple order. Reading the psalm as a standing church rule skips the covenant change Hebrews describes.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            },
+            {
+              "book": "2CH",
+              "book_slug": "2-chronicles",
+              "chapter": 29,
+              "verse_start": 25,
+              "verse_end": 28,
+              "reference": "2 Chronicles 29:25-28"
+            }
+          ]
+        },
+        {
+          "claim": "Old-covenant command does not automatically continue.",
+          "detail": "Sacrifices and priestly service were also commanded and have not continued in their old form. Continuity for instruments must be shown, not assumed from the psalm alone.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 13,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 13:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the burden-of-proof reply: under the regulative principle the church needs warrant for an element of worship. An old-covenant temple text supplies that warrant only if its covenant status carries forward, which is the point in dispute."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "halal",
+      "language": "Hebrew",
+      "original": "הָלַל",
+      "note": "To praise. Psalm 150 is built on repeated calls to praise, with instruments named as the means."
+    },
+    {
+      "term": "minnim",
+      "language": "Hebrew",
+      "original": "מִנִּים",
+      "note": "Stringed instruments. One of several instrument names in the psalm, showing a range rather than a single accompaniment practice."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Dan G. McCartney",
+      "title": "Music and the Worship of the Living God",
+      "year": 2002,
+      "note": "Argues accompaniment can be a circumstance of congregational singing."
+    },
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "Ashby L. Camp",
+      "title": "Beyond the Argument from Silence: A Covenantal View of A Cappella Worship",
+      "year": 2006,
+      "note": "Develops the covenantal argument linking temple instruments to the old-covenant order."
+    },
+    {
+      "author": "Westminster Confession of Faith",
+      "title": "Chapters 1.6 and 21.1",
+      "year": 1646,
+      "note": "Confessional statement of the regulative principle and of circumstances of worship."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/hebrews-13-15",
+    "instruments-vs-a-cappella-worship/2-chronicles-29-25-28"
+  ]
+}

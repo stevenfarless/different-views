@@ -1,0 +1,154 @@
+{
+  "id": "instruments-vs-a-cappella-worship/revelation-5-8-10",
+  "schema_version": "0.3.0",
+  "topic": "instruments-vs-a-cappella-worship",
+  "status": "draft",
+  "version": 1,
+  "title": "Harps in heaven",
+  "passages": [
+    {
+      "book": "REV",
+      "book_slug": "revelation",
+      "chapter": 5,
+      "verse_start": 8,
+      "verse_end": 10,
+      "reference": "Revelation 5:8-10"
+    }
+  ],
+  "question": "Do the harps held by the elders in Revelation's heavenly worship suggest instruments belong in the church's praise, or is the scene symbolic and not a pattern for earthly worship?",
+  "framing": "In plain terms, in John's vision the twenty-four elders fall before the Lamb holding harps and bowls of incense, and sing a new song. Instrumental advocates see instruments in perfected worship. A cappella advocates note the book's symbolism, in which bowls are prayers and other features are not copied literally in the assembly.",
+  "views": [
+    {
+      "view_id": "instrumental-worship",
+      "name": "Instrumental worship",
+      "summary": "Heavenly worship in Revelation includes harps alongside song. Instruments are not treated as belonging to a discarded order, but as fitting praise of the Lamb.",
+      "arguments": [
+        {
+          "claim": "Instruments appear in new-covenant worship imagery.",
+          "detail": "Whatever the symbolism, John reaches for harps to picture the worship of heaven. That is hard to square with instruments being inherently ceremonial or obsolete.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 10,
+              "reference": "Revelation 5:8-10"
+            }
+          ]
+        },
+        {
+          "claim": "The scene joins instruments with congregational song.",
+          "detail": "Harps and singing belong together in the vision, matching the accompaniment model rather than replacing voices with performance.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 10,
+              "reference": "Revelation 5:8-10"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 150,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Psalm 150:1-6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the symbolism reply: symbolic form does not empty the picture of meaning. The choice of harps still tells readers that instrumental praise is a fitting image of worship, not a relic to avoid."
+    },
+    {
+      "view_id": "a-cappella-worship",
+      "name": "A cappella worship",
+      "summary": "Revelation's worship scenes are visionary and symbolic. They do not prescribe the order of earthly assemblies, and their details are not copied literally by either side.",
+      "arguments": [
+        {
+          "claim": "The bowls are explicitly symbolic.",
+          "detail": "The golden bowls are the prayers of the saints. Reading harps as a literal church rule while reading bowls symbolically applies inconsistent rules within one verse.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 10,
+              "reference": "Revelation 5:8-10"
+            }
+          ]
+        },
+        {
+          "claim": "Heavenly scenes do not settle earthly order.",
+          "detail": "Revelation also pictures incense, robes, and a sea of glass. The church's worship order is governed by apostolic instruction for assemblies, not by reproducing visionary imagery.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 10,
+              "reference": "Revelation 5:8-10"
+            },
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Colossians 3:16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the fitting-image reply: a fitting image in a vision is not authorization for an element of public worship. The regulative question still needs an answer from texts that order the church's worship."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "kithara",
+      "language": "Greek",
+      "original": "κιθάρα",
+      "note": "Harp or lyre. Held by the elders in Revelation 5:8. Whether the image prescribes earthly practice is disputed."
+    },
+    {
+      "term": "ode",
+      "language": "Greek",
+      "original": "ᾠδή",
+      "note": "Song. The elders sing a new song to the Lamb, keeping voices at the center of the scene on both readings."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Dan G. McCartney",
+      "title": "Music and the Worship of the Living God",
+      "year": 2002,
+      "note": "Argues accompaniment can be a circumstance of congregational singing."
+    },
+    {
+      "author": "Everett Ferguson",
+      "title": "A Capella Music in the Public Worship of the Church",
+      "year": 1988,
+      "note": "A historical and biblical case for unaccompanied public worship. Title spelling as published."
+    },
+    {
+      "author": "James W. McKinnon",
+      "title": "The Temple, the Church Fathers and Early Western Chant",
+      "year": 1998,
+      "note": "Historical study emphasizing the vocal character of early Western worship."
+    },
+    {
+      "author": "David Shirt",
+      "title": "Sing Psalms to the Lord with the Harp: Attitudes to Musical Instruments in Early Christianity to 680 A.D.",
+      "year": 2016,
+      "note": "Challenges broad claims of universal early non-use of instruments."
+    }
+  ],
+  "related_entries": [
+    "instruments-vs-a-cappella-worship/colossians-3-16",
+    "instruments-vs-a-cappella-worship/hebrews-13-15"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "classical-theism-vs-open-theism/genesis-6-5-7",
+  "schema_version": "0.3.0",
+  "topic": "classical-theism-vs-open-theism",
+  "status": "draft",
+  "version": 1,
+  "title": "God regretted making humanity",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 6,
+      "verse_start": 5,
+      "verse_end": 7,
+      "reference": "Genesis 6:5-7"
+    }
+  ],
+  "question": "Does God's regret over making humanity describe a real change in God's experience, or his unchanging holiness meeting a changed world, told in human terms?",
+  "framing": "In plain terms, seeing human wickedness, God is said to regret making humanity and to be grieved in his heart, and he announces judgment by flood. Open theists treat this as a window into God's real responsiveness. Classical theists treat regret and grief as human terms for how God's settled opposition to evil appears when evil grows.",
+  "views": [
+    {
+      "view_id": "classical-theism",
+      "name": "Classical theism",
+      "summary": "God did not learn something new or revise an opinion. The language tells readers, in human terms, that human evil stands under God's unchanging judgment.",
+      "arguments": [
+        {
+          "claim": "The canon itself qualifies regret language.",
+          "detail": "Numbers and 1 Samuel say God is not a man that he should change his mind. Those statements frame how regret texts are read, as relational description rather than inner change.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 6,
+              "verse_start": 5,
+              "verse_end": 7,
+              "reference": "Genesis 6:5-7"
+            }
+          ]
+        },
+        {
+          "claim": "What changed was humanity, not God.",
+          "detail": "Wickedness increased and filled the earth. God's holy character did not shift; its expression in judgment followed the change in the creature, as sunlight melts wax and hardens clay.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 6,
+              "verse_start": 5,
+              "verse_end": 7,
+              "reference": "Genesis 6:5-7"
+            },
+            {
+              "book": "MAL",
+              "book_slug": "malachi",
+              "chapter": 3,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Malachi 3:6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plain-sense reply: plain sense must include the texts that deny God changes his mind. Reading one set literally and the other as context-bound is a choice both sides make, and classical theism states its rule openly."
+    },
+    {
+      "view_id": "open-theism",
+      "name": "Open theism",
+      "summary": "The narrative presents a God who is genuinely affected by what his creatures do. Regret and grief are not play-acting; they disclose real relationship.",
+      "arguments": [
+        {
+          "claim": "The text reports God's inner response.",
+          "detail": "Regret and grief in his heart are statements about God, not only about human perception. Flattening them into accommodation removes what the narrator chose to say.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 6,
+              "verse_start": 5,
+              "verse_end": 7,
+              "reference": "Genesis 6:5-7"
+            }
+          ]
+        },
+        {
+          "claim": "The pattern repeats across Scripture.",
+          "detail": "God relents after intercession, repents over Saul, and grieves over Israel. A framework that must re-read every such text is protecting a conclusion rather than following the portrait.",
+          "references": [
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 32,
+              "verse_start": 9,
+              "verse_end": 14,
+              "reference": "Exodus 32:9-14"
+            },
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 15,
+              "verse_start": 10,
+              "verse_end": 11,
+              "reference": "1 Samuel 15:10-11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the qualifying texts: statements that God does not change his mind occur in specific settings, about a particular promise or judgment not being reneged on. They need not be universal metaphysical rules overriding the narrative portrait."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "nacham",
+      "language": "Hebrew",
+      "original": "נָחַם",
+      "note": "To regret, relent, or be sorry. Used of God in Genesis 6:6 and many repentance texts. Its sense when applied to God is the hinge."
+    },
+    {
+      "term": "atsab",
+      "language": "Hebrew",
+      "original": "עָצַב",
+      "note": "To be grieved or pained. Genesis 6:6 says God was grieved in his heart."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Clark H. Pinnock, Richard Rice, John Sanders, William Hasker, and David Basinger",
+      "title": "The Openness of God: A Biblical Challenge to the Traditional Understanding of God",
+      "year": 1994,
+      "note": "The landmark multi-author statement of open theism."
+    },
+    {
+      "author": "Gregory A. Boyd",
+      "title": "God of the Possible: A Biblical Introduction to the Open View of God",
+      "year": 2000,
+      "note": "A biblical introduction to the open view."
+    },
+    {
+      "author": "Bruce A. Ware",
+      "title": "God's Lesser Glory: The Diminished God of Open Theism",
+      "year": 2000,
+      "note": "A classical critique of open theism."
+    },
+    {
+      "author": "James E. Dolezal",
+      "title": "All That Is in God: Evangelical Theology and the Challenge of Classical Christian Theism",
+      "year": 2017,
+      "note": "A modern defense of classical attributes such as simplicity and impassibility."
+    }
+  ],
+  "related_entries": [
+    "classical-theism-vs-open-theism/acts-2-23",
+    "classical-theism-vs-open-theism/exodus-32-9-14"
+  ]
+}

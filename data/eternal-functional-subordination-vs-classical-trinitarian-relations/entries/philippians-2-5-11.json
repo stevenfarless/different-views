@@ -1,0 +1,155 @@
+{
+  "id": "eternal-functional-subordination-vs-classical-trinitarian-relations/philippians-2-5-11",
+  "schema_version": "0.3.0",
+  "topic": "eternal-functional-subordination-vs-classical-trinitarian-relations",
+  "status": "draft",
+  "version": 1,
+  "title": "In the form of God, taking the form of a servant",
+  "passages": [
+    {
+      "book": "PHP",
+      "book_slug": "philippians",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 11,
+      "reference": "Philippians 2:5-11"
+    }
+  ],
+  "question": "Does Christ's self-emptying and obedience unto death show that submission is compatible with full deity eternally, or that obedience belongs to the incarnation he took on?",
+  "framing": "In plain terms, Paul urges humility by pointing to Christ, who was in the form of God, did not grasp equality, emptied himself by taking a servant's form, and became obedient to death on a cross, and was then exalted. Both views use the passage: one for equality with role difference, the other for obedience as something taken on in the incarnation.",
+  "views": [
+    {
+      "view_id": "classical-trinitarian-relations",
+      "name": "Classical trinitarian relations",
+      "summary": "The movement of the passage is downward into incarnation and back up in exaltation. Obedience belongs to the servant form he took, not to his eternal life as God.",
+      "arguments": [
+        {
+          "claim": "Obedience follows taking the servant form.",
+          "detail": "The sequence matters: form of God, then self-emptying, then servant form and human likeness, then obedience to death. Obedience is located in the assumed condition.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 11,
+              "reference": "Philippians 2:5-11"
+            }
+          ]
+        },
+        {
+          "claim": "Equality with God is the starting point.",
+          "detail": "Christ did not grasp at equality because it was already his. The passage guards the Son's full deity while describing humiliation, matching the classical account of the economy.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 11,
+              "reference": "Philippians 2:5-11"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 10:30"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the compatibility reply: showing submission is compatible with deity during the incarnation does not show submission is eternal. A temporary, assumed obedience is exactly what classical theology describes."
+    },
+    {
+      "view_id": "eternal-functional-subordination",
+      "name": "Eternal functional subordination",
+      "summary": "The passage proves the key conceptual point: real submission and full deity coexist in one person. If that is coherent in the incarnation, eternal role distinction without inferiority is coherent too.",
+      "arguments": [
+        {
+          "claim": "Form of God and servant obedience are simultaneous.",
+          "detail": "Christ does not cease to be in the form of God when he obeys. Role distinction without loss of deity is therefore not a contradiction, in time or in eternity.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 11,
+              "reference": "Philippians 2:5-11"
+            }
+          ]
+        },
+        {
+          "claim": "The mindset commended is Christ's own.",
+          "detail": "Paul holds up this self-giving obedience as the pattern of Christ's mind. EFS reads that disposition as revealing who the Son eternally is, not a role alien to him.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 11,
+              "reference": "Philippians 2:5-11"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 23,
+              "reference": "John 5:17-23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the sequence reply: EFS agrees obedience unto death belongs to the incarnation. Its claim is that the incarnate obedience fittingly expresses an eternal filial disposition, as missions reveal processions."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "morphe",
+      "language": "Greek",
+      "original": "μορφή",
+      "note": "Form. Christ was in the form of God and took the form of a servant, language of true nature and true condition."
+    },
+    {
+      "term": "ekenosen",
+      "language": "Greek",
+      "original": "ἐκένωσεν",
+      "note": "He emptied himself. The self-emptying is explained by taking servant form, not by surrendering deity, on the usual reading both sides share."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Matthew Barrett",
+      "title": "Simply Trinity: The Unmanipulated Father, Son, and Spirit",
+      "year": 2021,
+      "note": "A modern defense of classical trinitarian relations."
+    },
+    {
+      "author": "Fred Sanders",
+      "title": "The Triune God",
+      "year": 2016,
+      "note": "A classical account of the Trinity and the missions of the persons."
+    },
+    {
+      "author": "Wayne Grudem",
+      "title": "Systematic Theology: An Introduction to Biblical Doctrine",
+      "year": 2020,
+      "note": "Presents eternal functional subordination within a complementarian framework."
+    },
+    {
+      "author": "Robert Letham",
+      "title": "The Holy Trinity: In Scripture, History, Theology, and Worship",
+      "year": 2019,
+      "note": "A broad historical and theological account, critical of eternal subordination."
+    }
+  ],
+  "related_entries": [
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/1-corinthians-15-24-28",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/hebrews-1-1-4",
+    "chalcedonian-christology-vs-kenotic-christology/philippians-2-5-11"
+  ]
+}

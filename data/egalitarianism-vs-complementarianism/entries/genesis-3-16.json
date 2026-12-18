@@ -1,0 +1,148 @@
+{
+  "id": "egalitarianism-vs-complementarianism/genesis-3-16",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "He shall rule over you",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Genesis 3:16"
+    }
+  ],
+  "question": "Is the man's rule over the woman in Genesis 3:16 part of God's good design, or a consequence of the fall that redemption works to undo?",
+  "framing": "In plain terms, after the fall God tells the woman that childbearing will involve pain and that her husband will rule over her. Both views agree the verse describes a disordered world. They disagree about whether the rule named here is a created order now distorted, or itself a result of sin that should not be treated as the pattern for the church.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "Rule here is a fall consequence, listed with pain and toil, not a creation ordinance. Building church order on it treats a symptom of sin as design.",
+      "arguments": [
+        {
+          "claim": "The context is judgment, not design.",
+          "detail": "Pain in childbearing, toil, thorns, and death are all consequences no one treats as goods to preserve. The husband's rule sits in the same list, so consistency treats it as disorder to be healed rather than order to be enforced.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Genesis 3:16"
+            }
+          ]
+        },
+        {
+          "claim": "Redemption moves against fall patterns.",
+          "detail": "If Christ restores the shared image and dominion of Genesis 1, then relations marked by domination belong to what is being undone, which supports opening office by gifting rather than sex.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the reply that headship predates the fall: that is exactly what must be shown from Genesis 2, and Genesis 3:16 itself describes rule in a judgment oracle, which is a weak foundation for a permanent office rule."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "Genesis 3:16 describes the distortion of a prior order, not the creation of order itself. Domination is fallen, but ordered headship, on this reading, begins in Genesis 2 and is confirmed by Paul.",
+      "arguments": [
+        {
+          "claim": "The verse presupposes a relation it then distorts.",
+          "detail": "Complementarians distinguish headship from harsh rule. The fall turns ordered leadership into domination, just as it turns work into toil without abolishing work.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Genesis 3:16"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 18,
+              "verse_end": 24,
+              "reference": "Genesis 2:18-24"
+            }
+          ]
+        },
+        {
+          "claim": "Paul grounds the restriction in creation and the fall together.",
+          "detail": "First Timothy 2 appeals both to Adam formed first and to Eve deceived. That pairing is read as showing the restriction rests on design and on the fall's lasting effects, not on local custom.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the fall-consequence argument: not everything named after the fall is abolished in the church, since marriage and work continue in redeemed form. The question is whether order itself, apart from domination, is part of the design."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "mashal",
+      "language": "Hebrew",
+      "original": "מָשַׁל",
+      "note": "To rule. Genesis 3:16 uses it of the husband's rule. Whether that rule is design, distortion, or both is the dispute."
+    },
+    {
+      "term": "teshuqah",
+      "language": "Hebrew",
+      "original": "תְּשׁוּקָה",
+      "note": "Desire or longing. Its sense in Genesis 3:16 is disputed, and readings of the verse often turn on how desire and rule relate."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "John Piper and Wayne Grudem, eds.",
+      "title": "Recovering Biblical Manhood and Womanhood: A Response to Evangelical Feminism",
+      "year": 2006,
+      "note": "A landmark complementarian collection."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/genesis-2-18-24",
+    "egalitarianism-vs-complementarianism/galatians-3-26-29"
+  ]
+}

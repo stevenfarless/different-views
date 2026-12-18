@@ -1,0 +1,156 @@
+{
+  "id": "egalitarianism-vs-complementarianism/galatians-3-26-29",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "Neither male nor female",
+  "passages": [
+    {
+      "book": "GAL",
+      "book_slug": "galatians",
+      "chapter": 3,
+      "verse_start": 26,
+      "verse_end": 29,
+      "reference": "Galatians 3:26-29"
+    }
+  ],
+  "question": "Does being one in Christ, with neither male nor female, remove sex as a barrier to church office, or does it speak only of equal standing as heirs of the promise?",
+  "framing": "In plain terms, Paul tells the Galatians that through faith they are children of God and heirs of Abraham, and that in Christ the old dividing lines, Jew and Greek, slave and free, male and female, do not determine standing. The dispute is about scope: whether that oneness reaches church office, or only salvation and inheritance.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "The verse announces the new creation order. Sex is placed with ethnicity and social status as a line that no longer ranks people in Christ, so it should not bar office.",
+      "arguments": [
+        {
+          "claim": "The three pairs stand or fall together.",
+          "detail": "Paul puts male and female in the same list as Jew and Greek and slave and free, lines the new covenant breaks down for full inclusion. Treating only the third pair as still fixing roles requires extra warrant.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        },
+        {
+          "claim": "Heirship governed access to roles under the old covenant.",
+          "detail": "Who counted as a full heir affected who could serve in priestly and leadership roles. If women are full heirs, the old basis for exclusion is removed and office should follow gifting.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            },
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 16,
+              "verse_end": 18,
+              "reference": "Acts 2:16-18"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the reply that the verse is only about salvation: salvation standing in a covenant community is not sealed off from service in it, and the burden is to show a clear, lasting restriction elsewhere."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "The verse is about who inherits the promise through faith. It establishes equal standing before God, which complementarians affirm, without addressing the structure of church office.",
+      "arguments": [
+        {
+          "claim": "The context is justification and inheritance.",
+          "detail": "Galatians 3 argues about faith, law, and Abraham's offspring. Office, eldership, and teaching authority are not mentioned, so loading an office rule onto the verse goes beyond its argument.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        },
+        {
+          "claim": "The same Paul also wrote the restriction passages.",
+          "detail": "Paul did not treat Galatians 3:28 as abolishing the instruction in 1 Timothy 2, and slave and free did not immediately dissolve household instructions. Equal standing and differentiated roles coexist in his letters.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            },
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the new creation argument: trajectory reasoning must not override explicit instruction. A general principle of oneness still needs to be applied through the texts that order the church's life."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "arsen kai thelu",
+      "language": "Greek",
+      "original": "ἄρσεν καὶ θῆλυ",
+      "note": "Male and female. The wording echoes Genesis 1:27, which is why readers connect Galatians 3:28 with the creation account."
+    },
+    {
+      "term": "kleronomos",
+      "language": "Greek",
+      "original": "κληρονόμος",
+      "note": "Heir. Galatians 3:29 calls believers heirs of the promise. The dispute is whether heirship carries implications for office."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "John Piper and Wayne Grudem, eds.",
+      "title": "Recovering Biblical Manhood and Womanhood: A Response to Evangelical Feminism",
+      "year": 2006,
+      "note": "A landmark complementarian collection."
+    },
+    {
+      "author": "Craig S. Keener",
+      "title": "Paul, Women and Wives: Marriage and Women's Ministry in the Letters of Paul",
+      "year": 1992,
+      "note": "An egalitarian study with close attention to cultural setting."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/genesis-3-16",
+    "egalitarianism-vs-complementarianism/1-corinthians-11-2-16",
+    "dispensationalism-vs-covenant-theology/galatians-3-26-29",
+    "colorblind-equality-vs-race-conscious-justice/galatians-3-26-29"
+  ]
+}

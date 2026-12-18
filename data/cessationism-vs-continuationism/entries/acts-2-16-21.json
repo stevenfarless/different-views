@@ -1,0 +1,143 @@
+{
+  "id": "cessationism-vs-continuationism/acts-2-16-21",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "This is what was spoken through Joel",
+  "passages": [
+    {
+      "book": "ACT",
+      "book_slug": "acts",
+      "chapter": 2,
+      "verse_start": 16,
+      "verse_end": 21,
+      "reference": "Acts 2:16-21"
+    }
+  ],
+  "question": "Does Peter's quotation of Joel at Pentecost frame the whole church age as the era of prophesying sons and daughters, or mark the founding moment of that era?",
+  "framing": "At Pentecost the Spirit falls and the disciples speak in other tongues. Peter explains it by quoting Joel: in the last days God pours out his Spirit on all flesh, and sons, daughters, and servants prophesy. The question is whether last days describes the entire period until Christ returns, gifts included, or whether the quotation marks the inauguration without settling each gift's duration.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "Joel's prophecy is inaugurated at Pentecost, not exhausted there. It establishes the Spirit's new covenant presence without specifying that every gift distributed at the founding continues throughout the age.",
+      "arguments": [
+        {
+          "claim": "The quotation includes unfulfilled cosmic signs.",
+          "detail": "The sun turned to darkness and the moon to blood did not occur at Pentecost. Peter's this is that marks the beginning of fulfillment, so the passage cannot be pressed as a complete description of every feature of the age.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 19,
+              "verse_end": 20,
+              "reference": "Acts 2:19-20"
+            }
+          ]
+        },
+        {
+          "claim": "Inauguration does not settle duration.",
+          "detail": "That prophesying characterized the Spirit's arrival does not by itself say whether prophecy as a gift continues after the foundation is laid. That requires evidence about the gift's purpose, which cessationists find in Ephesians 2 and Hebrews 2.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 19,
+              "verse_end": 20,
+              "reference": "Ephesians 2:19-20"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the last-days argument: cessationists agree the last days span the whole period between Christ's comings and that the Spirit indwells the church throughout. The disputed point is narrower, whether specific sign gifts belong to the whole era or to its foundational opening."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "Peter frames Pentecost as the start of the last days in which the Spirit is poured out for prophesying. If the last days run until Christ returns, prophesying characterizes the whole age.",
+      "arguments": [
+        {
+          "claim": "Last days covers the whole period.",
+          "detail": "The New Testament uses last days for the entire era between the first and second comings, as in Hebrews 1:2 and 1 John 2:18. Joel's prophesying sons and daughters therefore describe the age, not only its first day.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "Acts 2:17"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Hebrews 1:2"
+            }
+          ]
+        },
+        {
+          "claim": "The promise extends to those God calls.",
+          "detail": "Peter immediately adds that the promise is for you and your children and for all who are far off, everyone the Lord calls. The Spirit's outpouring with its gifts is presented as the ongoing inheritance of the called, not a founding-only event.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 39,
+              "verse_end": 39,
+              "reference": "Acts 2:39"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inauguration reply: continuationists agree fulfillment is inaugurated and awaits consummation. They argue that cuts the other way for the gifts, since the prophesying is the part of Joel Peter says is happening now, and no text announces its withdrawal before the consummation arrives."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "eschatos",
+      "language": "Greek",
+      "original": "ἔσχατος",
+      "note": "Last. In the last days, the period opened by Christ's coming and the Spirit's outpouring."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Sam Storms",
+      "title": "Practicing the Power: Welcoming the Gifts of the Holy Spirit in Your Life",
+      "year": 2017,
+      "note": "Continuationist guide to the gifts in church life."
+    },
+    {
+      "author": "Richard B. Gaffin Jr.",
+      "title": "Perspectives on Pentecost: New Testament Teaching on the Gifts of the Holy Spirit",
+      "year": 1979,
+      "note": "Reformed cessationist account of the gifts and redemptive history."
+    },
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/1-corinthians-12-4-11",
+    "cessationism-vs-continuationism/ephesians-4-11-13",
+    "cessationism-vs-continuationism/mark-16-17-18"
+  ]
+}

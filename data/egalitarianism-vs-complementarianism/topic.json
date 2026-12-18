@@ -1,0 +1,128 @@
+{
+  "id": "egalitarianism-vs-complementarianism",
+  "schema_version": "0.3.0",
+  "title": "Egalitarianism vs. Complementarianism: Women, Teaching, and Church Office",
+  "question": "May a qualified woman serve as an elder, overseer, or pastor who teaches and governs a mixed congregation, or is that office reserved for qualified men?",
+  "description": "In plain terms: both views say men and women are equal in worth and standing before God, and both say women have real spiritual gifts. They disagree about church office. Egalitarianism says no teaching or governing office is closed to a woman because she is a woman, so gifting, character, and calling decide who serves. Complementarianism says men and women are equal in being but have different, complementary roles, and the elder or pastor office, with its authoritative teaching and governing of the congregation, is reserved for qualified men. Two related distinctions run through the debate and should not be confused. Equal worth is common ground; the dispute is about role and office. Likewise, women teaching or leading in some setting is not the same question as a woman holding the elder office, and the two sides weigh examples differently for that reason. Male eldership has been the dominant practice through most of church history. Egalitarian practice is the more recent position in most traditions, though it is now widespread. How far any restriction extends, to preaching, to teaching mixed groups, to the diaconate, or only to eldership, is disputed even among complementarians, and egalitarians differ over how much weight to give cultural setting and trajectory arguments.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Egalitarianism",
+      "plain": "The view that men and women are equal in being and in role, so no church office is closed to women on the basis of sex.",
+      "detail": "It is not the claim that men and women are identical, and it does not by itself settle questions about marriage. In this topic it concerns eligibility for teaching and governing office."
+    },
+    {
+      "term": "Complementarianism",
+      "plain": "The view that men and women are equal in being but have complementary, different roles, with the elder or pastor office reserved for qualified men.",
+      "detail": "It differs from egalitarianism on role, not on worth. Complementarians differ among themselves over how much ministry beyond eldership the restriction covers."
+    },
+    {
+      "term": "Elder, overseer, and pastor",
+      "plain": "Three New Testament words for church leaders: elder, overseer, and shepherd or pastor. They overlap, and many readers treat them as one office.",
+      "detail": "The words are related but not exact synonyms in every text. Whether they name one office or several functions matters, because the restriction is usually stated about this office in particular, not about all ministry."
+    },
+    {
+      "term": "Headship",
+      "plain": "The idea, drawn from passages calling the man or husband the head, that there is an ordered leadership relation between men and women.",
+      "detail": "The Greek word is kephale, literally head. Readers dispute whether it mainly means authority over, source, or prominence, and whether it applies beyond marriage to church office."
+    },
+    {
+      "term": "Authentein and exousia",
+      "plain": "Two Greek words for authority. Exousia is the common word for rightful authority. Authentein, used once in the New Testament in 1 Timothy 2:12, is rarer and disputed.",
+      "detail": "They are introduced together because the debate turns on the difference. If authentein means domineering or usurping authority, the restriction is narrower. If it means ordinary authority, the restriction is broader."
+    },
+    {
+      "term": "Prophecy and teaching office",
+      "plain": "Prophecy is Spirit-prompted speech that builds up the congregation. The teaching office is the settled, recognized responsibility to teach and guard doctrine.",
+      "detail": "The two overlap in function, which is why examples of women prophesying are argued over. One side treats them as close enough to matter for office. The other treats office as a distinct, restricted role."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Female Pastors, Egalitarian vs. Complementarian",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "Men and women are equal in being and in role, so no leadership or teaching office is closed to women because of sex. Gifting, character, and calling, tested by the community, decide who serves as elder, overseer, or pastor. Restriction passages are read through their local occasion, such as false teaching or disorder, and weighed against the wider pattern of women prophesying, teaching, and holding named ministry roles. This has been the minority practice through most of church history, though it is now held by many churches and scholars.",
+      "proponents": {
+        "historical": [
+          "Margaret Fell",
+          "Catherine Booth"
+        ],
+        "modern": [
+          "Gordon D. Fee",
+          "Craig S. Keener",
+          "Philip B. Payne",
+          "Linda L. Belleville"
+        ]
+      }
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "Men and women are equal in being but have complementary, different roles. The elder, overseer, or pastor office, which carries authoritative teaching and governing of the congregation, is reserved for qualified men. The restriction in 1 Timothy 2 is read as grounded in creation order rather than local occasion, and examples of women in ministry are affirmed without being treated as examples of that office. Male eldership has been the dominant practice through most of church history. Complementarians dispute among themselves how far the restriction reaches beyond eldership.",
+      "proponents": {
+        "historical": [
+          "Thomas Aquinas",
+          "John Calvin"
+        ],
+        "modern": [
+          "Wayne Grudem",
+          "John Piper",
+          "Thomas R. Schreiner",
+          "Andreas J. Köstenberger"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "Andreas J. Köstenberger and Thomas R. Schreiner, eds.",
+      "title": "Women in the Church: An Analysis and Application of 1 Timothy 2:9-15",
+      "year": 2016,
+      "note": "A major complementarian study of the central restriction passage."
+    },
+    {
+      "author": "Philip B. Payne",
+      "title": "Man and Woman, One in Christ: An Exegetical and Theological Study of Paul's Letters",
+      "year": 2009,
+      "note": "An egalitarian reading of Paul's letters."
+    },
+    {
+      "author": "John Piper and Wayne Grudem, eds.",
+      "title": "Recovering Biblical Manhood and Womanhood: A Response to Evangelical Feminism",
+      "year": 2006,
+      "note": "A landmark complementarian collection."
+    },
+    {
+      "author": "Craig S. Keener",
+      "title": "Paul, Women and Wives: Marriage and Women's Ministry in the Letters of Paul",
+      "year": 1992,
+      "note": "An egalitarian study with close attention to cultural setting."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    },
+    {
+      "author": "William J. Webb",
+      "title": "Slaves, Women and Homosexuals: Exploring the Hermeneutics of Cultural Analysis",
+      "year": 2001,
+      "note": "Develops the redemptive-movement or trajectory approach used by some egalitarians."
+    }
+  ]
+}

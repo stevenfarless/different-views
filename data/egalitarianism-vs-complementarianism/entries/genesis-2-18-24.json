@@ -1,0 +1,154 @@
+{
+  "id": "egalitarianism-vs-complementarianism/genesis-2-18-24",
+  "schema_version": "0.3.0",
+  "topic": "egalitarianism-vs-complementarianism",
+  "status": "draft",
+  "version": 1,
+  "title": "A helper corresponding to him",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 2,
+      "verse_start": 18,
+      "verse_end": 24,
+      "reference": "Genesis 2:18-24"
+    }
+  ],
+  "question": "Does the woman being made as a helper, after the man and from the man, establish a permanent order of male headship, or does it describe a corresponding partner without rank?",
+  "framing": "In plain terms, Genesis 2 tells how the woman was made: the man was alone, no fitting helper was found among the animals, and God made the woman from the man's side. He receives her as bone of his bone. The dispute is over the words helper and corresponding, and over the order of making, and whether Paul's later appeal to this passage makes it a permanent rule for church office.",
+  "views": [
+    {
+      "view_id": "egalitarianism",
+      "name": "Egalitarianism",
+      "summary": "The passage stresses correspondence and union, not rank. Helper is a word used of God himself, and being made second or from the man does not state subordination.",
+      "arguments": [
+        {
+          "claim": "Helper does not mean subordinate.",
+          "detail": "The Hebrew word ezer is often used of God as Israel's helper, so it cannot by itself mean a lesser assistant. Joined with kenegdo, corresponding to him, it pictures a counterpart who faces the man as an equal partner.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 18,
+              "verse_end": 24,
+              "reference": "Genesis 2:18-24"
+            }
+          ]
+        },
+        {
+          "claim": "Order of making is not order of rank.",
+          "detail": "Animals were made before the man without ruling him, and the man is made from dust without being ruled by it. Sequence alone does not establish authority, so a permanent hierarchy needs more than chronology.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 18,
+              "verse_end": 24,
+              "reference": "Genesis 2:18-24"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the appeal to 1 Timothy 2: Paul can apply Genesis to a local problem without turning sequence into a universal office rule, just as creation reasoning supports head coverings in 1 Corinthians 11, a practice most complementarians treat as culturally expressed."
+    },
+    {
+      "view_id": "complementarianism",
+      "name": "Complementarianism",
+      "summary": "The passage shows ordered complementarity. The man is formed first, the woman is made for him as his helper, and Paul later treats that order as the ground for restricting the teaching office.",
+      "arguments": [
+        {
+          "claim": "Paul reads Genesis 2 as a ground, not just a story.",
+          "detail": "In 1 Timothy 2 the reason given is that Adam was formed first, then Eve. Complementarians argue that an appeal to creation, rather than to culture, signals a lasting order.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "1 Timothy 2:11-15"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 18,
+              "verse_end": 24,
+              "reference": "Genesis 2:18-24"
+            }
+          ]
+        },
+        {
+          "claim": "Helper language fits a supporting role within order.",
+          "detail": "That ezer can describe God does not settle its sense here, where the woman is made because the man lacks a helper and is brought to him. The context, on this reading, is ordered partnership, not identical function.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 2,
+              "verse_start": 18,
+              "verse_end": 24,
+              "reference": "Genesis 2:18-24"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the correspondence argument: equal worth and correspondence are affirmed. The claim is that correspondence takes an ordered form, and Genesis 1 equality does not erase Genesis 2 differentiation."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ezer",
+      "language": "Hebrew",
+      "original": "עֵזֶר",
+      "note": "Helper. Used of God as well as of the woman. Whether it implies subordination in Genesis 2 is disputed."
+    },
+    {
+      "term": "kenegdo",
+      "language": "Hebrew",
+      "original": "כְּנֶגְדּוֹ",
+      "note": "Corresponding to him, or fit for him. Egalitarians stress correspondence between equals. Complementarians stress a helper suited to the man's need."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Ronald W. Pierce and Rebecca Merrill Groothuis, eds.",
+      "title": "Discovering Biblical Equality: Complementarity Without Hierarchy",
+      "year": 2021,
+      "note": "A major egalitarian collection of essays."
+    },
+    {
+      "author": "Andreas J. Köstenberger and Thomas R. Schreiner, eds.",
+      "title": "Women in the Church: An Analysis and Application of 1 Timothy 2:9-15",
+      "year": 2016,
+      "note": "A major complementarian study of the central restriction passage."
+    },
+    {
+      "author": "John Piper and Wayne Grudem, eds.",
+      "title": "Recovering Biblical Manhood and Womanhood: A Response to Evangelical Feminism",
+      "year": 2006,
+      "note": "A landmark complementarian collection."
+    },
+    {
+      "author": "Craig L. Blomberg and James R. Beck, eds.",
+      "title": "Two Views on Women in Ministry",
+      "year": 2005,
+      "note": "Egalitarian and complementarian contributors answer one another."
+    }
+  ],
+  "related_entries": [
+    "egalitarianism-vs-complementarianism/genesis-1-26-28",
+    "egalitarianism-vs-complementarianism/genesis-3-16"
+  ]
+}

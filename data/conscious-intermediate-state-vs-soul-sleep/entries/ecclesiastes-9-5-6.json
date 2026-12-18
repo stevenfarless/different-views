@@ -1,0 +1,151 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/ecclesiastes-9-5-6",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "The dead know nothing",
+  "passages": [
+    {
+      "book": "ECC",
+      "book_slug": "ecclesiastes",
+      "chapter": 9,
+      "verse_start": 5,
+      "verse_end": 6,
+      "reference": "Ecclesiastes 9:5-6"
+    }
+  ],
+  "question": "When Ecclesiastes says the dead know nothing and their love and hatred have perished, is that about earthly participation or about consciousness itself?",
+  "framing": "This is the strongest single text for soul sleep and the one conscious-state defenders work hardest to locate in context. The surrounding verses repeatedly mention life under the sun, earthly reward, memory, and work.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "The dead know nothing of earthly life and no longer share in it. The passage defines its own sphere as what happens under the sun.",
+      "arguments": [
+        {
+          "claim": "The context keeps naming the earthly sphere.",
+          "detail": "No more reward, no more memory among the living, no share in all that is done under the sun, no work or wisdom in Sheol as a place of earthly activity. The loss described is participation in this life.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 9,
+              "verse_start": 5,
+              "verse_end": 10,
+              "reference": "Ecclesiastes 9:5-10"
+            }
+          ]
+        },
+        {
+          "claim": "Later revelation can clarify what wisdom leaves spare.",
+          "detail": "Ecclesiastes writes from the vantage point of life under the sun. Paul, writing after Christ's resurrection, speaks of departing to be with Christ, and that later clarity should govern how the earlier observation is systematized.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 24,
+              "reference": "Philippians 1:21-24"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plain reading: the wording is broad, and conscious-state defenders concede the restriction must be argued from context rather than assumed. They argue the repeated under-the-sun framing supplies it."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "The dead know nothing, full stop. Knowledge, love, and hatred are activities of a conscious person, and Ecclesiastes says they have perished.",
+      "arguments": [
+        {
+          "claim": "The terms describe consciousness itself.",
+          "detail": "Knowing, loving, and hating are not merely earthly activities. Saying they have perished describes the person's inner life ending, which is exactly what soul sleep claims.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 9,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "Ecclesiastes 9:5-6"
+            }
+          ]
+        },
+        {
+          "claim": "One reading explains the whole cluster.",
+          "detail": "Sleep language, plans perishing, no praise from the dead, and knowing nothing all fit unconscious death directly. The conscious view must restrict each text to an earthly sphere the texts do not consistently state.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 146,
+              "verse_start": 4,
+              "verse_end": 4,
+              "reference": "Psalm 146:4"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalm",
+              "chapter": 115,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "Psalm 115:17"
+            },
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the under-the-sun restriction: Ecclesiastes also says there is no knowledge or wisdom in Sheol, which is a statement about the realm of the dead, not only about earthly affairs. The restriction reads the conclusion back into the text."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "sheol",
+      "language": "Hebrew",
+      "original": "שְׁאוֹל",
+      "note": "The realm or state of the dead in the Old Testament. Ecclesiastes 9:10 says there is no work, planning, knowledge, or wisdom there."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Oscar Cullmann",
+      "title": "Immortality of the Soul or Resurrection of the Dead? The Witness of the New Testament",
+      "year": 1958,
+      "note": "Influential contrast between Greek soul-immortality and biblical resurrection hope."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/psalm-146-4",
+    "conscious-intermediate-state-vs-soul-sleep/daniel-12-2",
+    "conscious-intermediate-state-vs-soul-sleep/revelation-6-9-11"
+  ]
+}

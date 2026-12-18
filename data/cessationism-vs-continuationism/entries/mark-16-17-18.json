@@ -1,0 +1,150 @@
+{
+  "id": "cessationism-vs-continuationism/mark-16-17-18",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "These signs will accompany those who believe",
+  "passages": [
+    {
+      "book": "MRK",
+      "book_slug": "mark",
+      "chapter": 16,
+      "verse_start": 17,
+      "verse_end": 18,
+      "reference": "Mark 16:17-18"
+    }
+  ],
+  "question": "What weight can the promise that signs will accompany believers carry, given the textual dispute over Mark's ending?",
+  "framing": "The longer ending of Mark, verses 9 to 20, is absent from the earliest surviving manuscripts and is marked as disputed in most modern translations, though it appears in the majority of later manuscripts. Within it, the risen Jesus says signs will accompany those who believe, including speaking in new tongues and laying hands on the sick. Both the text's status and its meaning are contested, and honest treatment has to state both.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "A textually disputed passage cannot carry the doctrine, and even taken at face value it describes signs accompanying the apostolic proclamation that follows in verse 20.",
+      "arguments": [
+        {
+          "claim": "The passage's textual status limits its weight.",
+          "detail": "Verses 9 to 20 are missing from the earliest manuscripts. Building an expectation of ongoing sign gifts on a disputed ending, against the purpose and foundation texts, reverses sound method.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 17,
+              "verse_end": 20,
+              "reference": "Mark 16:17-20"
+            }
+          ]
+        },
+        {
+          "claim": "The context is the founding mission.",
+          "detail": "They went out and preached everywhere, while the Lord worked with them and confirmed the message by accompanying signs. The signs confirm the message during its initial proclamation, matching the Hebrews 2 pattern.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 20,
+              "verse_end": 20,
+              "reference": "Mark 16:20"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To continuationist use of the passage: cessationists note many continuationists themselves rest their case on 1 Corinthians rather than this text. Where it is cited, its disputed status and its own confirming-the-message framing both limit what it can prove."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "Most continuationists do not rest their case here, given the textual dispute. If the ending is received, its promise is addressed to those who believe generally, not only to apostles.",
+      "arguments": [
+        {
+          "claim": "The promise is to believers as such.",
+          "detail": "These signs will accompany those who believe. The subjects are not named apostles but believers, which fits the broad distribution of gifts in 1 Corinthians 12 rather than an apostles-only pattern.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 17,
+              "verse_end": 18,
+              "reference": "Mark 16:17-18"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 12,
+              "verse_start": 4,
+              "verse_end": 11,
+              "reference": "1 Corinthians 12:4-11"
+            }
+          ]
+        },
+        {
+          "claim": "The case does not depend on this text.",
+          "detail": "Continuationists acknowledge the manuscript dispute openly and build on Acts 2, 1 Corinthians 12 to 14, and Ephesians 4. Mark 16, if received, corroborates that case rather than carrying it.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 16,
+              "verse_end": 21,
+              "reference": "Acts 2:16-21"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 1,
+              "verse_end": 5,
+              "reference": "1 Corinthians 14:1-5"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the founding-mission reading: verse 20 describes the first fulfillment in the apostles' preaching, which continuationists affirm. A promise addressed to believers generally is not exhausted by its first instance without a stated limit, which is the same burden-of-proof question as elsewhere."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "semeion",
+      "language": "Greek",
+      "original": "σημεῖον",
+      "note": "Sign. The signs that will accompany those who believe in verse 17."
+    }
+  ],
+  "sources": [
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    },
+    {
+      "author": "Jack Deere",
+      "title": "Surprised by the Power of the Spirit",
+      "year": 1993,
+      "note": "Continuationist argument that miraculous gifts continue today."
+    },
+    {
+      "author": "Thomas R. Edgar",
+      "title": "Satisfied by the Promise of the Spirit: Affirming the Fullness of God's Provision for Spiritual Living",
+      "year": 1996,
+      "note": "Cessationist treatment of the sign gifts."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/hebrews-2-3-4",
+    "cessationism-vs-continuationism/acts-2-16-21"
+  ]
+}

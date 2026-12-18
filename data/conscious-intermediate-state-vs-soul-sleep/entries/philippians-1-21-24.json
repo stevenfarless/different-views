@@ -1,0 +1,152 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/philippians-1-21-24",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "To depart and be with Christ is far better",
+  "passages": [
+    {
+      "book": "PHP",
+      "book_slug": "philippians",
+      "chapter": 1,
+      "verse_start": 21,
+      "verse_end": 24,
+      "reference": "Philippians 1:21-24"
+    }
+  ],
+  "question": "Does Paul expect conscious fellowship with Christ immediately after death, or is his next conscious moment the resurrection?",
+  "framing": "Paul is torn between remaining for fruitful labor and departing to be with Christ, which he calls far better. This is the most direct Pauline text in the debate, and both sides agree the comparison with continued ministry is the key.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "Departure brings Paul into experienced fellowship with Christ, which is why it is far better than even fruitful apostolic life.",
+      "arguments": [
+        {
+          "claim": "Far better evaluates the condition reached through death.",
+          "detail": "Paul does not say dying ends his suffering, though it would. He says departing means being with Christ, and that this is far better. An unconscious interval contains no fellowship to evaluate.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 23,
+              "reference": "Philippians 1:21-23"
+            }
+          ]
+        },
+        {
+          "claim": "No intervening resurrection is mentioned.",
+          "detail": "The natural sequence links departure and presence. Supplying centuries of unconsciousness plus a resurrection between the two halves of the sentence adds what Paul does not state.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Philippians 1:23"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To experiential compression: it is a possible mechanism, but it is supplied by the system rather than stated by Paul. The burden is to show Paul elsewhere compresses death and resurrection this way when comforting the bereaved, where he instead describes the return and the raising in sequence."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "From Paul's perspective there is no experienced gap. Death is followed, as his next conscious moment, by awakened presence with Christ at the resurrection.",
+      "arguments": [
+        {
+          "claim": "Unconsciousness contains no experienced duration.",
+          "detail": "A sleeper does not experience the night passing. If the dead sleep, Paul's next awareness after dying is resurrection fellowship, so he can join departure and presence without describing the objective interval.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Philippians 1:23"
+            },
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        },
+        {
+          "claim": "Paul's comfort elsewhere centers on resurrection.",
+          "detail": "Writing to bereaved Thessalonians, Paul does not say their dead are presently enjoying Christ. He describes the Lord's descent, the dead rising, and the whole church gathered. That is where his stated hope sits.",
+          "references": [
+            {
+              "book": "1TH",
+              "book_slug": "1-thessalonians",
+              "chapter": 4,
+              "verse_start": 13,
+              "verse_end": 18,
+              "reference": "1 Thessalonians 4:13-18"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 51,
+              "verse_end": 54,
+              "reference": "1 Corinthians 15:51-54"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the far better argument: the comparison still works. Continued life means suffering plus fruitful labor. Death ends the suffering and places Paul, at his next conscious moment, in completed fellowship. Far better does not require consciousness during the interval."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "kerdos",
+      "language": "Greek",
+      "original": "κέρδος",
+      "note": "Gain. Paul says to die is gain in verse 21, then explains the gain as being with Christ."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "Oscar Cullmann",
+      "title": "Immortality of the Soul or Resurrection of the Dead? The Witness of the New Testament",
+      "year": 1958,
+      "note": "Influential contrast between Greek soul-immortality and biblical resurrection hope."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/luke-23-43",
+    "conscious-intermediate-state-vs-soul-sleep/2-corinthians-5-6-8",
+    "conscious-intermediate-state-vs-soul-sleep/revelation-6-9-11",
+    "monism-vs-dualism/philippians-1-21-24"
+  ]
+}

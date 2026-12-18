@@ -1,0 +1,142 @@
+{
+  "id": "cessationism-vs-continuationism/hebrews-2-3-4",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "Confirmed by those who heard, attested by signs",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 2,
+      "verse_start": 3,
+      "verse_end": 4,
+      "reference": "Hebrews 2:3-4"
+    }
+  ],
+  "question": "Does Hebrews tie signs, wonders, and gifts of the Spirit to the eyewitness generation in a way that ends with them?",
+  "framing": "The author warns against neglecting so great a salvation, which was declared by the Lord, confirmed by those who heard him, and attested by God with signs, wonders, various miracles, and gifts of the Holy Spirit. The past-tense framing and the eyewitness link are the cessationist argument, and the passage's actual purpose, warning against neglect, is the continuationist reply.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "Signs confirmed the foundational proclamation by the eyewitness generation. Once that proclamation is attested and the canon closed, the confirmatory function is fulfilled.",
+      "arguments": [
+        {
+          "claim": "The gifts are linked to the eyewitnesses.",
+          "detail": "Declared by the Lord, confirmed to us by those who heard, attested by God through signs and gifts. The confirmatory signs attend the founding announcement and its first hearers.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            }
+          ]
+        },
+        {
+          "claim": "Fulfilled purpose ends the instrument.",
+          "detail": "When Scripture assigns a function and the function is accomplished, continued expectation requires positive warrant. No ongoing revelatory event remains to be confirmed, so the confirming gifts have no remaining occasion.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 12,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "2 Corinthians 12:12"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the argument-from-silence charge: cessationists argue silence cuts both ways, since no text says the gifts continue forever either. Purpose language is positive evidence about why the gifts were given, and fulfilled purpose is the normal logic of purposive statements."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "The passage describes how the salvation was historically attested, to press the warning not to neglect it. It does not state that the attesting gifts have ceased.",
+      "arguments": [
+        {
+          "claim": "The point is neglect, not cessation.",
+          "detail": "How shall we escape if we neglect such a great salvation? The signs and gifts are listed as layers of witness making neglect inexcusable, not as a timetable for the gifts' withdrawal.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            }
+          ]
+        },
+        {
+          "claim": "Past tense describes the introduction, not the expiry.",
+          "detail": "The salvation was announced and confirmed in the past because that is when it happened. Deriving a cessation date from a passage that never mentions cessation is an argument from silence.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 12,
+              "verse_start": 4,
+              "verse_end": 11,
+              "reference": "1 Corinthians 12:4-11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the fulfilled-purpose argument: continuationists dispute that confirmation was the gifts' only purpose. Paul assigns prophecy the purpose of edifying the church, a need that continues, so fulfilling one purpose does not retire gifts that serve another."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "bebaiou",
+      "language": "Greek",
+      "original": "βεβαιόω",
+      "note": "To confirm or guarantee. The salvation was confirmed by those who heard the Lord."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Richard B. Gaffin Jr.",
+      "title": "Perspectives on Pentecost: New Testament Teaching on the Gifts of the Holy Spirit",
+      "year": 1979,
+      "note": "Reformed cessationist account of the gifts and redemptive history."
+    },
+    {
+      "author": "Wayne A. Grudem",
+      "title": "The Gift of Prophecy in the New Testament and Today",
+      "year": 2000,
+      "note": "Continuationist case that congregational prophecy continues at lower authority than Scripture."
+    },
+    {
+      "author": "B. B. Warfield",
+      "title": "Counterfeit Miracles",
+      "year": 1918,
+      "note": "Classical cessationist argument from the purpose of miracles."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/ephesians-4-11-13",
+    "cessationism-vs-continuationism/mark-16-17-18"
+  ]
+}

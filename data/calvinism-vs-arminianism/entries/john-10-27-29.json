@@ -1,0 +1,134 @@
+{
+  "id": "calvinism-vs-arminianism/john-10-27-29",
+  "schema_version": "0.3.0",
+  "topic": "calvinism-vs-arminianism",
+  "status": "draft",
+  "version": 1,
+  "title": "No one will snatch them out of my hand",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 10,
+      "verse_start": 27,
+      "verse_end": 29,
+      "reference": "John 10:27-29"
+    }
+  ],
+  "question": "When Jesus says his sheep will never perish and no one can snatch them from the Father's hand, does that guarantee that a true believer cannot finally fall away?",
+  "framing": "Jesus is answering whether he is the Christ. He describes his sheep hearing his voice, following him, receiving eternal life, and being held by himself and the Father. The question is whether the security described covers the believer's own future unbelief.",
+  "views": [
+    {
+      "view_id": "calvinism",
+      "name": "Calvinism",
+      "summary": "The sheep's security rests on the Father's hold, not their grip. They will never perish, and no force, including their own future failure, breaks that hold.",
+      "arguments": [
+        {
+          "claim": "Never perish is unqualified.",
+          "detail": "I give them eternal life, and they will never perish. The promise is attached to being Christ's sheep, and the ground given is the Father's greater power, not the sheep's consistency.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 29,
+              "reference": "John 10:28-29"
+            }
+          ]
+        },
+        {
+          "claim": "Sheep are defined by the Father's giving.",
+          "detail": "Just before, Jesus tells his opponents they do not believe because they are not among his sheep. Belonging precedes believing in the logic of the passage, which fits election before response.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 26,
+              "verse_end": 27,
+              "reference": "John 10:26-27"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the warning passages: Calvinists read them either as describing professing believers who were never regenerate, or as the means by which God preserves the elect, who heed the warnings and so do not fall. Neither requires a sheep of Christ finally perishing."
+    },
+    {
+      "view_id": "arminianism",
+      "name": "Arminianism",
+      "summary": "Jesus promises that no outside power can snatch his sheep away. The passage addresses external threat, not whether a believer can cease following.",
+      "arguments": [
+        {
+          "claim": "Snatching is something done by another.",
+          "detail": "No one will snatch them out of my hand speaks of a thief or wolf seizing sheep against the shepherd's will. It does not address a sheep wandering away, which the New Testament warnings treat as a real danger.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "John 10:28"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 6,
+              "verse_start": 4,
+              "verse_end": 6,
+              "reference": "Hebrews 6:4-6"
+            }
+          ]
+        },
+        {
+          "claim": "The sheep are described by present following.",
+          "detail": "My sheep hear my voice, and I know them, and they follow me. The security belongs to sheep characterized by hearing and following, and the passage does not discuss someone who stops doing both.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 27,
+              "verse_end": 27,
+              "reference": "John 10:27"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To never perish: Arminians argue the promise is exactly as strong as stated for those who remain Christ's sheep. The disputed question is whether a person can cease to be among them through final unbelief, which this passage does not take up directly."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "harpazo",
+      "language": "Greek",
+      "original": "ἁρπάζω",
+      "note": "To snatch or seize by force. Used here for no one snatching the sheep from the hand of Jesus or the Father."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John Calvin",
+      "title": "Institutes of the Christian Religion",
+      "year": 1559,
+      "note": "Primary systematic source for the Reformed doctrine of election."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Kept by the Power of God: A Study of Perseverance and Falling Away",
+      "year": 1969,
+      "note": "Exegetical case that genuine apostasy is possible."
+    },
+    {
+      "author": "Roger E. Olson",
+      "title": "Arminian Theology: Myths and Realities",
+      "year": 2006,
+      "note": "Comprehensive contemporary defense of classical Arminianism."
+    }
+  ],
+  "related_entries": [
+    "calvinism-vs-arminianism/john-6-37-45",
+    "calvinism-vs-arminianism/hebrews-6-4-6"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "monism-vs-dualism/luke-23-43",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "Today you will be with me in paradise",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 23,
+      "verse_start": 43,
+      "verse_end": 43,
+      "reference": "Luke 23:43"
+    }
+  ],
+  "question": "Does Jesus' promise to the dying criminal require a soul that exists apart from the body that day, or can it be kept another way?",
+  "framing": "The criminal asks to be remembered when Jesus comes into his kingdom, a future hope. Jesus answers with paradise and, on the usual punctuation, with today. Ancient manuscripts lacked consistent punctuation, so where today belongs is itself disputed, and that dispute is covered in the soul sleep topic. Here the question is what the promise implies about what a person is.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "The promise guarantees fellowship with Christ, not a mechanism. God can keep it by sustaining or raising the person without a naturally separable soul.",
+      "arguments": [
+        {
+          "claim": "The text describes an experience, not an ontology.",
+          "detail": "Being with Christ in paradise says where the criminal will be and with whom. It does not say a soul substance travels there, and monists argue God's power to sustain personal existence needs no such substance.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 23,
+              "verse_start": 43,
+              "verse_end": 43,
+              "reference": "Luke 23:43"
+            }
+          ]
+        },
+        {
+          "claim": "The punctuation is genuinely disputed.",
+          "detail": "The Greek permits reading today with I tell you, making the promise solemn now and fulfilled in the coming kingdom the criminal actually asked about. On that reading no same-day disembodied state is described at all.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 23,
+              "verse_start": 42,
+              "verse_end": 43,
+              "reference": "Luke 23:42-43"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the same-day argument: even granting the usual punctuation, conscious fellowship after death does not by itself prove substance dualism. It proves God keeps the person, which monists also affirm, by his own action rather than by the soul's natural separability."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "On the natural punctuation, a man whose body is dying that day will be with Christ that day. Something of him must exist apart from his corpse.",
+      "arguments": [
+        {
+          "claim": "The usual punctuation fits the exchange best.",
+          "detail": "Truly I tell you already marks the speaking as present, so today adds real information only if it belongs with you will be with me. The criminal asked about a future kingdom and is promised fellowship that very day.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 23,
+              "verse_start": 42,
+              "verse_end": 43,
+              "reference": "Luke 23:42-43"
+            }
+          ]
+        },
+        {
+          "claim": "Paradise that day cannot be the resurrection body.",
+          "detail": "The criminal's body remains on the cross and is buried. If he is with Christ that day, he is with Christ apart from his body, which is what dualism claims the soul can do.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 23,
+              "verse_start": 43,
+              "verse_end": 43,
+              "reference": "Luke 23:43"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the mechanism reply: dualists answer that a sustained conscious self apart from the body just is what they mean by the soul surviving. Calling it divine sustaining rather than natural separability changes the explanation of survival, not the fact that the person exists apart from the body."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "paradeisos",
+      "language": "Greek",
+      "original": "παράδεισος",
+      "note": "Paradise, a garden or park. Used here and in 2 Corinthians 12 and Revelation 2 for the place of blessedness with God."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    },
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/matthew-10-28",
+    "monism-vs-dualism/philippians-1-21-24",
+    "monism-vs-dualism/2-corinthians-5-6-8",
+    "conscious-intermediate-state-vs-soul-sleep/luke-23-43"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "conscious-intermediate-state-vs-soul-sleep/luke-16-19-31",
+  "schema_version": "0.3.0",
+  "topic": "conscious-intermediate-state-vs-soul-sleep",
+  "status": "draft",
+  "version": 1,
+  "title": "The rich man and Lazarus after death",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 16,
+      "verse_start": 19,
+      "verse_end": 31,
+      "reference": "Luke 16:19-31"
+    }
+  ],
+  "question": "Does Jesus' story of the rich man and Lazarus depict the actual conscious condition of the dead before resurrection?",
+  "framing": "Lazarus dies and is carried to Abraham's side. The rich man dies, is buried, and finds himself in torment, remembering his life, recognizing Lazarus, and pleading for his brothers who are still alive. The scene is set before any general resurrection, since the brothers can still repent. Whether it is a parable, and what parables can teach about the afterlife, is central.",
+  "views": [
+    {
+      "view_id": "conscious-intermediate-state",
+      "name": "Conscious intermediate state",
+      "summary": "Jesus depicts deceased persons as conscious, remembering, and accountable before the resurrection. The warning depends on that depiction being true to reality.",
+      "arguments": [
+        {
+          "claim": "Both figures retain identity, memory, and speech.",
+          "detail": "The rich man remembers his brothers, recognizes Abraham and Lazarus, and reasons about warning them. That is personal consciousness after bodily death and before resurrection.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 23,
+              "verse_end": 31,
+              "reference": "Luke 16:23-31"
+            }
+          ]
+        },
+        {
+          "claim": "Nothing signals the consciousness is the fictional part.",
+          "detail": "Parables use familiar settings to make a point, and the point here is hearing Moses and the Prophets now. A story whose warning rests on postmortem accountability would mislead if the dead were in fact unconscious.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 29,
+              "verse_end": 31,
+              "reference": "Luke 16:29-31"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the parable objection: genre limits how literally to take details like a finger dipped in water. It does not follow that the basic depiction, conscious persons after death, is false. Jesus' other parables rest on true-to-life premises."
+    },
+    {
+      "view_id": "soul-sleep",
+      "name": "Soul sleep",
+      "summary": "This is a parable using familiar afterlife imagery to warn the living. Its scenery is not a map of the intermediate state.",
+      "arguments": [
+        {
+          "claim": "Parables can employ fictional scenarios.",
+          "detail": "Jesus tells stories with kings, stewards, and banquets whose details are not doctrines. A story shaped by popular postmortem imagery can expose the rich man's failure to hear Scripture without teaching the mechanics of the unseen world.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 19,
+              "verse_end": 31,
+              "reference": "Luke 16:19-31"
+            }
+          ]
+        },
+        {
+          "claim": "Clearer texts should govern parabolic imagery.",
+          "detail": "Ecclesiastes says the dead know nothing, and Daniel pictures them sleeping until they awake. Building a doctrine of conscious torment before resurrection on a parable reverses the proper order of evidence.",
+          "references": [
+            {
+              "book": "ECC",
+              "book_slug": "ecclesiastes",
+              "chapter": 9,
+              "verse_start": 5,
+              "verse_end": 6,
+              "reference": "Ecclesiastes 9:5-6"
+            },
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the true-to-life premise argument: the parable of the unjust steward rests on dishonesty without endorsing it, and the story of the rich fool rests on barns and goods. A premise can serve the story's warning without being asserted as doctrine, especially where direct statements point the other way."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "hades",
+      "language": "Greek",
+      "original": "ᾅδης",
+      "note": "The realm of the dead. The rich man is in Hades in verse 23, while Lazarus is at Abraham's side."
+    }
+  ],
+  "sources": [
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "Sustained defense of holistic dualism and conscious existence after death."
+    },
+    {
+      "author": "Samuele Bacchiocchi",
+      "title": "Immortality or Resurrection? A Biblical Study on Human Nature and Destiny",
+      "year": 1997,
+      "note": "Detailed defense of holistic anthropology and unconscious death."
+    },
+    {
+      "author": "Anthony A. Hoekema",
+      "title": "The Bible and the Future",
+      "year": 1979,
+      "note": "Reformed account distinguishing the intermediate state from the final state."
+    }
+  ],
+  "related_entries": [
+    "conscious-intermediate-state-vs-soul-sleep/luke-23-43",
+    "conscious-intermediate-state-vs-soul-sleep/revelation-6-9-11",
+    "conditional-immortality/luke-16-19-31"
+  ]
+}

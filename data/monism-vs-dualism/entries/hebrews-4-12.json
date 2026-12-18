@@ -1,0 +1,128 @@
+{
+  "id": "monism-vs-dualism/hebrews-4-12",
+  "schema_version": "0.3.0",
+  "topic": "monism-vs-dualism",
+  "status": "draft",
+  "version": 1,
+  "title": "Dividing soul and spirit, joints and marrow",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 4,
+      "verse_start": 12,
+      "verse_end": 12,
+      "reference": "Hebrews 4:12"
+    }
+  ],
+  "question": "When God's word is said to pierce to the division of soul and spirit, is that a map of human parts or a picture of total exposure?",
+  "framing": "The verse describes Scripture as living, active, and sharper than a two-edged sword, judging the thoughts and intentions of the heart. The pairs soul and spirit, joints and marrow, suggest depth of penetration. The question is how literally to take the anatomy.",
+  "views": [
+    {
+      "view_id": "monism-holism",
+      "name": "Monism (holism)",
+      "summary": "The imagery is about exposure, not components. Soul and spirit, like joints and marrow, name what is innermost, and God's word reaches all of it.",
+      "arguments": [
+        {
+          "claim": "The pairs are rhetorical, not surgical.",
+          "detail": "Joints and marrow are not two things a sword separates in any meaningful anatomy lesson, and the same holds for soul and spirit. The point is that nothing in the person is hidden from God.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 4,
+              "verse_start": 12,
+              "verse_end": 13,
+              "reference": "Hebrews 4:12-13"
+            }
+          ]
+        },
+        {
+          "claim": "The verse ends with the heart, not a parts list.",
+          "detail": "Thoughts and intentions of the heart are what the word discerns. The passage is about judgment and accountability before God, and importing a substance map misses its purpose.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 4,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "Hebrews 4:12"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To a partitive reading: if soul and spirit are distinct substances here, the verse would teach trichotomy, which most dualists also reject. The imagery cannot bear that weight for either side."
+    },
+    {
+      "view_id": "dualism",
+      "name": "Dualism (including holistic dualism)",
+      "summary": "Dualists generally agree the verse is imagery of exposure. At most it shows soul and spirit language can distinguish aspects of the inner person.",
+      "arguments": [
+        {
+          "claim": "Imagery can still presuppose real distinctions.",
+          "detail": "A metaphor of dividing soul and spirit works because readers already think of an inner life distinguishable from the body, just as joints and marrow are really inside the limbs.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 4,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "Hebrews 4:12"
+            }
+          ]
+        },
+        {
+          "claim": "The dualist case does not stand here.",
+          "detail": "Dualists rest on texts about departing to be with Christ and being away from the body. Conceding that Hebrews 4:12 is rhetoric costs that case nothing.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 24,
+              "reference": "Philippians 1:21-24"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "2 Corinthians 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the monist reading: dualists largely accept it for this verse. They deny that rhetorical part-language here proves all body-soul language everywhere is merely rhetorical."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "merismos",
+      "language": "Greek",
+      "original": "μερισμός",
+      "note": "Division or separation. Used here for the word piercing to the division of soul and spirit."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Joel B. Green",
+      "title": "Body, Soul, and Human Life: The Nature of Humanity in the Bible",
+      "year": 2008,
+      "note": "Exegetical case for a holistic account of the person."
+    },
+    {
+      "author": "John W. Cooper",
+      "title": "Body, Soul, and Life Everlasting: Biblical Anthropology and the Monism-Dualism Debate",
+      "year": 2000,
+      "note": "The fullest modern case for holistic dualism."
+    }
+  ],
+  "related_entries": [
+    "monism-vs-dualism/matthew-10-28",
+    "monism-vs-dualism/1-thessalonians-5-23"
+  ]
+}

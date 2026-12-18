@@ -1,0 +1,142 @@
+{
+  "id": "cessationism-vs-continuationism/1-corinthians-13-8-12",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "When the perfect comes, the partial will pass away",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 13,
+      "verse_start": 8,
+      "verse_end": 12,
+      "reference": "1 Corinthians 13:8-12"
+    }
+  ],
+  "question": "What is the perfect whose coming ends prophecy, tongues, and knowledge: the completed canon, the mature church, or Christ's return?",
+  "framing": "Paul says love never ends, but prophecies will pass away, tongues will cease, and knowledge will pass away, because we know in part and prophesy in part. When the perfect comes, the partial passes. Now we see in a mirror dimly, then face to face. This is the only passage that explicitly dates the gifts' end, so its referent matters to both sides.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "Cessationists divide here. Some read the perfect as the completed canon or mature church. Others agree it is Christ's return and argue the sign gifts ceased earlier for other reasons.",
+      "arguments": [
+        {
+          "claim": "The canon reading, held by some cessationists.",
+          "detail": "Partial revelation through prophecy and knowledge gave way to the complete written Word. On this reading the child-to-man and mirror imagery describes the church's move from fragmentary revelation to the finished canon.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 13,
+              "verse_start": 9,
+              "verse_end": 12,
+              "reference": "1 Corinthians 13:9-12"
+            }
+          ]
+        },
+        {
+          "claim": "The Parousia reading does not settle the debate.",
+          "detail": "Other cessationists grant that face to face points to Christ's return. They argue Paul dates the end of the partial gifts in general, while the purpose and foundation texts show particular sign gifts ending with the apostolic age before that final end.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Hebrews 2:3-4"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 19,
+              "verse_end": 20,
+              "reference": "Ephesians 2:19-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the face-to-face argument: cessationists who take the canon reading must explain imagery that sounds like seeing Christ, and many concede the strain. Those who take the Parousia reading answer that the verse gives a final terminus, not the only terminus, for every gift named."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "Face to face and knowing fully as we are fully known describe Christ's return. The gifts therefore continue until then, since Paul places their passing at that event.",
+      "arguments": [
+        {
+          "claim": "The imagery fits the Parousia, not a book.",
+          "detail": "Seeing face to face and knowing as we are known is the language of meeting Christ, as in 1 John 3:2. Possessing a completed canon does not make any believer know fully as they are fully known.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 13,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "1 Corinthians 13:12"
+            },
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 3,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "1 John 3:2"
+            }
+          ]
+        },
+        {
+          "claim": "Paul names one terminus for the gifts.",
+          "detail": "Prophecy, tongues, and knowledge pass away when the perfect comes. If that is Christ's return, a cessation centuries earlier contradicts the only explicit dating Paul gives.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 13,
+              "verse_start": 8,
+              "verse_end": 10,
+              "reference": "1 Corinthians 13:8-10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the two-terminus reply: continuationists argue it multiplies end dates beyond the text. Paul groups the gifts together with one passing away, and reading an earlier unannounced cessation for some of them imports the conclusion from elsewhere."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "teleios",
+      "language": "Greek",
+      "original": "τέλειος",
+      "note": "Perfect, complete, or mature. The perfect in verse 10, whose identity is disputed."
+    }
+  ],
+  "sources": [
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    },
+    {
+      "author": "Thomas R. Edgar",
+      "title": "Satisfied by the Promise of the Spirit: Affirming the Fullness of God's Provision for Spiritual Living",
+      "year": 1996,
+      "note": "Cessationist treatment of the sign gifts."
+    },
+    {
+      "author": "Wayne A. Grudem",
+      "title": "The Gift of Prophecy in the New Testament and Today",
+      "year": 2000,
+      "note": "Continuationist case that congregational prophecy continues at lower authority than Scripture."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/1-corinthians-14-1-5",
+    "cessationism-vs-continuationism/1-thessalonians-5-19-21"
+  ]
+}

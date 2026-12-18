@@ -1,0 +1,151 @@
+{
+  "id": "cessationism-vs-continuationism/1-corinthians-14-1-5",
+  "schema_version": "0.3.0",
+  "topic": "cessationism-vs-continuationism",
+  "status": "draft",
+  "version": 1,
+  "title": "Eagerly desire spiritual gifts, especially prophecy",
+  "passages": [
+    {
+      "book": "1CO",
+      "book_slug": "1-corinthians",
+      "chapter": 14,
+      "verse_start": 1,
+      "verse_end": 5,
+      "reference": "1 Corinthians 14:1-5"
+    }
+  ],
+  "question": "Do Paul's commands to pursue prophecy and not forbid tongues bind the church in every age, or only while the gifts operated?",
+  "framing": "Paul tells the Corinthians to pursue love and eagerly desire spiritual gifts, especially prophecy, because prophecy edifies the church while uninterpreted tongues edify only the speaker. The chapter ends with the commands to be eager to prophesy and not forbid speaking in tongues, stated without qualification.",
+  "views": [
+    {
+      "view_id": "cessationism",
+      "name": "Cessationism",
+      "summary": "Regulatory instructions govern practice while gifts operate. They do not promise the gifts operate forever, any more than instructions about the Lord's Supper remove its until he comes limit.",
+      "arguments": [
+        {
+          "claim": "Instructions do not guarantee permanence.",
+          "detail": "Paul regulates the Lord's Supper with permanent-sounding instruction while stating it proclaims the Lord's death until he comes. Regulation of a practice during its operative period is consistent with that period ending.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 11,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "1 Corinthians 11:26"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 1,
+              "verse_end": 5,
+              "reference": "1 Corinthians 14:1-5"
+            }
+          ]
+        },
+        {
+          "claim": "The commands assume gifts actually present.",
+          "detail": "Eagerly desire prophecy addresses a church where prophecy is being given and misused. If the gift has ceased, the command's object no longer exists, and obedience takes the form of desiring the edification prophecy served, through the completed Word.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 1,
+              "verse_end": 3,
+              "reference": "1 Corinthians 14:1-3"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the unqualified-imperative argument: many biblical commands are tied to circumstances that pass, and their force while those circumstances hold is not in question. The issue is whether other texts show the circumstances, the foundational era, have passed."
+    },
+    {
+      "view_id": "continuationism",
+      "name": "Continuationism",
+      "summary": "Paul issues unqualified imperatives to pursue prophecy and not forbid tongues, with no expiration clause. Commands addressed to the church carry ongoing force unless revoked.",
+      "arguments": [
+        {
+          "claim": "No expiration is stated or hinted.",
+          "detail": "Eagerly desire spiritual gifts, especially prophecy, and do not forbid speaking in tongues. Paul writes no until the canon is complete and no indication these commands are transitional.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "1 Corinthians 14:1"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 39,
+              "verse_end": 39,
+              "reference": "1 Corinthians 14:39"
+            }
+          ]
+        },
+        {
+          "claim": "Expired commands would mislead later readers.",
+          "detail": "If the gifts ceased within a generation, every later generation reading Paul's unqualified commands would be directed to pursue what God no longer gives, without any textual signal that the commands had lapsed.",
+          "references": [
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 14,
+              "verse_start": 1,
+              "verse_end": 5,
+              "reference": "1 Corinthians 14:1-5"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 12,
+              "verse_start": 4,
+              "verse_end": 11,
+              "reference": "1 Corinthians 12:4-11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the regulation reply: the Lord's Supper comparison actually helps continuationists, since Paul states its limit, until he comes, in the text. For the gifts he states a limit too, when the perfect comes, and continuationists argue both limits point to the same event."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "propheteuo",
+      "language": "Greek",
+      "original": "προφητεύω",
+      "note": "To prophesy. Paul defines its effect as edification, exhortation, and consolation in verse 3."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Wayne A. Grudem",
+      "title": "The Gift of Prophecy in the New Testament and Today",
+      "year": 2000,
+      "note": "Continuationist case that congregational prophecy continues at lower authority than Scripture."
+    },
+    {
+      "author": "D. A. Carson",
+      "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+      "year": 1987,
+      "note": "Careful exposition of the gift chapters, critical of some claims on both sides."
+    },
+    {
+      "author": "Richard B. Gaffin Jr.",
+      "title": "Perspectives on Pentecost: New Testament Teaching on the Gifts of the Holy Spirit",
+      "year": 1979,
+      "note": "Reformed cessationist account of the gifts and redemptive history."
+    }
+  ],
+  "related_entries": [
+    "cessationism-vs-continuationism/1-corinthians-12-4-11",
+    "cessationism-vs-continuationism/1-corinthians-13-8-12",
+    "cessationism-vs-continuationism/1-thessalonians-5-19-21"
+  ]
+}
