@@ -163,8 +163,19 @@ every push.
 
 ## License
 
-GPLv3, for now. The data license is provisional while the repository is
-private. A permissive data license such as CC BY 4.0 would maximize
-portability for other Bible projects, and that decision will be made before
-any public release. Until then, treat the contents as private development
-material.
+The original study-note dataset, topic metadata, examples, and project
+documentation are licensed under **Creative Commons Attribution 4.0
+International (CC BY 4.0)**. You may copy, redistribute, and adapt this
+material, including for commercial purposes, provided you give appropriate
+credit, link to the license, and indicate changes. See [LICENSE](LICENSE)
+and the [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+Source code, schemas, and workflow files are licensed separately under the
+[MIT License](LICENSE-CODE). This includes the validation/export tooling,
+site implementation, JSON Schemas, and GitHub Actions workflows.
+
+Third-party material and public-domain material are not relicensed by these
+notices. Any quoted or incorporated material remains subject to its own
+copyright status, license, and applicable exceptions. The repository's
+license grants permissions only for material Steven Farless has the right
+to license.
