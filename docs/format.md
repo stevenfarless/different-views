@@ -127,7 +127,7 @@ topic.
 | `views` | array | Each view applied to this passage (below) |
 | `key_terms` | array | Optional. Original-language terms that matter |
 | `sources` | array | Optional. Entry-specific bibliography |
-| `related_entries` | array | Optional. Ids of related entries |
+| `related_entries` | array | Optional. Ids of related entries, within the topic or across topics (see Related passages) |
 | `further_debate` | array | Optional. Longer debate articles for this entry (below) |
 
 Each view in an entry:
@@ -166,6 +166,22 @@ Each source:
 | `title` | string | Work title |
 | `year` | integer | Optional. Year of the edition cited |
 | `note` | string | Optional. What the source contributes |
+
+## Related passages
+
+`related_entries` links an entry to other entries a reader should see
+next: the other passages where the same question arises, or a passage
+in another topic where a neighboring question touches this one (for
+example, Luke 16 in both the soul sleep and conditional immortality
+topics). Ids are full entry ids (`<topic-id>/<entry-slug>`), so
+cross-topic links need no extra machinery. Links should be reciprocal:
+if entry A lists entry B, entry B lists entry A. Every entry should
+link at least the most relevant others in its topic; no entry should
+be an orphan, and linking everything to everything is not required.
+Consumers should render each related entry as its passage reference
+plus its title or question, clickable to load that passage and entry,
+naming the other topic when the link crosses topics. The validator
+checks that every related id exists.
 
 ## Further debate links
 

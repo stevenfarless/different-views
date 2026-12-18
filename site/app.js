@@ -78,8 +78,12 @@ function renderEntries() {
         el("span", entry.question, "entry-q"));
       button.addEventListener("click", () => {
         const p = entry.passages[0];
-        setSelector(p.book, p.chapter, p.verse_start, p.verse_end);
-        showPassage();
+        if (BOOK_NAME[p.book]) {
+          setSelector(p.book, p.chapter, p.verse_start, p.verse_end);
+          showPassage();
+        } else {
+          showEntryDirect(topic, entry);
+        }
       });
       item.append(button);
       list.append(item);
@@ -178,6 +182,22 @@ async function loadEntry(entry) {
   return entryCache.get(entry.path);
 }
 
+// Passage outside the selector's canon (e.g. deuterocanon): show the
+// entry directly; BSB text is not available for it.
+function showEntryDirect(topic, entry) {
+  const ref = entry.passages.map((p) => p.reference).join("; ");
+  $("passage-title").textContent = ref;
+  $("passage").replaceChildren(el("p",
+    "This passage is outside the Berean Standard Bible's canon, " +
+    "so its text is not shown here. The notes below cover it."));
+  loadEntry(entry).then((full) => {
+    $("views").replaceChildren(renderEntry(topic, full));
+  }).catch((err) => {
+    $("views").replaceChildren(el("p",
+      "Could not load the notes (" + err.message + ")."));
+  });
+}
+
 async function renderViews(sel) {
   const box = $("views");
   const found = overlappingEntries(sel);
@@ -255,6 +275,50 @@ function renderFurtherDebate(topic, entry) {
   return section;
 }
 
+// Related entries, within the topic or across topics. Each related id
+// is resolved against the manifest and shown as its passage reference
+// plus title and question; clicking loads that passage and its entry.
+function renderRelated(entry) {
+  const ids = entry.related_entries || [];
+  if (!ids.length) return null;
+  const byId = new Map();
+  for (const topic of manifest.topics) {
+    for (const item of topic.entries) byId.set(item.id, { topic, entry: item });
+  }
+  const found = ids.map((id) => byId.get(id)).filter(Boolean);
+  if (!found.length) return null;
+  const section = el("section", null, "related-passages");
+  section.append(el("h4", "Related passages"));
+  const list = el("ul");
+  for (const { topic, entry: related } of found) {
+    const item = el("li");
+    const button = el("button");
+    button.type = "button";
+    const ref = related.passages.map((p) => p.reference).join("; ");
+    const line = el("span", ref + " ", "entry-ref");
+    line.append(badge(related.status));
+    button.append(line, el("span", related.title, null),
+      el("span", related.question, "entry-q"));
+    if (topic.id !== entry.topic) {
+      button.append(el("span", topic.title, "entry-q"));
+    }
+    button.addEventListener("click", () => {
+      const p = related.passages[0];
+      if (BOOK_NAME[p.book]) {
+        setSelector(p.book, p.chapter, p.verse_start, p.verse_end);
+        showPassage();
+      } else {
+        showEntryDirect(topic, related);
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    item.append(button);
+    list.append(item);
+  }
+  section.append(list);
+  return section;
+}
+
 function renderEntry(topic, entry) {
   const root = el("article");
   const heading = el("h3", entry.title + " ");
@@ -307,6 +371,9 @@ function renderEntry(topic, entry) {
     }
     root.append(list);
   }
+
+  const related = renderRelated(entry);
+  if (related) root.append(related);
 
   const debate = renderFurtherDebate(topic, entry);
   if (debate) root.append(debate);

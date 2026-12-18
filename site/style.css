@@ -100,3 +100,18 @@ footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 0.8
   text-underline-offset: 0.15em;
   cursor: default;
 }
+.related-passages ul { list-style: none; margin: 0.3rem 0; padding: 0; }
+.related-passages li { border-bottom: 1px solid var(--line); }
+.related-passages button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 0.55rem 0.2rem;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.related-passages button:hover,
+.related-passages button:focus-visible { color: var(--accent); }
