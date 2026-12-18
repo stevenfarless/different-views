@@ -218,6 +218,43 @@ function renderTerminology(topic) {
   return details;
 }
 
+// Longer debate articles for the topic or entry. Entry items come first,
+// then topic items not already listed. A published item with a url is a
+// real link; anything else is a dummy: title plus a "coming soon" note,
+// styled link-like but not a focusable dead anchor.
+function renderFurtherDebate(topic, entry) {
+  const items = [];
+  const seen = new Set();
+  for (const item of [...(entry.further_debate || []),
+                      ...(topic.further_debate || [])]) {
+    const key = item.title + "|" + (item.url || "");
+    if (seen.has(key)) continue;
+    seen.add(key);
+    items.push(item);
+  }
+  if (!items.length) return null;
+  const section = el("section", null, "further-debate");
+  section.append(el("h4", "Further debate"));
+  const list = el("ul");
+  for (const item of items) {
+    const li = el("li");
+    if (item.status === "published" && item.url) {
+      const link = el("a", item.title);
+      link.href = item.url;
+      li.append(link);
+    } else {
+      const dummy = el("span", item.title, "dummy-link");
+      dummy.setAttribute("aria-disabled", "true");
+      li.append(dummy, document.createTextNode(" "),
+        el("span", "coming soon", "badge"));
+    }
+    if (item.note) li.append(el("p", item.note, "note"));
+    list.append(li);
+  }
+  section.append(list);
+  return section;
+}
+
 function renderEntry(topic, entry) {
   const root = el("article");
   const heading = el("h3", entry.title + " ");
@@ -270,6 +307,9 @@ function renderEntry(topic, entry) {
     }
     root.append(list);
   }
+
+  const debate = renderFurtherDebate(topic, entry);
+  if (debate) root.append(debate);
   return root;
 }
 

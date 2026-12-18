@@ -1,6 +1,6 @@
 # Different Views format specification
 
-Version 0.2.0. This document defines the dataset format. The machine-readable
+Version 0.3.0. This document defines the dataset format. The machine-readable
 definitions are `schema/entry.schema.json` and `schema/topic.schema.json`.
 Where this document and the schema disagree, the schema governs validation
 and this document should be corrected.
@@ -80,6 +80,7 @@ chapter 1, verse 7, while the `reference` string keeps the customary form.
 | `description` | string | What the topic covers and what it does not |
 | `status` | string | `draft` or `reviewed` |
 | `terminology` | array | Optional. Plain-English glossary of the topic's terms (below) |
+| `further_debate` | array | Optional. Longer debate articles for the whole topic (below); inherited by every entry |
 | `views` | array | The views in dispute, defined once here |
 | `bibliography` | array | Sources for the topic as a whole |
 
@@ -127,6 +128,7 @@ topic.
 | `key_terms` | array | Optional. Original-language terms that matter |
 | `sources` | array | Optional. Entry-specific bibliography |
 | `related_entries` | array | Optional. Ids of related entries |
+| `further_debate` | array | Optional. Longer debate articles for this entry (below) |
 
 Each view in an entry:
 
@@ -164,6 +166,33 @@ Each source:
 | `title` | string | Work title |
 | `year` | integer | Optional. Year of the edition cited |
 | `note` | string | Optional. What the source contributes |
+
+## Further debate links
+
+`further_debate` points readers to longer debate articles that treat a
+topic or passage at full length, beyond what a study note can carry. It
+may appear on a topic, on an entry, or both. Topic items are inherited
+by every entry in the topic; entry items are specific to that entry.
+Consumers should show the combined list on each entry, entry items
+first, duplicates (same title and url) removed.
+
+Each item:
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `title` | string | The article's title, shown whether or not it is published |
+| `url` | string or null | Optional. The article's address; omit it or set it to `null` while unpublished |
+| `status` | string | `coming-soon` or `published` |
+| `note` | string | Optional. One plain sentence on what the article covers |
+
+Rendering rule: an item with `status: published` and a `url` is a real
+link. Any other item is a dummy link: show the title with a "coming
+soon" note, styled so readers can see a longer article is planned, but
+not a working or focusable link. This lets a dataset announce articles
+that are written but not yet public without exposing a private address.
+The validator enforces the pairing: `published` requires a `url`, and
+`coming-soon` must not carry one. When an article publishes, set its
+`url` and flip `status` to `published`; no other change is needed.
 
 ## Editorial rules encoded in the format
 

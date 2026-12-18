@@ -1,6 +1,6 @@
 {
   "id": "example-topic/example-passage",
-  "schema_version": "0.1.0",
+  "schema_version": "0.3.0",
   "topic": "example-topic",
   "status": "draft",
   "version": 1,
@@ -95,5 +95,13 @@
       "note": "What the source contributes. Cited, never copied."
     }
   ],
-  "related_entries": []
+  "related_entries": [],
+  "further_debate": [
+    {
+      "title": "Example debate article (not real content)",
+      "url": null,
+      "status": "coming-soon",
+      "note": "Optional. Link to a longer debate article. Omit url, or set it to null, until the article is published; then set status to published and add the url."
+    }
+  ]
 }

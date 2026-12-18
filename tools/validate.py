@@ -34,15 +34,16 @@ def check(value, schema, path, where):
         "integer": int,
         "number": (int, float),
         "boolean": bool,
+        "null": type(None),
     }
     expected = schema.get("type")
     if expected:
-        py_type = types[expected]
+        expected_list = expected if isinstance(expected, list) else [expected]
         # bool is a subclass of int; reject it where integer is expected.
-        if expected == "integer" and isinstance(value, bool):
+        if expected_list == ["integer"] and isinstance(value, bool):
             fail(path, f"{where}: expected integer, got boolean")
             return
-        if not isinstance(value, py_type):
+        if not any(isinstance(value, types[name]) for name in expected_list):
             fail(path, f"{where}: expected {expected}, got {type(value).__name__}")
             return
     if "enum" in schema and value not in schema["enum"]:
@@ -75,6 +76,18 @@ def check(value, schema, path, where):
                 check(value[key], subschema, path, f"{where}.{key}")
 
 
+def check_further_debate(obj, path):
+    """A published debate link needs a url; an unpublished one must not
+    carry one, so a private or draft article URL can never leak."""
+    for i, item in enumerate(obj.get("further_debate", [])):
+        where = f"$.further_debate[{i}]"
+        if item.get("status") == "published" and not item.get("url"):
+            fail(path, f"{where}: status is published but url is missing")
+        if item.get("status") == "coming-soon" and item.get("url"):
+            fail(path, f"{where}: status is coming-soon but url is set; "
+                       "omit url until the article is published")
+
+
 def load_json(path):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -94,6 +107,7 @@ def main():
     example = load_json(ROOT / "examples" / "example-entry.json")
     if example is not None:
         check(example, entry_schema, "examples/example-entry.json", "$")
+        check_further_debate(example, "examples/example-entry.json")
 
     all_entry_ids = set()
     topics = sorted(p for p in DATA.iterdir() if p.is_dir()) if DATA.exists() else []
@@ -106,6 +120,7 @@ def main():
         view_ids = set()
         if topic is not None:
             check(topic, topic_schema, f"{rel}/topic.json", "$")
+            check_further_debate(topic, f"{rel}/topic.json")
             if topic.get("id") != topic_dir.name:
                 fail(f"{rel}/topic.json", f"id {topic.get('id')!r} does not match directory {topic_dir.name!r}")
             view_ids = {v.get("view_id") for v in topic.get("views", [])}
@@ -121,6 +136,7 @@ def main():
             if entry is None:
                 continue
             check(entry, entry_schema, str(erel), "$")
+            check_further_debate(entry, str(erel))
             expected_id = f"{topic_dir.name}/{entry_file.stem}"
             if entry.get("id") != expected_id:
                 fail(str(erel), f"id {entry.get('id')!r} does not match path {expected_id!r}")

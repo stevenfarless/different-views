@@ -87,7 +87,14 @@ tools/
 3. Render the `question`, the `framing` note, and each view's `summary`,
    `arguments`, and `response_to_other_views`. Show the `status` field
    honestly if an entry is still a draft.
-4. Credit the dataset and keep the license notice with the data (see
+4. Render `further_debate` on each entry (topic items are inherited by
+   every entry; entry items are passage-specific). These point to longer
+   debate articles. While an article is unpublished its item has
+   `status: "coming-soon"` and no `url`, and consumers show the title
+   with a "coming soon" note as a dummy link; the link activates when
+   the article publishes and the item gains a `url` and
+   `status: "published"`.
+5. Credit the dataset and keep the license notice with the data (see
    License below).
 
 See `docs/format.md` for the full specification, including versioning rules.
