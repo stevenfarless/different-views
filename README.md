@@ -5,9 +5,12 @@ disagree. Each entry presents the main readings of a passage side by side:
 the best arguments for each view, each view's strongest response to the
 others, and the sources behind them. No entry declares a winner.
 
-The guiding principle: challenge your belief. If true, it will emerge
-stronger. If false, it should yield to truth. A reader who finishes an entry
-should understand why serious, Scripture-honoring Christians land in
+The guiding principle is this: 
+>Challenge your belief.\
+>If true, it will emerge stronger.\
+>If false, let it yield to truth.   
+
+A reader who finishes an entry should understand why serious, Scripture-honoring Christians land in
 different places, and should be better equipped to weigh the texts
 personally.
 
