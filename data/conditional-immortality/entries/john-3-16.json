@@ -1,0 +1,151 @@
+{
+  "id": "conditional-immortality/john-3-16",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "Perish or have eternal life",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "John 3:16"
+    }
+  ],
+  "question": "Jesus says whoever believes in the Son 'shall not perish but have eternal life.' Does perishing mean the unbeliever finally ceases to live?",
+  "framing": "The most famous verse in the Bible states the alternative as perishing versus eternal life. Both views agree perishing is a dreadful, final outcome under God's judgment, and that eternal life is God's gift through his Son. They disagree over whether perishing means the loss of life itself or an endless state of ruin.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "The verse offers two outcomes: perish, or have eternal life. Perishing is the loss of life; eternal life is life that never ends. The contrast only works at full strength if those who perish do not also live forever.",
+      "arguments": [
+        {
+          "claim": "The antithesis is between perishing and living forever.",
+          "detail": "John repeats the pattern: the one who believes has eternal life, the one who does not obey the Son shall not see life, and God's wrath remains on him (John 3:36). Not seeing life is the alternative to having it. If the wicked lived forever in torment, they would see endless existence, though not blessed life, and John's contrast would need that qualification every time.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "John 3:16"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 36,
+              "verse_end": 36,
+              "reference": "John 3:36"
+            }
+          ]
+        },
+        {
+          "claim": "Perishing is what happens to things that are destroyed.",
+          "detail": "The verb apollymi is used for food that perishes (John 6:27) and for God destroying body and soul in Gehenna (Matthew 10:28). In judgment contexts its force is terminal: what perishes is gone.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 6,
+              "verse_start": 27,
+              "verse_end": 27,
+              "reference": "John 6:27"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the lost-sheep argument: conditionalists agree apollymi can mean lost and recoverable, as with the sheep and coin. Those are present-tense, recoverable losses in parables of seeking. John 3:16 speaks of the final alternative to eternal life. Semantic range shows what the word can mean; the life-versus-perishing contrast shows what it means here."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "Perishing is the ruin of a person under God's wrath, excluded from eternal life. The verse contrasts blessed life in the Son with condemned existence outside him, and does not define perishing as cessation.",
+      "arguments": [
+        {
+          "claim": "Eternal life is defined by relationship, not mere duration.",
+          "detail": "Jesus defines eternal life as knowing the only true God and Jesus Christ whom he sent (John 17:3). Its opposite is therefore not nonexistence but exclusion from that knowledge and communion, under wrath that remains (John 3:36). A person can exist forever without possessing eternal life in John's sense.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 17,
+              "verse_start": 3,
+              "verse_end": 3,
+              "reference": "John 17:3"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 36,
+              "verse_end": 36,
+              "reference": "John 3:36"
+            }
+          ]
+        },
+        {
+          "claim": "Apollymi regularly describes ruin without extinction.",
+          "detail": "The lost sheep, coin, and son of Luke 15 all exist while lost. Wineskins are ruined, and a person can be destroyed in the sense of devastated, without ceasing to be. The verb alone cannot carry the conditionalist conclusion.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 15,
+              "verse_start": 4,
+              "verse_end": 32,
+              "reference": "Luke 15:4-32"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the contrast argument: traditionalists agree the contrast is between life and perishing, and that perishing is final and terrible. They deny the contrast specifies the metaphysics of the perishing state. John's Gospel defines eternal life relationally, so its absence is relational exclusion. Duration and consciousness after judgment are addressed by the judgment texts, which traditionalists read as describing continuing punishment."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "apollymi",
+      "language": "Greek",
+      "original": "ἀπόλλυμι",
+      "note": "To perish, destroy, be lost. In John 3:16 it stands opposite having eternal life. Conditionalists read final perishing as the loss of life. Traditionalists read it as ruin and exclusion, noting the same verb describes recoverable lost things in Luke 15."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "John Wenham",
+      "title": "The Goodness of God",
+      "year": 1974,
+      "note": "An influential evangelical contribution to the conditionalist case."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/romans-6-23",
+    "conditional-immortality/philippians-3-19",
+    "conditional-immortality/matthew-25-31-46"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "example-topic/example-passage",
+  "schema_version": "0.1.0",
+  "topic": "example-topic",
+  "status": "draft",
+  "version": 1,
+  "title": "Example entry (not real content)",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "John 3:16"
+    }
+  ],
+  "question": "State the question this passage raises, neutrally, as a question.",
+  "framing": "Neutral orientation for the reader: the passage's context, why Christians disagree here, and what the passage does and does not settle. Contested conclusions do not belong here; they belong inside a view, attributed.",
+  "views": [
+    {
+      "view_id": "view-one",
+      "name": "First view",
+      "summary": "How this view reads this passage, in two or three sentences.",
+      "arguments": [
+        {
+          "claim": "The argument in one sentence.",
+          "detail": "The supporting explanation, layman-readable, tied to the text.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "John 3:16"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 6,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Romans 6:23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "This view's strongest response to the other side's reading of this passage, answering its strongest form, not its weakest."
+    },
+    {
+      "view_id": "view-two",
+      "name": "Second view",
+      "summary": "How this view reads this passage, in two or three sentences.",
+      "arguments": [
+        {
+          "claim": "The argument in one sentence.",
+          "detail": "The supporting explanation, layman-readable, tied to the text.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 36,
+              "verse_end": 36,
+              "reference": "John 3:36"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "This view's strongest response to the other side.",
+      "proponents": {
+        "historical": [
+          "A historical proponent"
+        ],
+        "modern": [
+          "A modern proponent"
+        ]
+      }
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "apollymi",
+      "language": "Greek",
+      "original": "ἀπόλλυμι",
+      "note": "What the term means and why it matters here, stated neutrally."
+    }
+  ],
+  "sources": [
+    {
+      "author": "An Author",
+      "title": "A Book Title",
+      "year": 2000,
+      "note": "What the source contributes. Cited, never copied."
+    }
+  ],
+  "related_entries": []
+}

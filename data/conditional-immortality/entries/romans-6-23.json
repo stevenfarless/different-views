@@ -1,0 +1,174 @@
+{
+  "id": "conditional-immortality/romans-6-23",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "The wages of sin is death",
+  "passages": [
+    {
+      "book": "ROM",
+      "book_slug": "romans",
+      "chapter": 6,
+      "verse_start": 23,
+      "verse_end": 23,
+      "reference": "Romans 6:23"
+    }
+  ],
+  "question": "Paul contrasts the wages of sin, death, with the gift of God, eternal life. Is the death in view the final loss of life, or a state of conscious ruin and separation from God?",
+  "framing": "This verse states the Bible's basic alternative in one sentence: death versus eternal life. Both views agree death here is more than the mere end of the body, since it stands opposite eternal life as sin's earned wage. They disagree over whether death means the person finally ceases to live, or exists forever in a death-like state of alienation.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "Paul's contrast is between death and life. The gift is eternal life; the wage is death. If the wicked lived forever in torment, the contrast would be between two kinds of endless existence, and Paul does not state it that way.",
+      "arguments": [
+        {
+          "claim": "The antithesis is life versus death throughout Paul.",
+          "detail": "In Romans 6, the end of slavery to sin is death, and the end of slavery to God is eternal life (verse 22). The same contrast runs through John 3:16, perishing versus eternal life, and Romans 2:7, where those who seek immortality receive eternal life. Immortality is sought and granted, not possessed by all by nature.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 6,
+              "verse_start": 22,
+              "verse_end": 23,
+              "reference": "Romans 6:22-23"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "John 3:16"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Romans 2:7"
+            }
+          ]
+        },
+        {
+          "claim": "Immortality is consistently a gift to the redeemed.",
+          "detail": "God alone has immortality inherently (1 Timothy 6:16). Christ brings life and immortality to light through the gospel (2 Timothy 1:10). The mortal puts on immortality at the resurrection of believers (1 Corinthians 15:53-54). No text attributes immortality to the wicked.",
+          "references": [
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 6,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "1 Timothy 6:16"
+            },
+            {
+              "book": "2TI",
+              "book_slug": "2-timothy",
+              "chapter": 1,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "2 Timothy 1:10"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 53,
+              "verse_end": 54,
+              "reference": "1 Corinthians 15:53-54"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the alienation reading of death: conditionalists agree death in Scripture can carry relational and judicial senses, and that people can be spiritually dead while alive. The question is what death means as the final wage opposite eternal life. In that position, the ordinary force of the contrast is that one group lives forever and the other dies. The traditional reading requires death to mean endless conscious existence, which is the opposite of what the word ordinarily conveys."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "Death in Paul is a condition of alienation from God under wrath, not merely the cessation of existence. The wicked receive death as an enduring state, excluded from the life that is God's gift.",
+      "arguments": [
+        {
+          "claim": "Paul uses death for a present condition of living people.",
+          "detail": "Believers were dead in trespasses while physically alive (Ephesians 2:1-5), and in Romans 6 itself the baptized have died to sin and must not let sin reign in their mortal bodies. Death language in Paul regularly denotes separation from God and subjection to sin's dominion, not nonexistence.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 1,
+              "verse_end": 5,
+              "reference": "Ephesians 2:1-5"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 6,
+              "verse_start": 2,
+              "verse_end": 12,
+              "reference": "Romans 6:2-12"
+            }
+          ]
+        },
+        {
+          "claim": "Eternal life is more than endless existence, so its absence is not nonexistence.",
+          "detail": "Eternal life in Paul and John means communion with God, resurrection glory, and incorruption. Denying that gift to the wicked does not entail they cease to exist. God, who alone is immortal by nature, can sustain condemned creatures derivatively for judgment, just as he sustains all creatures now.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 17,
+              "verse_start": 3,
+              "verse_end": 3,
+              "reference": "John 17:3"
+            },
+            {
+              "book": "1TI",
+              "book_slug": "1-timothy",
+              "chapter": 6,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "1 Timothy 6:16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the life-versus-death contrast: traditionalists agree the contrast is real and that eternal life belongs only to the redeemed. They deny that the contrast settles duration of existence. The gift argument establishes the exclusivity of salvation more directly than it establishes annihilation. What happens to the wicked after judgment must be learned from the judgment texts themselves, several of which describe conscious torment."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "thanatos",
+      "language": "Greek",
+      "original": "θάνατος",
+      "note": "Death. Conditionalists read it in final-judgment contrasts as the loss of life itself. Traditionalists note Paul also uses it for spiritual alienation in living people, and read the final death as an enduring state of separation under wrath."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "John Wenham",
+      "title": "The Goodness of God",
+      "year": 1974,
+      "note": "An influential evangelical contribution to the conditionalist case."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/john-3-16",
+    "conditional-immortality/philippians-3-19"
+  ]
+}

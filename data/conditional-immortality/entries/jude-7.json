@@ -1,0 +1,151 @@
+{
+  "id": "conditional-immortality/jude-7",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "Sodom and the punishment of eternal fire",
+  "passages": [
+    {
+      "book": "JUD",
+      "book_slug": "jude",
+      "chapter": 1,
+      "verse_start": 7,
+      "verse_end": 7,
+      "reference": "Jude 7"
+    }
+  ],
+  "question": "Jude says Sodom and Gomorrah serve as an example by undergoing 'the punishment of eternal fire.' The cities are not still burning. What does that show about the meaning of eternal punishment?",
+  "framing": "This short verse carries weight out of proportion to its length because it applies eternal-fire punishment language to a completed historical destruction. Both views agree Sodom's judgment is an example of God's judgment on the ungodly. They disagree over how far the example controls the meaning of eternal punishment at the final judgment.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "Sodom underwent the punishment of eternal fire, and Sodom was destroyed. The fire is eternal in its result: decisive, complete, and irreversible. This is direct evidence that eternal punishment language does not require an endlessly continuing process.",
+      "arguments": [
+        {
+          "claim": "The example's outcome is destruction, not ongoing burning.",
+          "detail": "Genesis records that God rained sulfur and fire on Sodom and overthrew the cities. Jude, writing long afterward, calls that event the punishment of eternal fire. The cities are not still burning, yet Jude's description stands. Eternal fire accomplished a finished destruction.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 19,
+              "verse_start": 24,
+              "verse_end": 25,
+              "reference": "Genesis 19:24-25"
+            },
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Jude 7"
+            }
+          ]
+        },
+        {
+          "claim": "The parallel with Matthew 25:46 is close.",
+          "detail": "Jude joins punishment and eternal in one phrase, as Matthew does. If Jude's eternal-fire punishment is a completed destruction with permanent effect, Matthew's eternal punishment can be read the same way without weakening its finality.",
+          "references": [
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Jude 7"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 46,
+              "verse_end": 46,
+              "reference": "Matthew 25:46"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the objection that the final judgment exceeds the example: conditionalists agree the final judgment is greater in scope and finality, since the second death is never reversed while Sodom's dead await resurrection. The point is narrower. Jude shows what eternal punishment language can mean when applied to a real judgment, and it means a destruction whose result stands forever."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "Sodom is an example, a visible pattern and warning of the coming judgment, not a definition of it. The historical destruction foreshadows a final judgment that may exceed it in kind and duration.",
+      "arguments": [
+        {
+          "claim": "An example illustrates; it does not exhaust.",
+          "detail": "Jude calls Sodom an example of the judgment facing the ungodly, in a letter warning against false teachers. A historical judgment in time, after which the dead still await resurrection, cannot by itself define the final state after resurrection.",
+          "references": [
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Jude 7"
+            },
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 15,
+              "reference": "Jude 14-15"
+            }
+          ]
+        },
+        {
+          "claim": "Jude does not use Matthew's construction.",
+          "detail": "Jude speaks of eternal fire, not eternal punishment set in parallel with eternal life inside a final-judgment scene. The verse shows eternal language can describe a completed historical destruction. It does not show how kolasis functions in Matthew 25:46, where the parallel with ongoing life governs.",
+          "references": [
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Jude 7"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 46,
+              "verse_end": 46,
+              "reference": "Matthew 25:46"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the conditionalist use of the verse: traditionalists grant Jude 7 proves semantic possibility. Eternal fire can describe a finished destruction. Their claim is that possibility does not control Matthew's distinct syntax or Revelation's experiential language. The example warns of judgment; the final-judgment texts describe its duration."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "aionios",
+      "language": "Greek",
+      "original": "αἰώνιος",
+      "note": "Eternal. In Jude 7 it modifies fire whose work on Sodom is long finished. Conditionalists cite this as evidence eternal can mark irreversible result. Traditionalists reply that an example does not define the final judgment it foreshadows."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/matthew-25-31-46"
+  ]
+}

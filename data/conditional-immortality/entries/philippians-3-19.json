@@ -1,0 +1,135 @@
+{
+  "id": "conditional-immortality/philippians-3-19",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "Their end is destruction",
+  "passages": [
+    {
+      "book": "PHP",
+      "book_slug": "philippians",
+      "chapter": 3,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Philippians 3:19"
+    }
+  ],
+  "question": "Paul says of the enemies of the cross, 'their end is destruction.' Does destruction here mean they will finally cease to live?",
+  "framing": "Paul contrasts those who walk as enemies of the cross, whose god is their belly and whose minds are set on earthly things, with citizens of heaven awaiting a Savior who will transform their bodies. Verse 19 gives the enemies' end in one word: apoleia, destruction. The dispute is the recurring one over destruction vocabulary, here in a compact form.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "Paul names the final end of the enemies of the cross as destruction, set against the resurrection transformation of believers in the next verses. The contrast is between being destroyed and being raised to glory.",
+      "arguments": [
+        {
+          "claim": "The immediate contrast is destruction versus resurrection life.",
+          "detail": "Verses 20-21 say believers await a Savior who will transform their lowly bodies to be like his glorious body. The enemies' end, destruction, stands opposite that embodied, endless life. The natural reading is that one group is raised to live and the other is destroyed.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 3,
+              "verse_start": 19,
+              "verse_end": 21,
+              "reference": "Philippians 3:19-21"
+            }
+          ]
+        },
+        {
+          "claim": "The word belongs to the perishing family.",
+          "detail": "Apoleia is the noun form of apollymi, the verb in John 3:16 for those who perish rather than have eternal life, and in Matthew 10:28 for God destroying body and soul in Gehenna. Across these texts, destruction and perishing name the alternative to eternal life.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "John 3:16"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the ruin reading: conditionalists agree apoleia can describe ruin and loss in some contexts. Here it names a person's final end, in contrast to resurrection glory. A reading in which the destroyed live forever must explain why Paul summarizes their end with a word for destruction rather than with any word for continuing punishment."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "Destruction here is the ruin of those who set their minds on earthly things: shame, loss, and judgment, in contrast to heavenly citizenship. The word describes their end as devastation under judgment, without specifying cessation of existence.",
+      "arguments": [
+        {
+          "claim": "The word family covers ruin and loss, not only extinction.",
+          "detail": "Apollymi describes a lost sheep, a lost coin, and a lost son, all of whom continue to exist (Luke 15). Destruction language establishes the severity and finality of judgment. Whether consciousness continues is specified by other texts, not by this word alone.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 15,
+              "verse_start": 4,
+              "verse_end": 32,
+              "reference": "Luke 15:4-32"
+            }
+          ]
+        },
+        {
+          "claim": "Paul's point is the contrast of allegiances and destinies.",
+          "detail": "The enemies' god is their belly, their glory is their shame, their minds are on earthly things. Destruction sums up where that road ends, against the heavenly citizenship and bodily transformation of believers. The verse is a warning summary, not a technical definition of the final state's duration.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 3,
+              "verse_start": 18,
+              "verse_end": 21,
+              "reference": "Philippians 3:18-21"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the cumulative argument: traditionalists answer that gathering destruction words does not prove extinction in any one of them. Each term's final-judgment use must be read with the explicit torment and duration texts. Philippians 3:19 is fully consistent with eternal conscious ruin, and consistency with conditionalism is not evidence for it over the alternative."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "apoleia",
+      "language": "Greek",
+      "original": "ἀπώλεια",
+      "note": "Destruction, ruin, loss; noun form of apollymi, to destroy or perish. Conditionalists read it in final-judgment contexts as the loss of life. Traditionalists read it as ruin and devastation that does not by itself specify nonexistence."
+    },
+    {
+      "term": "apollymi",
+      "language": "Greek",
+      "original": "ἀπόλλυμι",
+      "note": "To destroy, perish, be lost. Used for perishing in John 3:16, destroying body and soul in Matthew 10:28, and also for a lost sheep and coin in Luke 15. The range is not in dispute; which sense governs final-judgment contexts is."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/romans-6-23",
+    "conditional-immortality/2-thessalonians-1-6-10",
+    "conditional-immortality/john-3-16"
+  ]
+}

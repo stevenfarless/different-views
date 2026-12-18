@@ -1,0 +1,133 @@
+{
+  "id": "conditional-immortality/luke-16-19-31",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "The rich man and Lazarus",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 16,
+      "verse_start": 19,
+      "verse_end": 31,
+      "reference": "Luke 16:19-31"
+    }
+  ],
+  "question": "Does the rich man's conscious torment after death show that the wicked suffer consciously forever?",
+  "framing": "This passage describes the state after death and before the final judgment: the rich man is in torment in Hades while his brothers still live on earth. Both views in this topic can affirm conscious existence between death and resurrection. The disagreement is over what this passage proves about the final state after resurrection and judgment, and over how much weight a story told to warn the living should carry in defining that state.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "The passage concerns the intermediate state, not the final state. It shows conscious punishment after death, which conditional immortality can affirm, but it says nothing about what happens after the resurrection and the second death.",
+      "arguments": [
+        {
+          "claim": "The scene is set before the final judgment.",
+          "detail": "The rich man asks for Lazarus to warn his five brothers, who are still alive and can still repent. Whatever this state is, it precedes the resurrection of the dead and the lake of fire in Revelation 20. Conditionalism claims the wicked are annihilated only after final judgment, not at death.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 27,
+              "verse_end": 31,
+              "reference": "Luke 16:27-31"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "Revelation 20:11-15"
+            }
+          ]
+        },
+        {
+          "claim": "The passage's purpose is warning, not a map of the final state.",
+          "detail": "Jesus tells the story against lovers of money who justify themselves (Luke 16:14-15), and it ends on hearing Moses and the prophets. Details such as a finger dipped in water and conversation across a chasm serve the warning. Building a doctrine of endless torment on them goes beyond the passage's aim.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 14,
+              "verse_end": 15,
+              "reference": "Luke 16:14-15"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 31,
+              "verse_end": 31,
+              "reference": "Luke 16:31"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that the fixed chasm proves endless torment: the chasm shows the rich man's state cannot be reversed or crossed within the scene described. It does not address the later resurrection and judgment, after which Revelation speaks of a second death. A passage about the intermediate state cannot by itself settle the final state."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "The passage shows a real person consciously suffering after death, with no hint that his punishment will end in extinction. Read with the final-judgment texts, it supports continuity: the wicked who are conscious in torment after death remain so after judgment.",
+      "arguments": [
+        {
+          "claim": "Conscious torment after death is presented as real, not symbolic of nonexistence.",
+          "detail": "The rich man sees, speaks, remembers, reasons, and suffers thirst and flame. Jesus gives no indication that this is a picture of a person who has ceased to exist or soon will. The natural impression is of continuing conscious punishment.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 23,
+              "verse_end": 25,
+              "reference": "Luke 16:23-25"
+            }
+          ]
+        },
+        {
+          "claim": "The chasm is fixed and the condition irreversible.",
+          "detail": "Abraham states that a great chasm has been fixed so that none can cross from one side to the other. Nothing in the passage suggests the rich man's torment is temporary or remedial, and the warning to the brothers assumes the outcome is to be avoided at all cost.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Luke 16:26"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the intermediate-state objection: traditionalists agree the scene precedes the final judgment, and agree the passage alone does not state duration after judgment. Their argument is cumulative. A person conscious in torment after death, raised for judgment, and cast into the lake of fire where torment is described as forever, is most naturally read as continuing in conscious punishment. Luke 16 supplies the conscious subject that the later texts then address."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "Edward William Fudge and Robert A. Peterson",
+      "title": "Two Views of Hell: A Biblical and Theological Dialogue",
+      "year": 2000,
+      "note": "Each side presents its case and answers the other."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/revelation-20-10-15"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "conditional-immortality/revelation-20-10-15",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "The lake of fire and the second death",
+  "passages": [
+    {
+      "book": "REV",
+      "book_slug": "revelation",
+      "chapter": 20,
+      "verse_start": 10,
+      "verse_end": 15,
+      "reference": "Revelation 20:10-15"
+    }
+  ],
+  "question": "The devil, beast, and false prophet are tormented day and night forever and ever in the lake of fire, and then the dead whose names are not in the book of life are thrown into the same lake, which John calls the second death. Do those human beings share the endless torment, or do they die the second death?",
+  "framing": "Verse 10 explicitly predicates endless torment of three figures. Verses 14-15 cast Death, Hades, and unredeemed humans into the same lake and identify the lake as the second death, without repeating the torment predicate. The dispute turns on whether shared location implies shared experience and duration, and on what 'second death' means.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "John says who is tormented forever, and it is not the human dead. For humanity the lake is named the second death: the final, irreversible death of the whole person after resurrection and judgment.",
+      "arguments": [
+        {
+          "claim": "The endless-torment predicate is stated for named subjects and not repeated for humans.",
+          "detail": "Verse 10 says the devil, beast, and false prophet will be tormented day and night forever and ever. Verses 14-15 then describe the human judgment with a different designation, the second death. Where John intends endless torment, he says so. The human fate is described in death language.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "Revelation 20:10"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 14,
+              "verse_end": 15,
+              "reference": "Revelation 20:14-15"
+            }
+          ]
+        },
+        {
+          "claim": "Death and Hades in the same lake show the symbol does not impose one experience on all entrants.",
+          "detail": "Death and Hades are abstractions, and their casting into the lake represents their abolition, as Paul says the last enemy, death, is destroyed. Shared symbolic location therefore does not determine identical duration and experience for personal, symbolic, and abstract referents.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Revelation 20:14"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 15,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "1 Corinthians 15:26"
+            }
+          ]
+        },
+        {
+          "claim": "Second death is John's own interpretive gloss.",
+          "detail": "The first death ends embodied life and is reversed by resurrection. The second death follows resurrection and judgment and is never reversed. John explains the symbol precisely where readers need its meaning, and the explanation is death, not endless life under misery.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Revelation 20:14"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 21,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "Revelation 21:8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the same-lake argument: narrative continuity is an inference, and it should be presented as one. The text distinguishes its referents and supplies a different predicate for the human judgment. Traditionalists must explain why John's explicit gloss, second death, should be read as a label for endless conscious life when death language everywhere else in the final-judgment pattern points toward loss of life."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "John defines the lake of fire as the setting of conscious torment forever and ever, then places condemned humans in that same setting five verses later with no indication of a different personal outcome. The lake's enduring punitive character extends to its human occupants.",
+      "arguments": [
+        {
+          "claim": "The narrator discloses the lake's character before humans enter it.",
+          "detail": "Verse 10 establishes what existence in the lake entails for personal agents: torment day and night forever and ever. Verse 15 then casts everyone not in the book of life into it. The shared location and immediate sequence create a strong presumption of continuity.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "Revelation 20:10"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Revelation 20:15"
+            }
+          ]
+        },
+        {
+          "claim": "Second death need not mean nonexistence.",
+          "detail": "Scripture can use death for alienation and ruin: the church in Sardis has a reputation for being alive but is dead, and Paul describes people as dead in trespasses while physically alive. The second death can name irreversible exclusion from the life of the new creation while the surrounding text supplies conscious duration.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 3,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "Revelation 3:1"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 1,
+              "verse_end": 5,
+              "reference": "Ephesians 2:1-5"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Revelation 20:14"
+            }
+          ]
+        },
+        {
+          "claim": "Matthew 25:41 links human and devilish judgment in one fire.",
+          "detail": "The condemned depart into the eternal fire prepared for the devil and his angels. The canonical connection between the scenes supports continuity between the devil's stated fate and that of the humans cast into the same fire.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 41,
+              "verse_end": 41,
+              "reference": "Matthew 25:41"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "Revelation 20:10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the named-subjects argument: traditionalists accept the grammatical point that verse 10 names three subjects. Their case is narrative, not mechanical. John defines the lake's punitive character and then places all the condemned in it within the same scene, without announcing a different duration or kind of personal punishment. The abolition of Death and Hades can be represented by the same symbol while personal occupants remain conscious."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "Edward William Fudge and Robert A. Peterson",
+      "title": "Two Views of Hell: A Biblical and Theological Dialogue",
+      "year": 2000,
+      "note": "Each side presents its case and answers the other."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/revelation-14-9-11",
+    "conditional-immortality/matthew-25-31-46",
+    "conditional-immortality/luke-16-19-31"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "conditional-immortality",
+  "schema_version": "0.1.0",
+  "title": "Conditional Immortality vs. Eternal Conscious Torment",
+  "question": "After the final judgment, do the wicked remain conscious forever under punishment, or do they finally die and cease to live?",
+  "description": "Both views affirm bodily resurrection, divine judgment, the seriousness of sin, the finality of the last judgment, and salvation through Christ alone. They disagree about the final state of the wicked after judgment. This topic covers the final state only. The intermediate state between death and resurrection is a separate question, and evidence for consciousness after death does not by itself settle what happens after the resurrection of the unjust. A third position, Christian universalism, is not covered by these entries yet.",
+  "status": "draft",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "Human beings do not possess indestructible life by nature. Immortality is God's gift to the redeemed. The wicked are raised, judged, punished as justice requires, and finally destroyed in the second death, ceasing to live. This conclusion is often called annihilation, though the position does not require the punishment to be instant or painless.",
+      "proponents": {
+        "historical": [],
+        "modern": [
+          "Edward William Fudge",
+          "John Wenham",
+          "I. Howard Marshall",
+          "John Stott (tentatively)"
+        ]
+      }
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "The wicked remain conscious forever after final judgment under irreversible punishment, exclusion, and ruin. Defenders differ over whether biblical fire and darkness are literal or figurative. The defining claim is continuing conscious punishment without end. This has been the dominant view in the Western church and is affirmed in major Lutheran and Reformed confessions.",
+      "proponents": {
+        "historical": [
+          "Augustine of Hippo",
+          "Westminster Confession of Faith",
+          "Second London Baptist Confession"
+        ],
+        "modern": [
+          "Robert A. Peterson",
+          "J. I. Packer"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "Edward William Fudge and Robert A. Peterson",
+      "title": "Two Views of Hell: A Biblical and Theological Dialogue",
+      "year": 2000,
+      "note": "Each side presents its case and answers the other."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "The Theology of Eternal Punishment, in Eschatology in Bible and Theology",
+      "year": 1997,
+      "note": "A concise evangelical argument for conditional immortality."
+    },
+    {
+      "author": "John Wenham",
+      "title": "The Goodness of God",
+      "year": 1974,
+      "note": "An influential evangelical contribution to the conditionalist case."
+    },
+    {
+      "author": "Augustine of Hippo",
+      "title": "The City of God, Book 21",
+      "note": "The classic historical defense of equal duration for eternal punishment and eternal life. Public domain in older translations."
+    }
+  ]
+}

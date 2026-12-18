@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/different-views/entry.schema.json",
+  "title": "Different Views entry",
+  "type": "object",
+  "required": [
+    "id",
+    "schema_version",
+    "topic",
+    "status",
+    "version",
+    "title",
+    "passages",
+    "question",
+    "framing",
+    "views"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "topic": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "reviewed"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "passages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "book",
+          "book_slug",
+          "chapter",
+          "reference"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "book": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]{3}$"
+          },
+          "book_slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "chapter": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "verse_start": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "verse_end": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "framing": {
+      "type": "string",
+      "minLength": 1
+    },
+    "views": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "view_id",
+          "name",
+          "summary",
+          "arguments",
+          "response_to_other_views"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "view_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "arguments": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "claim",
+                "detail",
+                "references"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "detail": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "references": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "book",
+                      "book_slug",
+                      "chapter",
+                      "reference"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "book": {
+                        "type": "string",
+                        "pattern": "^[A-Z0-9]{3}$"
+                      },
+                      "book_slug": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                      },
+                      "chapter": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "verse_start": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "verse_end": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "reference": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "response_to_other_views": {
+            "type": "string",
+            "minLength": 1
+          },
+          "proponents": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "historical": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "modern": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "key_terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "term",
+          "language",
+          "note"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "term": {
+            "type": "string",
+            "minLength": 1
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "Greek",
+              "Hebrew",
+              "Aramaic"
+            ]
+          },
+          "original": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "author",
+          "title"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "author": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "related_entries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "conditional-immortality/revelation-14-9-11",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "Torment, rising smoke, and no rest day or night",
+  "passages": [
+    {
+      "book": "REV",
+      "book_slug": "revelation",
+      "chapter": 14,
+      "verse_start": 9,
+      "verse_end": 11,
+      "reference": "Revelation 14:9-11"
+    }
+  ],
+  "question": "When John says the worshipers of the beast are tormented, the smoke of their torment rises forever and ever, and they have no rest day or night, is he describing endless conscious torment of human beings?",
+  "framing": "This is among the most difficult texts for conditional immortality, because it speaks of human beings, torment, and rest denied day and night, joined to the strongest duration formula in Revelation. It is also apocalyptic imagery with deep Old Testament roots: Isaiah pictured Edom's smoke rising forever over a desolated land. The dispute turns on how the inherited imagery and John's added experiential language fit together.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "The condemned consciously experience God's wrath in judgment, and the smoke rising forever announces that the verdict can never be reversed or forgotten. The everlasting formula attaches to the smoke, an image Scripture elsewhere uses for completed destruction.",
+      "arguments": [
+        {
+          "claim": "Forever-rising smoke elsewhere memorializes finished destruction.",
+          "detail": "Isaiah says Edom's smoke will ascend forever while the land lies waste and uninhabited. Revelation uses the same formula for Babylon, whose smoke rises forever though the city is destroyed and found no more. Perpetual smoke can signify permanent, publicly remembered judgment rather than perpetually burning subjects.",
+          "references": [
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 34,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Isaiah 34:9-10"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 19,
+              "verse_start": 3,
+              "verse_end": 3,
+              "reference": "Revelation 19:3"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 18,
+              "verse_start": 21,
+              "verse_end": 21,
+              "reference": "Revelation 18:21"
+            }
+          ]
+        },
+        {
+          "claim": "The warning sits inside a judgment sequence that ends in devastation.",
+          "detail": "The chapter moves from the warning to the harvest of the earth and the winepress of God's wrath. Conditionalists read the torment and lack of rest as the unrelieved experience of judgment itself, whose outcome the rest of the book calls the second death.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 14,
+              "verse_start": 14,
+              "verse_end": 20,
+              "reference": "Revelation 14:14-20"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Revelation 20:14"
+            }
+          ]
+        },
+        {
+          "claim": "The duration formula grammatically modifies the smoke.",
+          "detail": "'The smoke of their torment rises forever and ever' places the everlasting language on the smoke. The following clause, no rest day or night, does not itself carry a 'forever and ever.' The text establishes terrible conscious punishment more directly than it establishes endless conscious existence.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 14,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "Revelation 14:11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that this settles the question: conditionalists grant this is the hardest text for their view and that torment here is real, experienced suffering, not a metaphor for nonexperience. Their answer is that the passage must be read with its Old Testament source and with Revelation's own later gloss, 'the second death.' The traditional reading must show why the smoke's established function as a memorial of completed overthrow should be set aside here."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "John joins torment, an everlasting duration formula, and the denial of rest, all predicated of human worshipers of the beast. This is direct evidence of unending conscious punishment.",
+      "arguments": [
+        {
+          "claim": "The subjects are human beings who experience torment.",
+          "detail": "Unlike Revelation 20:10, which names the devil, beast, and false prophet, this passage explicitly concerns people who worship the beast and receive its mark. They drink the wine of God's wrath and are tormented with fire and sulfur in the presence of the holy angels and the Lamb.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 14,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Revelation 14:9-10"
+            }
+          ]
+        },
+        {
+          "claim": "John intensifies the inherited imagery with experiential terms.",
+          "detail": "Isaiah's smoke rises over a desolated land. John calls it 'the smoke of their torment' and immediately adds that day and night there is no rest for these worshipers. The movement from their torment to their lack of rest most naturally presents the subjects as continuing to experience the judgment.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 14,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "Revelation 14:11"
+            },
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 34,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "Isaiah 34:10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the smoke-memorial reading: borrowing imagery is not borrowing its full meaning. John inherits the smoke image and adds what Isaiah does not contain: torment and no rest, predicated of persons. The distinction between the duration of the smoke and the duration of the subjects is grammatically possible but contextually strained, since the smoke is the smoke of their torment and the next clause returns to the same people. Old Testament background explains where the imagery comes from; it does not cancel what Revelation adds."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "Edward William Fudge and Robert A. Peterson",
+      "title": "Two Views of Hell: A Biblical and Theological Dialogue",
+      "year": 2000,
+      "note": "Each side presents its case and answers the other."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/revelation-20-10-15",
+    "conditional-immortality/matthew-25-31-46"
+  ]
+}

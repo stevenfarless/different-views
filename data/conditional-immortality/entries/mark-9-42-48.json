@@ -1,0 +1,155 @@
+{
+  "id": "conditional-immortality/mark-9-42-48",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "Gehenna: the undying worm and unquenchable fire",
+  "passages": [
+    {
+      "book": "MRK",
+      "book_slug": "mark",
+      "chapter": 9,
+      "verse_start": 42,
+      "verse_end": 48,
+      "reference": "Mark 9:42-48"
+    }
+  ],
+  "question": "When Jesus warns of Gehenna, 'where their worm never dies and the fire is never quenched,' is he describing unending conscious suffering, or irreversible destruction?",
+  "framing": "Jesus quotes Isaiah 66:24, where the worm and fire work on the corpses of rebels after judgment. Gehenna was the valley south of Jerusalem, associated in the Old Testament with child sacrifice and later with judgment and refuse burning. The dispute turns on how much Isaiah's original scene controls Jesus' use of it, and on what 'unquenchable' means: fire that burns its objects forever, or fire no one can stop from consuming them.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "Jesus draws on Isaiah's picture of dead rebels exposed to worm and fire. The fire is unquenchable because no one can prevent it from finishing its work, and the outcome is destruction, not endless life in torment.",
+      "arguments": [
+        {
+          "claim": "Isaiah's scene concerns corpses, not living sufferers.",
+          "detail": "Isaiah 66:24 says worshipers look on the dead bodies of those who rebelled against God. The worm does not die and the fire is not quenched because the agents of consumption complete their work without interruption. Jesus' quotation carries that background with it.",
+          "references": [
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 66,
+              "verse_start": 24,
+              "verse_end": 24,
+              "reference": "Isaiah 66:24"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 9,
+              "verse_start": 48,
+              "verse_end": 48,
+              "reference": "Mark 9:48"
+            }
+          ]
+        },
+        {
+          "claim": "Unquenchable fire elsewhere consumes its objects.",
+          "detail": "Jeremiah warns of fire in Jerusalem's gates that 'will not be quenched,' and the city burned and fell. Ezekiel's unquenchable flame devours trees. In prophetic usage, unquenchable guarantees that judgment cannot be prevented from completing its work. It does not require the object to remain alive forever.",
+          "references": [
+            {
+              "book": "JER",
+              "book_slug": "jeremiah",
+              "chapter": 17,
+              "verse_start": 27,
+              "verse_end": 27,
+              "reference": "Jeremiah 17:27"
+            },
+            {
+              "book": "EZK",
+              "book_slug": "ezekiel",
+              "chapter": 20,
+              "verse_start": 47,
+              "verse_end": 48,
+              "reference": "Ezekiel 20:47-48"
+            }
+          ]
+        },
+        {
+          "claim": "Jesus elsewhere describes Gehenna as destruction of the whole person.",
+          "detail": "In Matthew 10:28 God is able to destroy both soul and body in Gehenna, in contrast to human beings who can only kill the body. Read together, the Gehenna warnings point to final destruction rather than preservation in suffering.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 10,
+              "verse_start": 28,
+              "verse_end": 28,
+              "reference": "Matthew 10:28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the argument from repeated 'never' language: the endurance of judgment's instruments does not by itself establish the endless conscious existence of those judged. A fire that cannot be quenched and a worm that does not die guarantee the certainty and completeness of judgment. Mark does not say the judged are immortal, or that the worm feeds on living people forever. The traditional reading requires an added inference from enduring imagery to enduring subjects."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "Jesus applies Isaiah's imagery to the final alternative to entering life, and repeats it three times with emphatic duration language. The undying worm and unquenchable fire depict a punitive condition that cannot be escaped, exhausted, or brought to an end.",
+      "arguments": [
+        {
+          "claim": "Jesus adapts the image; he does not merely repeat Isaiah's scene.",
+          "detail": "A source image can be taken up and made to communicate features not foregrounded in its original setting. In Mark 9 the warning is about Gehenna as the final fate of a person, set against entering life maimed. The repetition in verses 43, 45, and 48 gives the condition an enduring and terrible character.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 9,
+              "verse_start": 43,
+              "verse_end": 48,
+              "reference": "Mark 9:43-48"
+            }
+          ]
+        },
+        {
+          "claim": "The duration language attaches to the punishment itself.",
+          "detail": "'Their worm never dies' ties the worm to the judged persons. The images can be figurative, as most traditionalists grant, while still communicating conscious punishment without end. The force of the warning lies in the repeated 'never.'",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 9,
+              "verse_start": 48,
+              "verse_end": 48,
+              "reference": "Mark 9:48"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the appeal to Isaiah's corpses: the source context constrains interpretation but does not mechanically fix every feature of Jesus' later use. Conditionalists must explain why Jesus repeatedly chooses images of undying and unquenched punishment if the reality is a destruction that ends. Isaiah makes the conditionalist reading possible; it does not show it is the more probable reading of Jesus' warning."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Gehenna",
+      "language": "Greek",
+      "original": "γέεννα",
+      "note": "From the Valley of Hinnom south of Jerusalem. In Jesus' teaching it names the place or state of final judgment. Both views agree it is a real and dreadful judgment. They disagree over whether those cast there are destroyed or sustained in punishment."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "Edward William Fudge and Robert A. Peterson",
+      "title": "Two Views of Hell: A Biblical and Theological Dialogue",
+      "year": 2000,
+      "note": "Each side presents its case and answers the other."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/matthew-25-31-46"
+  ]
+}

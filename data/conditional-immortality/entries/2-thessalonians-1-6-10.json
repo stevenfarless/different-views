@@ -1,0 +1,156 @@
+{
+  "id": "conditional-immortality/2-thessalonians-1-6-10",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "Eternal destruction away from the presence of the Lord",
+  "passages": [
+    {
+      "book": "2TH",
+      "book_slug": "2-thessalonians",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 10,
+      "reference": "2 Thessalonians 1:6-10"
+    }
+  ],
+  "question": "When Paul says the wicked 'will suffer the punishment of eternal destruction,' does destruction mean they cease to live, or that they exist forever in ruin, excluded from God's presence?",
+  "framing": "Paul writes to a persecuted church, promising that God will repay affliction and grant relief when Jesus is revealed. Verse 9 names the penalty with two contested elements: the noun olethros, destruction, modified by aionios, eternal, and a phrase that can be read as destruction 'away from' or 'from' the presence of the Lord. Both views agree the punishment is just, final, and permanent. They disagree over what destruction denotes.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "Paul names the penalty destruction, and calls it eternal because its result can never be reversed. The wicked are destroyed, finally and completely, in the presence of the returning Lord.",
+      "arguments": [
+        {
+          "claim": "The penalty is named destruction, in line with the wider vocabulary.",
+          "detail": "Paul uses the same family of words elsewhere: the enemies of the cross have destruction as their end (Philippians 3:19), and sudden destruction comes on the unprepared (1 Thessalonians 5:3, cited here from the same letter tradition). Across authors, final judgment is described as death, perishing, and destruction. The cumulative pattern points toward the actual loss of life.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 3,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Philippians 3:19"
+            },
+            {
+              "book": "2TH",
+              "book_slug": "2-thessalonians",
+              "chapter": 1,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "2 Thessalonians 1:9"
+            }
+          ]
+        },
+        {
+          "claim": "Eternal destruction parallels eternal punishment as a permanent result.",
+          "detail": "As with Matthew 25:46, the adjective marks the outcome as irreversible. A destruction that is eternal is one from which there is no return, not necessarily a destroying process that never finishes.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 46,
+              "verse_end": 46,
+              "reference": "Matthew 25:46"
+            },
+            {
+              "book": "2TH",
+              "book_slug": "2-thessalonians",
+              "chapter": 1,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "2 Thessalonians 1:9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion reading: the Greek phrase can be read as destruction proceeding from the Lord's presence, not only exclusion away from it, and translators differ. Even on the exclusion reading, exclusion describes where the destroyed are not: they are shut out from the life and glory of the age to come. The verse names the penalty destruction, and the traditional reading must explain why a word for ruin and loss describes endless conscious life."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "Eternal destruction is an everlasting state of ruin: conscious existence shut out from the Lord's favorable presence and glory, under just repayment for afflicting God's people.",
+      "arguments": [
+        {
+          "claim": "Destruction language can denote ruin without cessation.",
+          "detail": "The word family behind olethros and apollymi covers loss, ruin, and devastation. A lost sheep and a lost coin still exist (Luke 15). Paul can speak of destruction of the flesh so that the spirit may be saved (1 Corinthians 5:5). The word alone does not specify nonexistence; context must decide.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 15,
+              "verse_start": 4,
+              "verse_end": 10,
+              "reference": "Luke 15:4-10"
+            },
+            {
+              "book": "1CO",
+              "book_slug": "1-corinthians",
+              "chapter": 5,
+              "verse_start": 5,
+              "verse_end": 5,
+              "reference": "1 Corinthians 5:5"
+            }
+          ]
+        },
+        {
+          "claim": "The context is repayment experienced by persons.",
+          "detail": "God repays with affliction those who afflict the church, and grants relief to the afflicted, when Jesus is revealed. The symmetry of experienced relief and experienced repayment, together with exclusion from the Lord's presence, fits a continuing penal state. 'Eternal' most naturally describes the state, not only its aftermath.",
+          "references": [
+            {
+              "book": "2TH",
+              "book_slug": "2-thessalonians",
+              "chapter": 1,
+              "verse_start": 6,
+              "verse_end": 9,
+              "reference": "2 Thessalonians 1:6-9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the cumulative-vocabulary argument: semantic range establishes what a word can mean, not what it means here. The final-judgment context establishes severity and irreversibility. Explicit torment and duration texts elsewhere can then specify the mode of this destruction. Paul does not say the wicked cease to exist; he says they suffer a punishment, and suffering requires a subject."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "olethros",
+      "language": "Greek",
+      "original": "ὄλεθρος",
+      "note": "Destruction, ruin. Conditionalists read it in final-judgment contexts as the loss of life itself. Traditionalists read it as ruin and devastation that a person can undergo while continuing to exist. The word's range alone does not settle the question; context and the wider pattern are where the argument happens."
+    },
+    {
+      "term": "aionios",
+      "language": "Greek",
+      "original": "αἰώνιος",
+      "note": "Eternal, belonging to the age to come. Here it modifies destruction. The dispute is whether it marks an endless process or state, or an irreversible result."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "The Theology of Eternal Punishment, in Eschatology in Bible and Theology",
+      "year": 1997,
+      "note": "A concise evangelical argument for conditional immortality."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/philippians-3-19",
+    "conditional-immortality/matthew-25-31-46"
+  ]
+}

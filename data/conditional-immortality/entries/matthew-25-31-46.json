@@ -1,0 +1,206 @@
+{
+  "id": "conditional-immortality/matthew-25-31-46",
+  "schema_version": "0.1.0",
+  "topic": "conditional-immortality",
+  "status": "draft",
+  "version": 1,
+  "title": "The sheep and the goats: eternal punishment and eternal life",
+  "passages": [
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 25,
+      "verse_start": 31,
+      "verse_end": 46,
+      "reference": "Matthew 25:31-46"
+    }
+  ],
+  "question": "When Jesus places 'eternal punishment' and 'eternal life' side by side in verse 46, does the punishment continue forever as a conscious experience, or is it a final penalty whose result can never be reversed?",
+  "framing": "This is the central non-apocalyptic text in the debate. Both views agree the two destinies are equally final and equally permanent. They disagree about what the punishment consists in: an unending experience, or an irreversible outcome. The Greek adjective aionios modifies both nouns, and the dispute turns on whether that parallel requires the same mode of duration for both.",
+  "views": [
+    {
+      "view_id": "conditional-immortality",
+      "name": "Conditional immortality",
+      "summary": "The punishment is eternal in its result. The wicked are sentenced to a death that can never be undone, just as the righteous receive a life that can never be lost. The parallel guarantees equal finality, not identical experience.",
+      "arguments": [
+        {
+          "claim": "Eternal language can describe a lasting result, not only an endless process.",
+          "detail": "Scripture speaks of 'eternal judgment' and 'eternal redemption' (Hebrews 6:2; 9:12). The judging and redeeming are completed acts whose verdicts stand forever. Jude 7 says Sodom underwent 'the punishment of eternal fire,' yet the cities are not still burning. Their destruction was decisive and irreversible.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 6,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Hebrews 6:2"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 9,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "Hebrews 9:12"
+            },
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Jude 7"
+            }
+          ]
+        },
+        {
+          "claim": "Punishment does not require a forever-living subject.",
+          "detail": "Capital punishment is a real punishment even though the person does not go on experiencing it. Its effect, the loss of life, is permanent. On this reading, 'eternal punishment' is a final execution whose result lasts forever, while 'eternal life' is a life that is lived forever. The nouns supply the content; the adjective marks both outcomes as permanent.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 46,
+              "verse_end": 46,
+              "reference": "Matthew 25:46"
+            }
+          ]
+        },
+        {
+          "claim": "The wider pattern contrasts life with death, not two kinds of endless life.",
+          "detail": "Throughout the New Testament the alternative to eternal life is perishing and death (John 3:16; Romans 6:23). No text calls the final state of the wicked immortality or eternal life. Matthew 25:46 should be read within that pattern rather than against it.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "John 3:16"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 6,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Romans 6:23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the argument from parallelism: equal duration does not require identical mechanism when the nouns differ. Life is something lived; punishment is something imposed, and an imposed penalty can be permanent in effect. The verse contains no statement such as 'they will suffer forever' that would settle the mechanism directly. Conditionalists affirm the full permanence of the punishment. The disagreement is over what the punishment is, not how long its result stands."
+    },
+    {
+      "view_id": "eternal-conscious-torment",
+      "name": "Eternal conscious torment",
+      "summary": "The parallel is the point. The same word describes both destinies in one sentence, and eternal life is consciously lived without end. Eternal punishment is therefore an enduring penal condition, not a momentary act followed by nonexistence.",
+      "arguments": [
+        {
+          "claim": "The sentence gives no signal that aionios works differently in the two halves.",
+          "detail": "Jesus concludes the judgment scene with a direct antithesis: one group departs into eternal punishment, the other into eternal life. Ordinary reading gives the adjective the same durational force in both clauses. If one destiny is an ongoing conscious state, the parallel creates a strong presumption that the other is too.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 46,
+              "verse_end": 46,
+              "reference": "Matthew 25:46"
+            }
+          ]
+        },
+        {
+          "claim": "Daniel 12:2 sets the same pattern in the Old Testament.",
+          "detail": "The resurrected awake either to everlasting life or to shame and everlasting contempt. Resurrection to a negative everlasting destiny fits continued existence under judgment more naturally than resurrection for a brief experience followed by extinction.",
+          "references": [
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        },
+        {
+          "claim": "The surrounding scene describes conscious anguish and exclusion.",
+          "detail": "The condemned depart into the eternal fire prepared for the devil and his angels (verse 41), and Matthew's judgment sayings repeatedly speak of outer darkness with weeping and gnashing of teeth. The punishment is experienced by persons, and Revelation 20:10 describes the devil's punishment in that fire as torment day and night forever and ever.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 41,
+              "verse_end": 41,
+              "reference": "Matthew 25:41"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 25,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "Matthew 25:30"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "Revelation 20:10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the result-language reading: grammatical possibility is not contextual probability. Jude 7 and Hebrews show eternal language can describe lasting results, but neither places 'eternal punishment' in direct parallel with eternal life inside a judgment scene where both groups enter their destinies. Matthew uses kolasis, a word for penal suffering, not an execution term. The most natural reading of the sentence as written is corresponding duration."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "aionios",
+      "language": "Greek",
+      "original": "αἰώνιος",
+      "note": "Belonging to the age to come; eternal. Both views agree it marks the punishment as final and permanent. They disagree over whether it describes an endless experience or an irreversible result."
+    },
+    {
+      "term": "kolasis",
+      "language": "Greek",
+      "original": "κόλασις",
+      "note": "Punishment. Used in Matthew 25:46. Traditionalists note it naturally suggests penal suffering experienced by a subject. Conditionalists note punishment can also be an imposed penalty, such as a death sentence, whose effect is permanent."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Edward William Fudge",
+      "title": "The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment",
+      "year": 2011,
+      "note": "The most extensive modern case for conditional immortality."
+    },
+    {
+      "author": "Robert A. Peterson",
+      "title": "Hell on Trial: The Case for Eternal Punishment",
+      "year": 1995,
+      "note": "A sustained modern defense of eternal conscious torment."
+    },
+    {
+      "author": "Augustine of Hippo",
+      "title": "The City of God, Book 21",
+      "note": "The classic historical defense of equal duration for eternal punishment and eternal life. Public domain in older translations."
+    },
+    {
+      "author": "Edward William Fudge and Robert A. Peterson",
+      "title": "Two Views of Hell: A Biblical and Theological Dialogue",
+      "year": 2000,
+      "note": "Each side presents its case and answers the other."
+    }
+  ],
+  "related_entries": [
+    "conditional-immortality/jude-7",
+    "conditional-immortality/revelation-20-10-15",
+    "conditional-immortality/john-3-16"
+  ]
+}
