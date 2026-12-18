@@ -1,0 +1,134 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/luke-10-25-37",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "The good Samaritan: who is my neighbor?",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 10,
+      "verse_start": 25,
+      "verse_end": 37,
+      "reference": "Luke 10:25-37"
+    }
+  ],
+  "question": "Jesus answers a question about neighbor-love with a story crossing an ethnic boundary. What does the parable require of Christians facing racial division, and what does it leave undecided?",
+  "framing": "A lawyer asks who his neighbor is. Jesus tells of a Samaritan, member of a despised group, who stops for a beaten traveler when a priest and a Levite pass by, and ends with go and do likewise. Both sides claim the parable. Its force and its limits both matter.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "The parable dissolves group boundaries at the level of personal duty. Neighbor is defined by mercy shown to the person in front of you, not by shared identity. It calls Christians to cross racial lines in concrete love, not to organize justice by racial category.",
+      "arguments": [
+        {
+          "claim": "The hero is defined by action, not identity.",
+          "detail": "The Samaritan is commended for compassion and costly help. The priest and Levite are condemned for passing by. Moral assessment follows conduct, which is the colorblind side's central claim about how persons should be judged.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 10,
+              "verse_start": 25,
+              "verse_end": 37,
+              "reference": "Luke 10:25-37"
+            }
+          ]
+        },
+        {
+          "claim": "The command is personal and imitable.",
+          "detail": "Go and do likewise addresses the hearer's own conduct. The parable gives no instruction about institutional design or group remedies, and should not be stretched to supply one.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 10,
+              "verse_start": 25,
+              "verse_end": 37,
+              "reference": "Luke 10:25-37"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To structural readings of the parable: colorblind writers note the parable says nothing about why the road was dangerous or who should police it. Those are real questions, but answering them requires prudential and empirical argument beyond the parable, applied under universal rules."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "Jesus deliberately chooses an ethnic outsider as the moral exemplar and makes the religious insiders the failures. The parable exposes how group contempt and respectable avoidance work, and it requires costly, boundary-crossing action rather than warm feelings about unity.",
+      "arguments": [
+        {
+          "claim": "Ethnic contempt is the story's engine.",
+          "detail": "The parable only shocks because Samaritans were despised. Jesus forces his hearer to receive moral instruction from the group his culture ranked lowest. Race-conscious writers argue this licenses naming group contempt and its effects directly.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 10,
+              "verse_start": 25,
+              "verse_end": 37,
+              "reference": "Luke 10:25-37"
+            }
+          ]
+        },
+        {
+          "claim": "Mercy here is material and costly.",
+          "detail": "The Samaritan spends time, oil, wine, transport, and money, and promises more. Love of neighbor in the parable is not neutrality. It is intervention that bears cost for a victim of violence he did not commit.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 10,
+              "verse_start": 25,
+              "verse_end": 37,
+              "reference": "Luke 10:25-37"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the personal-duty reading: race-conscious writers agree the command is personal. They argue that when the same pattern of victims and passersby repeats along racial lines, personal mercy and institutional examination are both required, and the parable's exposure of respectable avoidance applies to churches and systems as well as individuals."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "plesion",
+      "language": "Greek",
+      "original": "πλησίον",
+      "note": "Neighbor, the one near. The lawyer asks who counts as one. Jesus answers by showing who acts as one, shifting the question from category to conduct."
+    },
+    {
+      "term": "splagchnizomai",
+      "language": "Greek",
+      "original": "σπλαγχνίζομαι",
+      "note": "To be moved with compassion, literally in the inward parts. The Samaritan's response begins in visceral pity and ends in costly action."
+    }
+  ],
+  "sources": [
+    {
+      "author": "George Yancey",
+      "title": "Beyond Racial Gridlock: Embracing Mutual Responsibility",
+      "year": 2006,
+      "note": "A mediating Christian proposal criticizing both strict colorblindness and one-sided responsibility."
+    },
+    {
+      "author": "Jemar Tisby",
+      "title": "The Color of Compromise",
+      "year": 2019,
+      "note": "A history of the American church's complicity in racism, arguing for race-conscious repair."
+    },
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/leviticus-19-15",
+    "colorblind-equality-vs-race-conscious-justice/deuteronomy-10-17-19",
+    "colorblind-equality-vs-race-conscious-justice/acts-17-26",
+    "colorblind-equality-vs-race-conscious-justice/galatians-3-26-29"
+  ]
+}

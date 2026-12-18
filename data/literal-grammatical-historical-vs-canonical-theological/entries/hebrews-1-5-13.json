@@ -1,0 +1,142 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological/hebrews-1-5-13",
+  "schema_version": "0.3.0",
+  "topic": "literal-grammatical-historical-vs-canonical-theological",
+  "status": "draft",
+  "version": 1,
+  "title": "A chain of quotations: the Son above the angels",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 1,
+      "verse_start": 5,
+      "verse_end": 13,
+      "reference": "Hebrews 1:5-13"
+    }
+  ],
+  "question": "Hebrews strings together Old Testament texts, several originally about Israel's king or about God himself, and applies them to Jesus. What does that chain show about how Scripture's meaning works across the canon?",
+  "framing": "Hebrews 1 quotes Psalm 2, 2 Samuel 7, Deuteronomy 32, Psalm 104, Psalm 45, Psalm 102, and Psalm 110 in rapid succession to prove the Son's superiority to angels. Some quotations address the Davidic king. Psalm 102 addresses God as creator. The author applies all of them to Jesus without pausing to explain the method.",
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "Each quotation must first be understood in its own setting: royal psalms for Davidic kings, a creator psalm addressed to God. Hebrews then argues Jesus fulfills the royal pattern and shares the divine identity. The argument works by escalation from known original senses.",
+      "arguments": [
+        {
+          "claim": "Original senses give the argument its force.",
+          "detail": "Psalm 45 addresses a king as God in courtly hyperbole or as God's representative. Hebrews' claim that Jesus exceeds this only lands if readers know what the psalm first said. Flattening the original sense weakens the author's own rhetoric.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 45,
+              "verse_start": 6,
+              "verse_end": 7,
+              "reference": "Psalm 45:6-7"
+            }
+          ]
+        },
+        {
+          "claim": "Escalation is not replacement.",
+          "detail": "A type fulfilled in a greater antitype keeps its historical reality. Davidic kings really reigned. Jesus reigns as their greater heir. The grammatical-historical reader can affirm the whole chain on those terms.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 13,
+              "reference": "Hebrews 1:5-13"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that Hebrews proves fuller sense: the LGH reader replies that Hebrews proves Christological fulfillment, which both sides affirm. Whether the psalmists consciously intended Jesus is a separate question the author never asks, and method should not build a theory of meaning on a question the text does not pose."
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "Hebrews reads the Old Testament as a book about the Son. Texts about the king and texts about God converge on Jesus because, in the canon's own logic, he is both. The author's ease with this reading is itself evidence of how Scripture is meant to be read.",
+      "arguments": [
+        {
+          "claim": "Psalm 102 is addressed to God and applied to Jesus.",
+          "detail": "The psalm praises the Lord who founded the earth and outlasts creation. Hebrews quotes it as the Father addressing the Son. That is not pattern-matching. It is an identity claim drawn from Scripture's own words.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 102,
+              "verse_start": 25,
+              "verse_end": 27,
+              "reference": "Psalm 102:25-27"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 13,
+              "reference": "Hebrews 1:5-13"
+            }
+          ]
+        },
+        {
+          "claim": "The chain assumes a unified scriptural voice.",
+          "detail": "The author introduces quotations as God speaking, across centuries and genres, in one argument. Canonical readers see the hermeneutic on display: one divine author, one story, converging on the Son.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 13,
+              "reference": "Hebrews 1:5-13"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the escalation reply: canonical readers accept escalation and ask what grounds it. If the psalms only meant Davidic kings and God separately, their convergence on Jesus is either apostolic creativity or designed significance. Hebrews presents it as the latter, and canonical reading simply believes the author about his own Bible."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "huios",
+      "language": "Greek",
+      "original": "υἱός",
+      "note": "Son. Hebrews 1 is built on sonship texts: the king as God's son, and Jesus as the Son in a unique sense. The movement between those uses is the interpretive question."
+    },
+    {
+      "term": "angelos",
+      "language": "Greek",
+      "original": "ἄγγελος",
+      "note": "Angel or messenger. The chapter's argument is the Son's superiority to angels, pursued entirely through Old Testament quotation."
+    }
+  ],
+  "sources": [
+    {
+      "author": "D. A. Carson and G. K. Beale",
+      "title": "Commentary on the New Testament Use of the Old Testament",
+      "year": 2007,
+      "note": "Edited volume examining each New Testament quotation and allusion in context."
+    },
+    {
+      "author": "G. K. Beale",
+      "title": "The Right Doctrine from the Wrong Texts?",
+      "year": 1994,
+      "note": "Essays on how the New Testament uses the Old, edited by Beale."
+    },
+    {
+      "author": "Kevin J. Vanhoozer",
+      "title": "Is There a Meaning in This Text?",
+      "year": 1998,
+      "note": "A defense of determinate textual meaning that also engages canonical questions."
+    }
+  ],
+  "related_entries": [
+    "literal-grammatical-historical-vs-canonical-theological/daniel-9-24-27",
+    "literal-grammatical-historical-vs-canonical-theological/galatians-4-21-31",
+    "literal-grammatical-historical-vs-canonical-theological/genesis-3-15",
+    "literal-grammatical-historical-vs-canonical-theological/isaiah-7-14"
+  ]
+}

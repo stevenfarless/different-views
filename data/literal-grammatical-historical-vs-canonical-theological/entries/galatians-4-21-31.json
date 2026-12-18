@@ -1,0 +1,134 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological/galatians-4-21-31",
+  "schema_version": "0.3.0",
+  "topic": "literal-grammatical-historical-vs-canonical-theological",
+  "status": "draft",
+  "version": 1,
+  "title": "Hagar and Sarah: Paul's allegory",
+  "passages": [
+    {
+      "book": "GAL",
+      "book_slug": "galatians",
+      "chapter": 4,
+      "verse_start": 21,
+      "verse_end": 31,
+      "reference": "Galatians 4:21-31"
+    }
+  ],
+  "question": "Paul says the story of Hagar and Sarah is spoken allegorically, mapping the two women onto two covenants. Is Paul modeling a method ordinary readers should use, or making an inspired, one-off argument from a pattern he identifies?",
+  "framing": "Paul, arguing against requiring Gentile believers to keep the law, reads Abraham's two sons as two covenants: Hagar with Sinai and slavery, Sarah with promise and freedom. He uses the word allegory himself. The entry asks what that authorizes.",
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "Paul identifies a correspondence grounded in the Genesis narrative itself: slave and free, flesh and promise. His allegory is disciplined by the text's own contrasts and by his apostolic authority. It does not license free allegorizing by later readers.",
+      "arguments": [
+        {
+          "claim": "The contrasts are already in Genesis.",
+          "detail": "Hagar is a slave, Sarah is free. Ishmael is born by human effort, Isaac by promise. Paul maps contrasts the narrative itself establishes, which is typology under textual control, not invention.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 4,
+              "verse_start": 21,
+              "verse_end": 31,
+              "reference": "Galatians 4:21-31"
+            }
+          ]
+        },
+        {
+          "claim": "Paul's authority is not transferable as method.",
+          "detail": "An apostle settling a gospel crisis can draw a correspondence with binding force. Ordinary readers claiming the same freedom for their own allegories is a different act, and church history shows where uncontrolled allegory leads.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 4,
+              "verse_start": 21,
+              "verse_end": 31,
+              "reference": "Galatians 4:21-31"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that Paul models canonical reading: the LGH reader agrees Paul reads canonically here. The question is the controls. If the control is apostolic inspiration, imitation must be modest. If the control is textual pattern, then the pattern must be shown, which is exactly the grammatical-historical demand."
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "Paul shows that Scripture's narratives carry covenantal significance beyond their surface. The Hagar and Sarah story really does map onto Sinai and the new covenant within God's one story. Readers are meant to learn this way of reading, with discipline.",
+      "arguments": [
+        {
+          "claim": "Paul argues from the allegory as proof.",
+          "detail": "He does not offer the reading as decoration. It carries his conclusion: cast out the slave woman. Scripture's deeper pattern is doing argumentative work, which means it belongs to the text's significance, not the preacher's creativity.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 4,
+              "verse_start": 21,
+              "verse_end": 31,
+              "reference": "Galatians 4:21-31"
+            }
+          ]
+        },
+        {
+          "claim": "The mapping fits the canon's covenant structure.",
+          "detail": "Sinai as slavery and promise as freedom is Paul's argument across Galatians 3-4 and Romans. The allegory crystallizes a canonical pattern rather than imposing a foreign one.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the one-off authority reply: canonical readers agree allegory needs controls and that Paul's authority is unique. They argue the control Paul displays is pattern fidelity to the canon's own covenant structure, and that is learnable. Refusing to learn it, they say, leaves readers unable to explain why Paul's argument should persuade anyone."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "allegoreo",
+      "language": "Greek",
+      "original": "ἀλληγορέω",
+      "note": "To speak allegorically. Paul's own word for what he is doing in Galatians 4:24. The debate is over what kind of allegory this is and whether it may be imitated."
+    },
+    {
+      "term": "diatheke",
+      "language": "Greek",
+      "original": "διαθήκη",
+      "note": "Covenant. Paul says the two women are two covenants. The claim that persons in a narrative can embody covenants is central to canonical reading."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Richard B. Hays",
+      "title": "Echoes of Scripture in the Letters of Paul",
+      "year": 1989,
+      "note": "A study of Paul's scriptural echoes and their theological force."
+    },
+    {
+      "author": "Walter C. Kaiser Jr. and Moises Silva",
+      "title": "An Introduction to Biblical Hermeneutics: The Search for Meaning",
+      "year": 2007,
+      "note": "A leading statement of grammatical-historical interpretation."
+    },
+    {
+      "author": "D. A. Carson and G. K. Beale",
+      "title": "Commentary on the New Testament Use of the Old Testament",
+      "year": 2007,
+      "note": "Edited volume examining each New Testament quotation and allusion in context."
+    }
+  ],
+  "related_entries": [
+    "literal-grammatical-historical-vs-canonical-theological/psalm-22-1-18",
+    "literal-grammatical-historical-vs-canonical-theological/daniel-9-24-27",
+    "literal-grammatical-historical-vs-canonical-theological/hebrews-1-5-13",
+    "literal-grammatical-historical-vs-canonical-theological/genesis-3-15"
+  ]
+}

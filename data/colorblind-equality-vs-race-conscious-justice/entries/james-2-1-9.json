@@ -1,0 +1,134 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/james-2-1-9",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "Partiality in the assembly",
+  "passages": [
+    {
+      "book": "JAS",
+      "book_slug": "james",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 9,
+      "reference": "James 2:1-9"
+    }
+  ],
+  "question": "James condemns seating the rich man well and the poor man poorly. Is this a general ban on group-conscious treatment, or a condemnation of status favoritism that can also indict racial patterns in church life?",
+  "framing": "James addresses partiality based on visible status, gold ring and fine clothing against shabby clothing. Race is not his example. Both sides apply the passage by analogy, and the honesty of the analogy is part of what is being tested.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "James gives the principle: do not judge by visible status. Applying it to race is direct. A church that assigns honor, credibility, or opportunity by racial identity commits the sin James names, whatever the intention.",
+      "arguments": [
+        {
+          "claim": "The sin is judging by appearance and group markers.",
+          "detail": "James calls his readers judges with evil thoughts for sorting people by visible status. Racial sorting in church life, even for stated good ends, judges by a visible marker rather than by the person.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 2,
+              "verse_start": 1,
+              "verse_end": 9,
+              "reference": "James 2:1-9"
+            }
+          ]
+        },
+        {
+          "claim": "The royal law is love of neighbor as self.",
+          "detail": "James grounds the prohibition in love of neighbor. That love treats the neighbor as a self, a person, not as a representative of a racial category with assigned guilt or innocence.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 2,
+              "verse_start": 8,
+              "verse_end": 9,
+              "reference": "James 2:8-9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the analogy from wealth to race: colorblind writers accept the analogy and turn it consistently. If honoring the rich over the poor is partiality, then adjusting honor or standards by race is partiality too. The principle does not change with the beneficiary."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "James condemns favoritism that tracks social power. Where racial patterns determine who is honored, heard, trusted, and led, James 2 indicts the church that refuses to examine them. Noticing the pattern is how the sin is found and repented of.",
+      "arguments": [
+        {
+          "claim": "Partiality in James follows the lines of social honor.",
+          "detail": "The rich are honored because wealth carries status. In settings where race carries status, the same sin operates along racial lines. Race-conscious examination is the diagnostic James's command requires.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 2,
+              "verse_start": 1,
+              "verse_end": 9,
+              "reference": "James 2:1-9"
+            }
+          ]
+        },
+        {
+          "claim": "God has chosen the poor, James says.",
+          "detail": "James reminds readers that God chose those poor in the world to be rich in faith, and the assembly dishonors them. Divine election of the lowly rebukes churches whose common life mirrors the world's ranking, including racial ranking.",
+          "references": [
+            {
+              "book": "JAS",
+              "book_slug": "james",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 7,
+              "reference": "James 2:5-7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the consistent-analogy reply: race-conscious writers distinguish diagnosing a pattern from favoring a party. Examining whether honor tracks race, and correcting proven exclusion, aims at the impartiality James commands. They grant that remedies which themselves assign honor by race would fall under James's condemnation, and must be justified on other grounds or abandoned."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "prosopolempsia",
+      "language": "Greek",
+      "original": "προσωπολημψία",
+      "note": "Partiality, literally receiving the face. James 2:1 forbids holding faith with partiality. It is the New Testament counterpart to the Hebrew idiom in Leviticus 19:15."
+    },
+    {
+      "term": "nomos basilikos",
+      "language": "Greek",
+      "original": "νόμος βασιλικός",
+      "note": "Royal law. James's name for love your neighbor as yourself, the standard by which partiality is judged sin."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Jemar Tisby",
+      "title": "The Color of Compromise",
+      "year": 2019,
+      "note": "A history of the American church's complicity in racism, arguing for race-conscious repair."
+    },
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    },
+    {
+      "author": "George Yancey",
+      "title": "Beyond Racial Gridlock: Embracing Mutual Responsibility",
+      "year": 2006,
+      "note": "A mediating Christian proposal criticizing both strict colorblindness and one-sided responsibility."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/acts-17-26",
+    "colorblind-equality-vs-race-conscious-justice/galatians-3-26-29",
+    "colorblind-equality-vs-race-conscious-justice/revelation-7-9-10",
+    "colorblind-equality-vs-race-conscious-justice/genesis-1-26-28"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological/daniel-9-24-27",
+  "schema_version": "0.3.0",
+  "topic": "literal-grammatical-historical-vs-canonical-theological",
+  "status": "draft",
+  "version": 1,
+  "title": "Seventy weeks: decree, Messiah, and desolation",
+  "passages": [
+    {
+      "book": "DAN",
+      "book_slug": "daniel",
+      "chapter": 9,
+      "verse_start": 24,
+      "verse_end": 27,
+      "reference": "Daniel 9:24-27"
+    }
+  ],
+  "question": "Daniel's seventy weeks are read with detailed chronology by some and as symbolic, pattern-shaped prophecy by others. How much weight should the original historical setting and the numbers themselves carry against the passage's place in the canon's larger story?",
+  "framing": "Gabriel answers Daniel's prayer about Jeremiah's seventy years with seventy weeks, decreed to finish transgression and anoint a most holy place, with an anointed one cut off and desolation following. Few passages generate more competing timelines. The methodological question is what kind of text this is.",
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "The passage gives a structured chronology anchored to a decree to restore Jerusalem. Grammar, numbers, and historical reference are the controls. Readings should be tested by whether their decree, dates, and divisions match the text's own terms.",
+      "arguments": [
+        {
+          "claim": "The numbers are presented as a timetable.",
+          "detail": "Seven weeks, sixty-two weeks, and one week structure the prophecy, tied to a datable decree. An interpretation that treats the numbers as free symbols discards the form in which the revelation was given.",
+          "references": [
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 9,
+              "verse_start": 24,
+              "verse_end": 27,
+              "reference": "Daniel 9:24-27"
+            }
+          ]
+        },
+        {
+          "claim": "The original audience needed a real answer.",
+          "detail": "Daniel prayed about a concrete exile and a concrete promise in Jeremiah. The answer's meaning for him and his generation anchors interpretation. Later application must build on that anchor, not float free of it.",
+          "references": [
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 9,
+              "verse_start": 24,
+              "verse_end": 27,
+              "reference": "Daniel 9:24-27"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To canonical readings that find the weeks fulfilled in Christ's death and Jerusalem's fall: the LGH reader may reach similar conclusions, but insists they be reached by chronology and grammar. Where timelines require gaps or redefinitions the text does not signal, the method protests, whoever proposes them."
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "The seventy weeks are sabbath-shaped symbolism: seventy sevens answering Jeremiah's seventy years and Israel's neglected sabbaths. The passage's theological payload, atonement, an anointed one cut off, and desolation, is fulfilled in Christ and the judgment on Jerusalem, whether or not a precise calendar can be reconstructed.",
+      "arguments": [
+        {
+          "claim": "The number is theologically loaded before it is chronological.",
+          "detail": "Seventy weeks of years echoes the sabbath cycles of Leviticus and the exile's stated cause. A canonical reading hears that resonance first and treats exact date-setting with caution.",
+          "references": [
+            {
+              "book": "LEV",
+              "book_slug": "leviticus",
+              "chapter": 26,
+              "verse_start": 34,
+              "verse_end": 35,
+              "reference": "Leviticus 26:34-35"
+            },
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 9,
+              "verse_start": 24,
+              "verse_end": 27,
+              "reference": "Daniel 9:24-27"
+            }
+          ]
+        },
+        {
+          "claim": "Jesus himself takes up Daniel's desolation language.",
+          "detail": "In Matthew 24 Jesus warns of the abomination of desolation spoken of by Daniel. The New Testament's use directs readers to fulfillment in the events around Jesus and Jerusalem's fall, which canonical reading follows.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 24,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Matthew 24:15-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the timetable argument: canonical readers reply that apocalyptic genre regularly uses numbers symbolically, so genre discipline itself warns against calendar precision. The passage can be historically anchored and theologically patterned at once, and forcing it into a date chart has produced centuries of failed predictions, which is evidence about the method."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "shavuim",
+      "language": "Hebrew",
+      "original": "שָׁבֻעִים",
+      "note": "Weeks, or sevens. Seventy sevens can be read as 490 years or as a symbolic completeness. The genre judgment made about this word drives most readings of the passage."
+    },
+    {
+      "term": "mashiach",
+      "language": "Hebrew",
+      "original": "מָשִׁיחַ",
+      "note": "Anointed one. Daniel speaks of an anointed one cut off. Whether this is a priest, a king, or ultimately Christ is argued from context and canon together."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Walter C. Kaiser Jr. and Moises Silva",
+      "title": "An Introduction to Biblical Hermeneutics: The Search for Meaning",
+      "year": 2007,
+      "note": "A leading statement of grammatical-historical interpretation."
+    },
+    {
+      "author": "G. K. Beale",
+      "title": "The Right Doctrine from the Wrong Texts?",
+      "year": 1994,
+      "note": "Essays on how the New Testament uses the Old, edited by Beale."
+    },
+    {
+      "author": "Kevin J. Vanhoozer",
+      "title": "Is There a Meaning in This Text?",
+      "year": 1998,
+      "note": "A defense of determinate textual meaning that also engages canonical questions."
+    }
+  ],
+  "related_entries": [
+    "literal-grammatical-historical-vs-canonical-theological/hosea-11-1",
+    "literal-grammatical-historical-vs-canonical-theological/psalm-22-1-18",
+    "literal-grammatical-historical-vs-canonical-theological/galatians-4-21-31",
+    "literal-grammatical-historical-vs-canonical-theological/hebrews-1-5-13"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/acts-17-26",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "From one man, every nation",
+  "passages": [
+    {
+      "book": "ACT",
+      "book_slug": "acts",
+      "chapter": 17,
+      "verse_start": 26,
+      "verse_end": 26,
+      "reference": "Acts 17:26"
+    }
+  ],
+  "question": "Paul tells Athens that God made from one man every nation of mankind. Does the unity of human origin support treating racial categories as morally irrelevant, or does it coexist with attention to how nations and groups have been treated?",
+  "framing": "Paul's Areopagus speech grounds human unity in common creation and God's ordering of times and boundaries. Both sides cite it against racial hierarchy. They differ over what follows for present practice.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "One origin means one human family with no hierarchy of blood. Racial categories are human inventions layered over that unity, and justice should progressively refuse to govern by them.",
+      "arguments": [
+        {
+          "claim": "Common descent removes any basis for racial rank.",
+          "detail": "If every nation comes from one man, no group is closer to God by ancestry. Colorblind equality argues the fitting social expression is equal citizenship under rules that do not sort by race.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 17,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Acts 17:26-26"
+            }
+          ]
+        },
+        {
+          "claim": "The verse was used against scientific racism.",
+          "detail": "Christians historically cited Acts 17:26 against theories of separate racial origins and unequal worth. Its force is leveling, and colorblind writers argue that leveling should continue into law and church practice.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 17,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Acts 17:26-26"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the boundaries point: colorblind writers reply that God's ordering of nations in providence does not sanctify every human arrangement within them, including racial classification systems built by unjust laws. Providence describes God's governance, not approval of each structure."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "The same verse that teaches one origin also speaks of nations, times, and boundaries as real. Unity of origin condemns hierarchy. It does not require pretending that group histories and their effects do not exist.",
+      "arguments": [
+        {
+          "claim": "Nations remain real in Paul's sentence.",
+          "detail": "Paul does not dissolve nations into undifferentiated individuals. He says God determined their times and boundaries. Particular peoples and their histories are part of the created and providential order, to be dealt with truthfully.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 17,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Acts 17:26-26"
+            }
+          ]
+        },
+        {
+          "claim": "One family makes group injury a family matter.",
+          "detail": "If all peoples are one family, harm done to one branch through racial law is not someone else's problem. Race-conscious writers argue common origin strengthens, rather than weakens, obligations of repair.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 17,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Acts 17:26-26"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the leveling argument: race-conscious writers agree the verse levels worth. They distinguish leveling worth from ignoring treatment. A family that insists all children are equal while refusing to examine why one was systematically deprived has used unity language to avoid justice, on their account."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ethnos",
+      "language": "Greek",
+      "original": "ἔθνος",
+      "note": "Nation or people. Paul uses it for every nation from one man. The word covers peoples with shared ancestry and culture, which overlaps with but is not identical to modern racial categories."
+    },
+    {
+      "term": "haima",
+      "language": "Greek",
+      "original": "αἷμα",
+      "note": "Blood. Some manuscripts read made from one blood. Either way, the claim is common origin, historically used against theories of separate and unequal racial origins."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Stephen R. Haynes",
+      "title": "Noah's Curse: The Biblical Justification of American Slavery",
+      "year": 2002,
+      "note": "A history of how Genesis 9 was racialized to defend slavery."
+    },
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    },
+    {
+      "author": "Michael O. Emerson and Christian Smith",
+      "title": "Divided by Faith",
+      "year": 2000,
+      "note": "A sociological study of evangelicalism and race in America."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/deuteronomy-10-17-19",
+    "colorblind-equality-vs-race-conscious-justice/luke-10-25-37",
+    "colorblind-equality-vs-race-conscious-justice/galatians-3-26-29",
+    "colorblind-equality-vs-race-conscious-justice/james-2-1-9"
+  ]
+}

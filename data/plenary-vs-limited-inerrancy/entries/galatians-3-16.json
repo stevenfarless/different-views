@@ -1,0 +1,167 @@
+{
+  "id": "plenary-vs-limited-inerrancy/galatians-3-16",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "To your seed, singular",
+  "passages": [
+    {
+      "book": "GAL",
+      "book_slug": "galatians",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 16,
+      "reference": "Galatians 3:16"
+    }
+  ],
+  "question": "Paul argues from the singular 'seed' in the promise to Abraham that the promise points to Christ. Is this grammatical precision bearing theological weight, or an ancient rhetorical reading that shows how the apostles handled Scripture's details?",
+  "framing": "In plain terms: Paul writes that the promises were spoken to Abraham and to his seed, not seeds as of many, but seed as of one, who is Christ. In Genesis the word for seed or offspring is a collective noun, singular in form but usually meaning descendants as a group, as Paul himself uses it a few verses later for all who belong to Christ. Plenary inerrantists cite the argument as detail-level confidence. Limited inerrantists cite it as evidence that apostolic reading follows ancient rhetorical and typological conventions rather than modern grammatical precision.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "Paul's argument rests on the exact form of the promise. Scripture's wording, down to number, is trustworthy enough to carry the gospel's logic.",
+      "arguments": [
+        {
+          "claim": "The argument is explicitly grammatical.",
+          "detail": "Paul contrasts singular and plural and builds his conclusion on the singular. If the wording of Genesis were unreliable at that level, the argument he stakes the Galatians' freedom on would be built on sand.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Galatians 3:16"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 22,
+              "verse_start": 18,
+              "verse_end": 18,
+              "reference": "Genesis 22:18"
+            }
+          ]
+        },
+        {
+          "claim": "Christ as the seed is the promise's true referent.",
+          "detail": "Paul's point is theological: the blessing reaches the nations through the one descendant, and others become Abraham's seed by belonging to him, as verse 29 says. The singular serves that Christ-centered reading of the promise.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Galatians 3:16"
+            },
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "Galatians 3:29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: calling the argument rhetorical does not remove its dependence on the text's exact wording. Paul treats the form of the promise as given and meaningful, which is the plenary instinct in apostolic practice."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "Paul is reading typologically, as ancient Jewish interpreters did, not making a modern grammatical claim. The collective noun will not bear the precision argument built on it.",
+      "arguments": [
+        {
+          "claim": "Seed is a collective noun in Genesis.",
+          "detail": "The Hebrew and Greek words for offspring are singular in form and plural in sense throughout the promises, and Paul uses seed for the many in Galatians 3:29. A grammatical-precision reading of verse 16 contradicts the word's ordinary usage, including Paul's own.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Galatians 3:16"
+            },
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 29,
+              "verse_end": 29,
+              "reference": "Galatians 3:29"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 15,
+              "verse_start": 5,
+              "verse_end": 5,
+              "reference": "Genesis 15:5"
+            }
+          ]
+        },
+        {
+          "claim": "The argument's force is Christological, not grammatical.",
+          "detail": "Paul's real claim is that the promise finds its focus in Christ and extends to those in him. That theological reading stands on the whole Abraham story. Treating its rhetorical form as a guarantee of detail-level precision misreads the genre of apostolic argument.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 14,
+              "verse_end": 18,
+              "reference": "Galatians 3:14-18"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 4,
+              "verse_start": 13,
+              "verse_end": 13,
+              "reference": "Romans 4:13"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: if apostolic arguments follow ancient conventions of reading, then modern precision standards are the wrong measure for Scripture's own details too. Galatians 3:16 is evidence for the accommodation the limited account describes, at the heart of Paul's gospel argument."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "sperma",
+      "language": "Greek",
+      "original": "σπέρμα",
+      "note": "Seed or offspring, Paul's word in Galatians 3:16. It is a collective noun, singular in form and usually plural in meaning, which is why the verse is a test case: one side sees inspired grammatical precision, the other an ancient typological reading."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Benjamin B. Warfield",
+      "title": "The Inspiration and Authority of the Bible",
+      "year": 1948,
+      "note": "The classic Princeton formulation of plenary, verbal inspiration and inerrancy."
+    },
+    {
+      "author": "Peter Enns",
+      "title": "Inspiration and Incarnation: Evangelicals and the Problem of the Old Testament",
+      "year": 2005,
+      "note": "Argues inspiration works through genuinely human, ancient texts, phenomena included."
+    },
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/acts-7-14-16",
+    "plenary-vs-limited-inerrancy/2-timothy-3-16-17",
+    "plenary-vs-limited-inerrancy/john-10-35"
+  ]
+}

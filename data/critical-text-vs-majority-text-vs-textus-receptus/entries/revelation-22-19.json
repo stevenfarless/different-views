@@ -1,0 +1,211 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/revelation-22-19",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "Book of life or tree of life",
+  "passages": [
+    {
+      "book": "REV",
+      "book_slug": "revelation",
+      "chapter": 22,
+      "verse_start": 19,
+      "verse_end": 19,
+      "reference": "Revelation 22:19"
+    }
+  ],
+  "question": "In the warning at the end of Revelation, does God take away the offender's share in the tree of life or in the book of life?",
+  "framing": "In plain terms: the King James Version warns that God will take away a person's part out of the book of life. The Greek manuscripts, including the majority, read tree of life, matching verse 14. The received reading came from Erasmus, whose only manuscript of Revelation lacked the final leaves, so he translated the ending back into Greek from the Latin. This small variant is a large test case: it asks whether reception can sustain a reading that no known Greek manuscript of the passage originally supported.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "Tree of life is the original reading. Book of life entered the printed Greek text by back-translation from Latin.",
+      "arguments": [
+        {
+          "claim": "The Greek evidence reads tree of life.",
+          "detail": "Greek manuscripts across the tradition, early and late, read tree of life in verse 19, matching the tree of life in verse 14 and the promise in 2:7. Book of life is the Latin reading Erasmus rendered into Greek when his Revelation manuscript ran out.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Revelation 22:19"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Revelation 22:14"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Revelation 2:7"
+            }
+          ]
+        },
+        {
+          "claim": "The mechanism of the error is documented, not guessed.",
+          "detail": "Erasmus said his manuscript lacked the end of Revelation and that he supplied it from Latin. A reading with a known point of entry into the Greek printed tradition, and no prior Greek attestation, is a textbook secondary reading.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 18,
+              "verse_end": 19,
+              "reference": "Revelation 22:18-19"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the received-text case: this is the point where preservation through reception must either admit a correction or defend a reading known to have been created in 1516. If correction is allowed here, the received text is revisable in principle, and each reading returns to evidence."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "Tree of life is the majority reading. The majority method corrects the received text here because the Greek tradition is clear.",
+      "arguments": [
+        {
+          "claim": "The surviving Greek majority reads tree of life.",
+          "detail": "Majority-text and Byzantine editions print tree of life in verse 19. The received reading fails the majority test as plainly as Acts 8:37 and the Comma do, which shows again that majority text and received text are different positions.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Revelation 22:19"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Revelation 22:14"
+            }
+          ]
+        },
+        {
+          "claim": "Internal fit confirms the Greek evidence.",
+          "detail": "Verse 14 blesses those who may eat from the tree of life, and verse 19 warns of losing that share. The tree reading ties the chapter's ending together; book of life imports a phrase from elsewhere in Revelation.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Revelation 22:14"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Revelation 20:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the received-text case: a method that cannot correct a documented back-translation has made the printed edition, not the transmitted Greek text, the standard. To the critical case: agreement here rests on the Greek stream's testimony, not on eclectic preference."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "Book of life stands in the received text and the King James Version. The reading was carried by the Latin church and received by the Reformation churches, and reception is not overturned by a manuscript count.",
+      "arguments": [
+        {
+          "claim": "The Latin tradition behind the reading is ancient.",
+          "detail": "Book of life reflects the Latin transmission Erasmus used, not a reading he invented from nothing. On the preservation account, God kept the text through the whole church's use, Latin as well as Greek, and the Reformation churches received this form of the warning.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Revelation 22:19"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 20,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Revelation 20:15"
+            }
+          ]
+        },
+        {
+          "claim": "The sense is not in dispute, so the burden matters more than the variant.",
+          "detail": "Both readings warn of exclusion from the life God gives, and book of life is a thoroughly biblical phrase. Where doctrine is unaffected and reception is centuries old, displacing the received wording to satisfy reconstruction reverses the proper burden of proof.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 3,
+              "verse_start": 5,
+              "verse_end": 5,
+              "reference": "Revelation 3:5"
+            },
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 22,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Revelation 22:19"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical and majority cases: both treat the surviving Greek sample as the court of final appeal, which is the assumption under dispute. If preservation works through the church's received text, a Latin-carried reading received for centuries is not refuted by being absent from the Greek copies that happen to survive."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "xylon tes zoes",
+      "language": "Greek",
+      "original": "ξύλον τῆς ζωῆς",
+      "note": "Tree of life, the Greek phrase in verse 19 in the manuscript tradition. The received text's book of life is biblion tes zoes. The two phrases differ by one word, which is why the variant is small in size and large in what it tests."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Maurice A. Robinson",
+      "title": "The Case for Byzantine Priority, in The New Testament in the Original Greek: Byzantine Textform 2005",
+      "year": 2005,
+      "note": "The leading modern statement of Byzantine priority."
+    },
+    {
+      "author": "Edward F. Hills",
+      "title": "The King James Version Defended: A Christian View of the New Testament Manuscripts",
+      "year": 1984,
+      "note": "A defense of the received text on providential-preservation grounds."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/luke-22-43-44",
+    "critical-text-vs-majority-text-vs-textus-receptus/mark-16-9-20",
+    "critical-text-vs-majority-text-vs-textus-receptus/acts-8-37"
+  ]
+}

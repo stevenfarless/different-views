@@ -1,0 +1,167 @@
+{
+  "id": "plenary-vs-limited-inerrancy/2-timothy-3-16-17",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "All Scripture is God-breathed",
+  "passages": [
+    {
+      "book": "2TI",
+      "book_slug": "2-timothy",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 17,
+      "reference": "2 Timothy 3:16-17"
+    }
+  ],
+  "question": "When Paul says all Scripture is God-breathed and useful for teaching, does the God-breathed origin guarantee freedom from error in every affirmation, or does the stated usefulness define the scope of the guarantee?",
+  "framing": "In plain terms: this is the most quoted verse in the whole debate. Paul tells Timothy that the sacred writings make him wise for salvation, and that all Scripture is God-breathed and profitable for teaching, reproof, correction, and training in righteousness. Both sides start here. One reads God-breathed as a claim about the product's origin that settles its accuracy everywhere. The other reads the surrounding purpose clauses as defining what the breathing was for, and therefore what it guarantees.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "God-breathed Scripture cannot contain false affirmation. The verse grounds inerrancy in origin, and its scope is all Scripture.",
+      "arguments": [
+        {
+          "claim": "The claim is about origin, and origin determines character.",
+          "detail": "Theopneustos, God-breathed, says Scripture comes from God as breath from a speaker. Joined with the Bible's own statements that God cannot lie, the product of that breathing cannot affirm falsehood on any subject it addresses, incidental details included.",
+          "references": [
+            {
+              "book": "2TI",
+              "book_slug": "2-timothy",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "2 Timothy 3:16"
+            },
+            {
+              "book": "TIT",
+              "book_slug": "titus",
+              "chapter": 1,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Titus 1:2"
+            },
+            {
+              "book": "NUM",
+              "book_slug": "numbers",
+              "chapter": 23,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Numbers 23:19"
+            }
+          ]
+        },
+        {
+          "claim": "The scope is unqualified: all Scripture.",
+          "detail": "Paul does not say the salvific portions are God-breathed. The same unqualified scope appears in the psalmist's 'the entirety of your word is truth' and 'every word of God is flawless.' A category of incidental error has to be imported against the grain of these claims.",
+          "references": [
+            {
+              "book": "2TI",
+              "book_slug": "2-timothy",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 17,
+              "reference": "2 Timothy 3:16-17"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 119,
+              "verse_start": 160,
+              "verse_end": 160,
+              "reference": "Psalms 119:160"
+            },
+            {
+              "book": "PRO",
+              "book_slug": "proverbs",
+              "chapter": 30,
+              "verse_start": 5,
+              "verse_end": 5,
+              "reference": "Proverbs 30:5"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: purpose and accuracy are not competitors. A letter can be written to save and still be accurate in its details. The verse's usefulness clauses describe what Scripture does; the God-breathed clause describes what it is, and the doctrine rests on the second."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "The verse defines inspiration by its purpose: making people wise for salvation and training in righteousness. That purpose, not a guarantee about incidental detail, is what God-breathed secures.",
+      "arguments": [
+        {
+          "claim": "The context is purposive from start to finish.",
+          "detail": "Verse 15 says the writings make Timothy wise for salvation; verse 16 lists teaching, reproof, correction, and training; verse 17 aims at a person equipped for good work. Paul's own framing is functional. Reading a guarantee about ancient chronology or cosmology into it extends the claim beyond its stated aim.",
+          "references": [
+            {
+              "book": "2TI",
+              "book_slug": "2-timothy",
+              "chapter": 3,
+              "verse_start": 15,
+              "verse_end": 17,
+              "reference": "2 Timothy 3:15-17"
+            }
+          ]
+        },
+        {
+          "claim": "God-breathed does not by itself specify a mechanism or a precision standard.",
+          "detail": "The word says Scripture originates with God. It does not say whether God dictated, superintended, or worked through fully human authors in their own idiom and knowledge. The phenomena of the text, its ancient conventions and minor discrepancies, are data for how the breathing worked, not embarrassments to be explained away.",
+          "references": [
+            {
+              "book": "2TI",
+              "book_slug": "2-timothy",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "2 Timothy 3:16"
+            },
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 21,
+              "reference": "2 Peter 1:21"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: the deduction from God's truthfulness to errorless incidental detail needs a premise Paul does not supply here, that God intended to affirm those details. Scripture also accurately reports false speech, from Satan's lie to Job's friends, so even plenary inerrancy must distinguish what Scripture affirms from what it contains. Once that distinction is admitted, its extent is the real question, and this verse's purpose clauses are evidence for the narrower extent."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "theopneustos",
+      "language": "Greek",
+      "original": "θεόπνευστος",
+      "note": "God-breathed, Paul's word in 2 Timothy 3:16, found nowhere else in the New Testament. Both sides agree it claims divine origin for Scripture. They disagree over what that origin entails for incidental historical and numerical detail."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Benjamin B. Warfield",
+      "title": "The Inspiration and Authority of the Bible",
+      "year": 1948,
+      "note": "The classic Princeton formulation of plenary, verbal inspiration and inerrancy."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Biblical Inspiration",
+      "year": 1982,
+      "note": "A limited-inerrancy account from within evangelical scholarship."
+    },
+    {
+      "author": "International Council on Biblical Inerrancy",
+      "title": "The Chicago Statement on Biblical Inerrancy",
+      "year": 1978,
+      "note": "The modern plenary-inerrancy standard, including its qualifications about genre and the original manuscripts."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/galatians-3-16",
+    "plenary-vs-limited-inerrancy/2-peter-1-20-21",
+    "plenary-vs-limited-inerrancy/matthew-27-9-10"
+  ]
+}

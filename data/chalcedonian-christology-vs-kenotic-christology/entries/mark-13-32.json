@@ -1,0 +1,167 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/mark-13-32",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "Of that day or hour no one knows",
+  "passages": [
+    {
+      "book": "MRK",
+      "book_slug": "mark",
+      "chapter": 13,
+      "verse_start": 32,
+      "verse_end": 32,
+      "reference": "Mark 13:32"
+    }
+  ],
+  "question": "Jesus says that of the day or hour of the end no one knows, not even the Son, but only the Father. How can the omniscient Son not know?",
+  "framing": "In plain terms: this is the sharpest single text in the debate. Jesus states plainly that the Son does not know the day or hour. Both sides refuse to explain the words away. Chalcedonian Christology says the Son does not know according to his human nature, while knowing all things according to his divine nature, one person in two natures. Kenotic Christology says the statement describes the Son's actual conscious experience, made possible by his voluntary veiling of access to omniscience. The verse forces each model to show its working.",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "The Son does not know according to his human mind, and knows according to his divine nature. One person, two natures, each complete.",
+      "arguments": [
+        {
+          "claim": "Scripture predicates both knowledge and ignorance of Christ.",
+          "detail": "Jesus knows what is in man and knows all things, and also does not know the day. The two-natures account lets both sets of statements be true of the one person, each according to the relevant nature, without surrendering either.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 13,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Mark 13:32"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 2,
+              "verse_start": 24,
+              "verse_end": 25,
+              "reference": "John 2:24-25"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 16,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "John 16:30"
+            }
+          ]
+        },
+        {
+          "claim": "Ignorance in the human mind is real ignorance.",
+          "detail": "A complete human intellect genuinely does not know the day, and the Son experiences that limit through the mind he assumed. Nothing is pretended. What is denied is only that the divine nature was emptied or suspended to achieve it.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 13,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Mark 13:32"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 2,
+              "verse_start": 52,
+              "verse_end": 52,
+              "reference": "Luke 2:52"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: veiling access to omniscience at the personal level still describes a Son who, as a person, does not exercise what makes him God, and the line between veiled access and suspended attribute is thinner than the model admits. The classical distinction preserves both the ignorance and the deity without that risk."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "The Son's not knowing is the unified person's real experience. A Christ who consciously knew the day in a divine mind while saying he did not know fractures the person.",
+      "arguments": [
+        {
+          "claim": "Simultaneous conscious knowledge and ignorance split the person.",
+          "detail": "If the incarnate Son consciously knew the day through omniscience while consciously not knowing it humanly, his inner life is two-track in a way the Gospels never portray. Psychological unity requires genuinely veiled access during the incarnate life.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 13,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Mark 13:32"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Philippians 2:7"
+            }
+          ]
+        },
+        {
+          "claim": "The statement is unqualified and pastoral.",
+          "detail": "Jesus does not add according to my humanity. He places the Son alongside angels and humans in not knowing, over against the Father. Taking the words at face value, as the kenotic reading does, honors the text's plain force.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 13,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Mark 13:32"
+            },
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 1,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Acts 1:7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: according to the human nature may satisfy the formula, but it leaves the concrete question unanswered and risks a psychological dualism that borders on dividing the person. Functional kenosis keeps the deity while making the ignorance the Son's own experience."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ouden oiden",
+      "language": "Greek",
+      "original": "οὐδεὶς οἶδεν",
+      "note": "No one knows, Jesus' words in Mark 13:32, extended explicitly to the Son. The plainness of the statement is why this verse, more than any other, drives the debate about Christ's consciousness."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Donald Macleod",
+      "title": "The Person of Christ",
+      "year": 1998,
+      "note": "A Reformed defense of the two-natures doctrine against kenotic revisions."
+    },
+    {
+      "author": "C. Stephen Evans (editor)",
+      "title": "Exploring Kenotic Christology: The Self-Emptying of God",
+      "year": 2006,
+      "note": "Essays presenting and assessing modern kenotic models, functional forms included."
+    },
+    {
+      "author": "Oliver D. Crisp",
+      "title": "Divinity and Humanity: The Incarnation Reconsidered",
+      "year": 2007,
+      "note": "A careful analytical defense of the classical two-natures account, including the krypsis distinction."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/luke-2-52",
+    "chalcedonian-christology-vs-kenotic-christology/hebrews-4-15",
+    "chalcedonian-christology-vs-kenotic-christology/matthew-4-1-11"
+  ]
+}

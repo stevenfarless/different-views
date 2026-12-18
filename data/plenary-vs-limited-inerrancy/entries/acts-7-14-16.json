@@ -1,0 +1,175 @@
+{
+  "id": "plenary-vs-limited-inerrancy/acts-7-14-16",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "Stephen's numbers and the tomb at Shechem",
+  "passages": [
+    {
+      "book": "ACT",
+      "book_slug": "acts",
+      "chapter": 7,
+      "verse_start": 14,
+      "verse_end": 16,
+      "reference": "Acts 7:14-16"
+    }
+  ],
+  "question": "Stephen's speech gives seventy-five souls for Jacob's family, where the Hebrew Genesis gives seventy, and places the patriarchs' burial at Shechem in a tomb Abraham bought. Is Stephen using the Greek text and compressing history, or does his speech contain inaccuracies Luke faithfully recorded?",
+  "framing": "In plain terms: Stephen's defense rehearses Israel's history at speed. He says Joseph summoned Jacob and seventy-five persons in all, that Jacob and the fathers died and were carried to Shechem, and laid in the tomb Abraham bought from the sons of Hamor. The Hebrew text of Genesis counts seventy persons and has Jacob, not Abraham, buy the Shechem plot, while the patriarchs' burials are divided between Hebron and Shechem. The Greek Old Testament counts seventy-five. This entry tests both the phenomena and a further question: what inerrancy claims about a speech Scripture reports.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "Stephen follows the Greek text his hearers knew and compresses a long history into a speech. Neither feature is an error by the standards of the genre.",
+      "arguments": [
+        {
+          "claim": "Seventy-five is the Septuagint's count.",
+          "detail": "The Greek Genesis and Exodus count seventy-five persons, and Stephen, a Greek-speaking Jew addressing a Greek-influenced audience, uses the number from the Scriptures as he read them. Citing the received text of one's community is not a false affirmation.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 7,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "Acts 7:14"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 46,
+              "verse_start": 27,
+              "verse_end": 27,
+              "reference": "Genesis 46:27"
+            },
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 5,
+              "reference": "Exodus 1:5"
+            }
+          ]
+        },
+        {
+          "claim": "Compression is the speech's method throughout.",
+          "detail": "Stephen telescopes generations in a few verses, merging the Shechem purchase and burials into one notice. Ancient speeches and histories summarize this way, and Luke accurately reports the speech Stephen gave, which is what Acts affirms.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 7,
+              "verse_start": 15,
+              "verse_end": 16,
+              "reference": "Acts 7:15-16"
+            },
+            {
+              "book": "JOS",
+              "book_slug": "joshua",
+              "chapter": 24,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Joshua 24:32"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: scoring a compressed speech against modern archival standards repeats the anachronism both sides claim to avoid. Between the Greek count and speech compression, the phenomena here are explained without authorial error."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "Stephen's details do not all match the Old Testament record, and Luke's faithful report of the speech does not convert its inaccuracies into affirmations. That distinction is the limited account working as intended.",
+      "arguments": [
+        {
+          "claim": "The burial notice conflates distinct traditions.",
+          "detail": "Genesis buries Jacob and the patriarchs at Hebron in the cave Abraham bought, and Joseph's bones at Shechem in the plot Jacob bought. Stephen merges them into one tomb at Shechem bought by Abraham. That is a conflation, however understandable in an extempore speech.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 7,
+              "verse_start": 15,
+              "verse_end": 16,
+              "reference": "Acts 7:15-16"
+            },
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 49,
+              "verse_start": 29,
+              "verse_end": 32,
+              "reference": "Genesis 49:29-32"
+            },
+            {
+              "book": "JOS",
+              "book_slug": "joshua",
+              "chapter": 24,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Joshua 24:32"
+            }
+          ]
+        },
+        {
+          "claim": "Reported speech is not endorsed detail.",
+          "detail": "Scripture accurately reports Satan's lies and Job's friends' bad theology without affirming them. Likewise Luke affirms that Stephen spoke as recorded and that his theological charge stands, without guaranteeing every number and name in a rapid historical survey.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 7,
+              "verse_start": 14,
+              "verse_end": 16,
+              "reference": "Acts 7:14-16"
+            },
+            {
+              "book": "JOB",
+              "book_slug": "job",
+              "chapter": 42,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Job 42:7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: the Septuagint explains the number but not the tomb, and compression explains brevity but not conflation. The limited account can honor Stephen's martyrdom and Luke's reporting without requiring the speech's every detail to be exact."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "hebdomēkonta pente",
+      "language": "Greek",
+      "original": "ἑβδομήκοντα πέντε",
+      "note": "Seventy-five, Stephen's count of Jacob's household, matching the Greek Old Testament against the Hebrew seventy. The difference is a reminder that the apostles read a Greek Bible whose text sometimes differed from the Hebrew, a fact both doctrines must accommodate."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Biblical Inspiration",
+      "year": 1982,
+      "note": "A limited-inerrancy account from within evangelical scholarship."
+    },
+    {
+      "author": "Norman L. Geisler (editor)",
+      "title": "Inerrancy",
+      "year": 1980,
+      "note": "A multi-author defense of plenary inerrancy and its entailments."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/mark-2-25-26",
+    "plenary-vs-limited-inerrancy/galatians-3-16",
+    "plenary-vs-limited-inerrancy/matthew-5-17-18"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "plenary-vs-limited-inerrancy/matthew-27-9-10",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "Spoken by Jeremiah the prophet",
+  "passages": [
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 27,
+      "verse_start": 9,
+      "verse_end": 10,
+      "reference": "Matthew 27:9-10"
+    }
+  ],
+  "question": "Matthew attributes the thirty pieces of silver and the potter's field to Jeremiah, though the wording comes mainly from Zechariah. Is this an ancient composite citation, or a mistaken attribution that a limited account of inerrancy can absorb?",
+  "framing": "In plain terms: after Judas returns the thirty pieces of silver, Matthew says the priests bought the potter's field, fulfilling what was spoken by Jeremiah the prophet, and then quotes words drawn chiefly from Zechariah 11, with echoes of Jeremiah's potter and field passages. This is the classic test case for the phenomena: a named attribution that does not match the main source. Plenary inerrantists explain it by ancient citation conventions. Limited inerrantists call it a minor authorial inaccuracy and ask what work the explanations are doing.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "Matthew is using the recognized convention of composite quotation, naming the major or first prophet of the collection. The attribution is conventional, not false.",
+      "arguments": [
+        {
+          "claim": "Jeremiah's themes are genuinely in the quotation.",
+          "detail": "The potter, the field, and the price of blood run through Jeremiah 18, 19, and 32 as well as Zechariah 11. Matthew weaves them into one fulfillment notice, as ancient writers regularly combined related texts under one name.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 27,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Matthew 27:9-10"
+            },
+            {
+              "book": "JER",
+              "book_slug": "jeremiah",
+              "chapter": 19,
+              "verse_start": 1,
+              "verse_end": 13,
+              "reference": "Jeremiah 19:1-13"
+            },
+            {
+              "book": "ZEC",
+              "book_slug": "zechariah",
+              "chapter": 11,
+              "verse_start": 12,
+              "verse_end": 13,
+              "reference": "Zechariah 11:12-13"
+            }
+          ]
+        },
+        {
+          "claim": "Naming the leading prophet was an accepted convention.",
+          "detail": "Jeremiah headed the prophetic collection in some arrangements, and Mark 1:2-3 similarly attributes a composite quotation, including Malachi, to Isaiah. A convention the first readers recognized cannot be scored as an error by later standards.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 1,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "Mark 1:2-3"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 27,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Matthew 27:9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: judging an ancient composite citation by modern footnote standards is the anachronism limited inerrancy itself warns against. Genre and convention, which both sides invoke, explain this case without positing authorial error."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "The attribution is, on its face, mistaken: the words are Zechariah's. A limited account can say so plainly and lose nothing of Matthew's theological point.",
+      "arguments": [
+        {
+          "claim": "The quoted wording tracks Zechariah, not Jeremiah.",
+          "detail": "Thirty pieces of silver and the potter come from Zechariah 11:12-13. Jeremiah supplies background themes, but Matthew says the words were spoken by Jeremiah. The simplest reading is that Matthew, writing from memory or a source, attached the wrong name.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 27,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Matthew 27:9-10"
+            },
+            {
+              "book": "ZEC",
+              "book_slug": "zechariah",
+              "chapter": 11,
+              "verse_start": 12,
+              "verse_end": 13,
+              "reference": "Zechariah 11:12-13"
+            }
+          ]
+        },
+        {
+          "claim": "The rescue explanations cost more than the admission.",
+          "detail": "Composite-citation and scroll-order theories are possible but unverifiable, and they must be repeated across a series of similar cases. A doctrine that needs a permanent harmonization project is being driven by the prior commitment, not by the texts as they present themselves.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 27,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Matthew 27:9-10"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 1,
+              "verse_start": 2,
+              "verse_end": 3,
+              "reference": "Mark 1:2-3"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: the theological point, that Judas's blood money fulfilled Scripture's pattern, stands untouched on the limited account. What falls is only the claim that the attribution detail must be exact, and insisting on it makes the doctrine hostage to every such case."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "kerameus",
+      "language": "Greek",
+      "original": "κεραμεύς",
+      "note": "Potter, in Matthew's potter's field and Zechariah's potter. The shared word links the two prophets' passages, which is why one side sees a deliberate composite and the other sees a memory slip between similar texts."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    },
+    {
+      "author": "Peter Enns",
+      "title": "Inspiration and Incarnation: Evangelicals and the Problem of the Old Testament",
+      "year": 2005,
+      "note": "Argues inspiration works through genuinely human, ancient texts, phenomena included."
+    },
+    {
+      "author": "Norman L. Geisler (editor)",
+      "title": "Inerrancy",
+      "year": 1980,
+      "note": "A multi-author defense of plenary inerrancy and its entailments."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/john-10-35",
+    "plenary-vs-limited-inerrancy/mark-2-25-26",
+    "plenary-vs-limited-inerrancy/2-timothy-3-16-17"
+  ]
+}

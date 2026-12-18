@@ -1,0 +1,159 @@
+{
+  "id": "plenary-vs-limited-inerrancy/john-10-35",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "Scripture cannot be broken",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 10,
+      "verse_start": 34,
+      "verse_end": 36,
+      "reference": "John 10:34-36"
+    }
+  ],
+  "question": "When Jesus argues from the word 'gods' in Psalm 82 and adds that Scripture cannot be broken, does his argument require plenary inerrancy, or does it show Scripture's theological reliability for the point at hand?",
+  "framing": "In plain terms: accused of blasphemy for calling himself God's Son, Jesus replies that Scripture itself called certain human judges gods, and Scripture cannot be broken, cannot be annulled or set aside. His argument hangs on one word of one psalm. Plenary inerrantists treat this as Jesus' own doctrine of Scripture in miniature. Limited inerrantists treat it as a theological argument whose force both sides can affirm without settling the status of incidental detail.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "Jesus builds an argument on a single word and states the principle behind it: Scripture cannot be broken. That is plenary confidence in action.",
+      "arguments": [
+        {
+          "claim": "The argument only works if the wording is authoritative.",
+          "detail": "If Psalm 82's 'gods' were a loose or erroneous expression, Jesus' reply collapses. He treats the psalm's exact word as a fixed point his opponents must reckon with, then generalizes: Scripture cannot be broken.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 34,
+              "verse_end": 36,
+              "reference": "John 10:34-36"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 82,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Psalms 82:6"
+            }
+          ]
+        },
+        {
+          "claim": "The principle is stated without qualification.",
+          "detail": "Jesus does not say Scripture's teaching cannot be broken while its details may err. The unqualified form matches the unqualified claims of Psalm 119 and Proverbs 30, and limiting it requires a distinction the text does not make.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 35,
+              "verse_end": 35,
+              "reference": "John 10:35"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 119,
+              "verse_start": 160,
+              "verse_end": 160,
+              "reference": "Psalms 119:160"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: the distinction between theological assertions and incidental details is nowhere marked in Jesus' practice. He argues from tense, from single words, from smallest letters. A doctrine of Scripture should be able to say why its Lord's use of Scripture looks plenary if the reality is limited."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "Jesus demonstrates Scripture's reliability for theological argument. The scope of his confidence is the scope of his argument, and that argument is about his sonship, not about incidental detail.",
+      "arguments": [
+        {
+          "claim": "The argument is theological from first to last.",
+          "detail": "Jesus is defending his claim to be God's Son from a psalm about judged rulers. Showing that this text can bear that theological weight does not address whether a chronicler's regnal age or a Gospel's attribution is exact.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 34,
+              "verse_end": 38,
+              "reference": "John 10:34-38"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 82,
+              "verse_start": 6,
+              "verse_end": 7,
+              "reference": "Psalms 82:6-7"
+            }
+          ]
+        },
+        {
+          "claim": "Cannot be broken means cannot be annulled, a claim about authority.",
+          "detail": "The verb speaks of loosing or setting aside. Jesus asserts Scripture's binding authority against his opponents' charge. Limited inerrancy affirms that authority fully for Scripture's intended teaching; the verse does not define the teaching's boundary.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 35,
+              "verse_end": 35,
+              "reference": "John 10:35"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 18,
+              "reference": "Matthew 5:17-18"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: moving from 'Jesus argues theologically from a word' to 'every incidental assertion in Scripture is errorless' is a large inferential step, and the reported-speech cases show some such distinctions are unavoidable. The question remains where the line falls, and this verse does not draw it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "lythenai",
+      "language": "Greek",
+      "original": "λυθῆναι",
+      "note": "To be loosed, broken, or annulled, in Jesus' saying that Scripture cannot be broken. The word is about authority that cannot be set aside. Whether it also guarantees the accuracy of every incidental detail is the disputed extension."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Norman L. Geisler (editor)",
+      "title": "Inerrancy",
+      "year": 1980,
+      "note": "A multi-author defense of plenary inerrancy and its entailments."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Biblical Inspiration",
+      "year": 1982,
+      "note": "A limited-inerrancy account from within evangelical scholarship."
+    },
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/matthew-5-17-18",
+    "plenary-vs-limited-inerrancy/matthew-27-9-10",
+    "plenary-vs-limited-inerrancy/galatians-3-16"
+  ]
+}

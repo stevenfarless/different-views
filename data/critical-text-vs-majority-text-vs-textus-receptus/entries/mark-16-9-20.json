@@ -1,0 +1,211 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/mark-16-9-20",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "The longer ending of Mark",
+  "passages": [
+    {
+      "book": "MRK",
+      "book_slug": "mark",
+      "chapter": 16,
+      "verse_start": 9,
+      "verse_end": 20,
+      "reference": "Mark 16:9-20"
+    }
+  ],
+  "question": "Did Mark's Gospel originally end at 16:8 with the women fleeing the empty tomb in fear, or did it continue with the resurrection appearances and commission in verses 9-20?",
+  "framing": "In plain terms: two endings of Mark circulate in the manuscripts. The earliest complete Greek copies end at 16:8, mid-scene, with the women afraid and saying nothing. Most later copies continue with twelve more verses covering appearances of the risen Jesus, the Great Commission, and the ascension. Both the majority text and the received text include the longer ending; critical editions usually print it in brackets as probably not Mark's own writing. The question is not whether the events happened, since other Gospels report them, but whether these verses stood in Mark as first published.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "The longer ending is an early and valued addition, but probably not part of Mark's Gospel as written. Critical editions keep it visible in brackets rather than deleting it.",
+      "arguments": [
+        {
+          "claim": "The earliest complete Greek witnesses end at 16:8, and early writers knew copies without the longer ending.",
+          "detail": "Codex Sinaiticus and Codex Vaticanus, the oldest complete Greek copies of Mark, both stop at verse 8, and Vaticanus leaves blank space after it. Eusebius and Jerome report that most copies known to them lacked verses 9-20. A shorter alternative ending also circulated, which fits a Gospel felt to end too abruptly and supplied with completions.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "Mark 16:8"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 9,
+              "verse_end": 20,
+              "reference": "Mark 16:9-20"
+            }
+          ]
+        },
+        {
+          "claim": "The style and joins look like a patchwork summary rather than Mark's writing.",
+          "detail": "Verse 9 reintroduces Mary Magdalene as if she were new, though she appeared in 15:40 and 16:1, and the vocabulary and sentence patterns differ from the rest of Mark. The passage reads like a digest of appearance traditions also found in Luke and John, assembled to close the story.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 15,
+              "verse_start": 40,
+              "verse_end": 40,
+              "reference": "Mark 15:40"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "Mark 16:1"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Mark 16:9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the majority and received-text case: broad later use proves the passage was received early and widely, and critical editors grant its antiquity. Reception alone cannot show Mark wrote it, when the earliest Greek copies, the alternative ending, and the internal seams point the other way. Bracketing keeps the text before the church while marking the doubt honestly."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "The longer ending belongs to the text. Its dominance across the Greek tradition, with ancient support behind it, outweighs the silence of two early codices from one region.",
+      "arguments": [
+        {
+          "claim": "The passage dominates the surviving Greek tradition and was known very early.",
+          "detail": "The overwhelming majority of Greek manuscripts include verses 9-20, and Irenaeus, writing in the second century, already quotes verse 19 as Mark's. A reading that widespread and that early is not easily explained as a late invention that then displaced the original ending everywhere.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Mark 16:19"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 9,
+              "verse_end": 20,
+              "reference": "Mark 16:9-20"
+            }
+          ]
+        },
+        {
+          "claim": "An abrupt ending at 16:8 is easier to explain as loss than as Mark's design.",
+          "detail": "Ending a Gospel on the word for 'afraid,' with the resurrection announced but no appearance narrated, is a strange design. A damaged final leaf in an early copy explains both the short ending and why the longer ending, preserved in the main stream, had to be reattached in some copies with notes or alternatives.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "Mark 16:8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: two codices, however old, are a narrow and regionally clustered sample, and the date of a manuscript is not the date of its readings. Style arguments cut both ways, since a closing summary naturally uses different words. The transmissional question is how a supposedly secondary ending conquered the whole Greek tradition while the original survived in so few copies."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "The longer ending is part of the preserved, received text. The church read, preached, and confessed Mark with these verses for most of its history, and that reception is itself evidence.",
+      "arguments": [
+        {
+          "claim": "Centuries of church use stand behind the passage.",
+          "detail": "The longer ending was read in worship, cited by early writers such as Irenaeus, and carried through the Byzantine tradition into the printed received text and the King James Version. On the preservation account, God kept these verses in the church's public text, and removing or bracketing them on the strength of a few early copies reverses the burden of proof.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 9,
+              "verse_end": 20,
+              "reference": "Mark 16:9-20"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 15,
+              "verse_end": 16,
+              "reference": "Mark 16:15-16"
+            }
+          ]
+        },
+        {
+          "claim": "Early omission does not prove secondary origin.",
+          "detail": "Copies can lose an ending through damage or local disruption, and Eusebius himself discussed the passage as a problem of differing copies rather than declaring it spurious. The received reading should stand unless the case against it is compelling, and a divided early record does not meet that bar.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "Mark 16:8"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 16,
+              "verse_start": 9,
+              "verse_end": 20,
+              "reference": "Mark 16:9-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: a method that brackets twelve verses the church received for centuries, on probabilistic style judgments and two codices, leaves the church without a settled text at a major passage. To the majority case: agreement here is welcome, but the ground is reception and preservation, not a head count of surviving copies."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ephobounto gar",
+      "language": "Greek",
+      "original": "ἐφοβοῦντο γάρ",
+      "note": "'For they were afraid,' the last words of Mark 16:8 in the short ending. A Greek sentence, and a whole Gospel, ending on 'for' is unusual, which is why both sides argue over whether the ending is deliberate, damaged, or completed by verses 9-20."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Maurice A. Robinson",
+      "title": "The Case for Byzantine Priority, in The New Testament in the Original Greek: Byzantine Textform 2005",
+      "year": 2005,
+      "note": "The leading modern statement of Byzantine priority."
+    },
+    {
+      "author": "John William Burgon",
+      "title": "The Traditional Text of the Holy Gospels Vindicated and Established",
+      "year": 1896,
+      "note": "The classic nineteenth-century defense of the traditional, received text."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/revelation-22-19",
+    "critical-text-vs-majority-text-vs-textus-receptus/john-7-53-8-11",
+    "critical-text-vs-majority-text-vs-textus-receptus/1-john-5-7-8"
+  ]
+}

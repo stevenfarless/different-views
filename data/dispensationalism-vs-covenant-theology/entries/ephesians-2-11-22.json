@@ -1,0 +1,142 @@
+{
+  "id": "dispensationalism-vs-covenant-theology/ephesians-2-11-22",
+  "schema_version": "0.3.0",
+  "topic": "dispensationalism-vs-covenant-theology",
+  "status": "draft",
+  "version": 1,
+  "title": "One new humanity: the dividing wall broken down",
+  "passages": [
+    {
+      "book": "EPH",
+      "book_slug": "ephesians",
+      "chapter": 2,
+      "verse_start": 11,
+      "verse_end": 22,
+      "reference": "Ephesians 2:11-22"
+    }
+  ],
+  "question": "Paul says Christ broke down the dividing wall and created one new humanity from Jew and Gentile. Does that one body replace Israel's separate covenant standing, or does it describe the church as a new entity alongside an Israel that retains its own promises?",
+  "framing": "Ephesians 2 is the New Testament's fullest statement of Jew and Gentile unity. Both sides celebrate it. They disagree over its implications for Israel's future. Covenant theologians see one people finally united. Dispensationalists see a genuinely new body, which they argue proves the church is not simply Israel continued.",
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "The church is one new humanity, a body that did not exist before Christ. Its newness shows it is distinct from Israel, whose covenant promises remain its own. Unity inside the church does not merge the church with national Israel.",
+      "arguments": [
+        {
+          "claim": "New means new.",
+          "detail": "Paul calls the result one new man, created in Christ. If the church were simply Israel continued, new would be the wrong word. The mystery language of Ephesians 3, hidden in other generations, points the same way.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 22,
+              "reference": "Ephesians 2:11-22"
+            },
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 3,
+              "verse_start": 3,
+              "verse_end": 6,
+              "reference": "Ephesians 3:3-6"
+            }
+          ]
+        },
+        {
+          "claim": "Gentiles were strangers to the covenants of promise.",
+          "detail": "Paul says Gentiles were once alienated from the commonwealth of Israel and strangers to its covenants. Being brought near in Christ gives them access to God. It does not make the church the owner of Israel's national covenants.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 22,
+              "reference": "Ephesians 2:11-22"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the one-people argument: dispensationalists reply that the unity Paul celebrates is unity within the body of Christ. Extending it to erase Israel's distinct covenant standing goes beyond the passage, and Romans 11 still speaks of Israel as a distinct party after Ephesians was written."
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "The passage describes the fulfillment of Israel's calling. Gentiles who were far off are brought near and made fellow citizens with the saints. There is one household of God, not two peoples with parallel destinies.",
+      "arguments": [
+        {
+          "claim": "Fellow citizens means one commonwealth.",
+          "detail": "Paul does not say Gentiles received a separate citizenship. They become fellow citizens with the saints and members of God's household. The political metaphors describe a single people.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 22,
+              "reference": "Ephesians 2:11-22"
+            }
+          ]
+        },
+        {
+          "claim": "The temple is one building.",
+          "detail": "The whole structure grows into one holy temple in the Lord, built on the apostles and prophets. Israel's prophets are part of the same foundation as the church's apostles, which fits continuity rather than two separate programs.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 22,
+              "reference": "Ephesians 2:11-22"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the newness argument: covenant theologians reply that what is new is the manner of unity, Jew and Gentile on equal footing without the law as a dividing wall. The people of God is not new. Abraham, the prophets, and the saints of the old covenant belong to the same household, now openly gathered in Christ."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "mesotoichon",
+      "language": "Greek",
+      "original": "μεσότοιχον",
+      "note": "Dividing wall. Paul likely echoes the temple barrier separating Gentiles. Both sides agree Christ removed it. They disagree over what its removal means for Israel's separate standing."
+    },
+    {
+      "term": "politeia",
+      "language": "Greek",
+      "original": "πολιτεία",
+      "note": "Commonwealth or citizenship. Gentiles were alienated from Israel's commonwealth and are now fellow citizens. The dispute is whether that citizenship is Israel's own, shared, or a new one."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Craig A. Blaising and Darrell L. Bock",
+      "title": "Progressive Dispensationalism",
+      "year": 1993,
+      "note": "The progressive form, which allows more continuity between Israel and the church."
+    },
+    {
+      "author": "Geerhardus Vos",
+      "title": "Biblical Theology",
+      "year": 1948,
+      "note": "A foundational work for covenantal and redemptive-historical reading."
+    },
+    {
+      "author": "Peter J. Gentry and Stephen J. Wellum",
+      "title": "Kingdom through Covenant",
+      "year": 2018,
+      "note": "A covenantal reading of the biblical covenants, second edition."
+    }
+  ],
+  "related_entries": [
+    "dispensationalism-vs-covenant-theology/romans-11-25-29",
+    "dispensationalism-vs-covenant-theology/galatians-3-26-29",
+    "dispensationalism-vs-covenant-theology/genesis-12-1-3",
+    "dispensationalism-vs-covenant-theology/genesis-15-17-21"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/luke-22-43-44",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "The angel and the bloody sweat in Gethsemane",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 22,
+      "verse_start": 43,
+      "verse_end": 44,
+      "reference": "Luke 22:43-44"
+    }
+  ],
+  "question": "Did Luke describe an angel strengthening Jesus and his sweat falling like drops of blood, or were those verses added, or removed, because of what they imply about Jesus' suffering?",
+  "framing": "In plain terms: in Gethsemane, some copies of Luke say an angel appeared to strengthen Jesus and his sweat became like great drops of blood. Other early copies lack those verses, and a few place them in Matthew instead. Here the early evidence itself is divided, which makes the passage a useful control case: critical editors often keep the verses in brackets, while the majority text and received text include them without qualification. The dispute shows each method working when neither side has a clean early record.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "The verses are very early and may be Luke's, but the divided evidence keeps them in brackets. Honest uncertainty is the right editorial signal.",
+      "arguments": [
+        {
+          "claim": "Early witnesses divide, and placement varies.",
+          "detail": "Some early copies include the verses, others omit them, and some manuscripts place them after Matthew 26:39. Floating placement and early division are signs of a passage whose status was already uncertain in the second century.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 22,
+              "verse_start": 43,
+              "verse_end": 44,
+              "reference": "Luke 22:43-44"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 26,
+              "verse_start": 39,
+              "verse_end": 39,
+              "reference": "Matthew 26:39"
+            }
+          ]
+        },
+        {
+          "claim": "Motives ran in both directions, which is why editors hesitate.",
+          "detail": "A scribe uneasy with a Jesus who needs strengthening and sweats in agony might omit the verses; a scribe opposing views that softened Jesus' humanity might add or emphasize them. Justin Martyr and other early writers already know the bloody sweat, so any addition happened very early.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 22,
+              "verse_start": 42,
+              "verse_end": 44,
+              "reference": "Luke 22:42-44"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Hebrews 5:7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the majority and received-text case: bracketing is not deletion, and the verses remain before the reader. Where the earliest evidence genuinely divides, marking the doubt is more truthful than printing certainty the record does not supply."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "The verses belong in Luke. The dominant Greek tradition carries them here, and the early division is better explained by omission than by invention.",
+      "arguments": [
+        {
+          "claim": "The Byzantine stream includes the verses at this place.",
+          "detail": "Most Greek manuscripts read Luke 22:43-44 as part of the Gethsemane account. That coherent dominance, joined with second-century knowledge of the bloody sweat, gives the passage a transmissional footing stronger than the divided early sample suggests.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 22,
+              "verse_start": 43,
+              "verse_end": 44,
+              "reference": "Luke 22:43-44"
+            }
+          ]
+        },
+        {
+          "claim": "Omission has the clearer motive.",
+          "detail": "A Jesus in agony, strengthened by an angel, sat awkwardly with some early Christological sensitivities, and removing two verses is a smaller change than composing them and inserting them into the tradition so successfully.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 22,
+              "verse_start": 42,
+              "verse_end": 44,
+              "reference": "Luke 22:42-44"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: permanent brackets at a passage the main tradition carries without wavering show the cost of giving a narrow early sample veto power. The presumption should follow the stream that actually transmitted the Gospel to the Greek church."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "The verses stand in the received text and should be read without qualification, as the church has read them in the passion account.",
+      "arguments": [
+        {
+          "claim": "Reception is long and theologically weighty.",
+          "detail": "The angel and the bloody sweat were read in the church's passion narrative through the Byzantine tradition, the printed received text, and the King James Version. They anchor the reality of Jesus' suffering, and preservation through reception keeps them in the public text.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 22,
+              "verse_start": 43,
+              "verse_end": 44,
+              "reference": "Luke 22:43-44"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 8,
+              "reference": "Hebrews 5:7-8"
+            }
+          ]
+        },
+        {
+          "claim": "Divided early evidence does not meet the burden for removal.",
+          "detail": "Where early copies split and early writers know the passage, the case against the received reading is not compelling. Doubt belongs in study notes, not as a bracket over the church's text.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 22,
+              "verse_start": 43,
+              "verse_end": 44,
+              "reference": "Luke 22:43-44"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: uncertainty that never resolves is not a text the church can finally appeal to. To the majority case: agreement on the verses is welcome, and the deeper ground remains the received text rather than the count of survivors."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "agonia",
+      "language": "Greek",
+      "original": "ἀγωνία",
+      "note": "Agony or intense struggle, the word Luke 22:44 uses for Jesus' state in prayer. It appears nowhere else in the New Testament, which both sides use: critics as a sign of another hand, defenders as the kind of vivid detail a single author uses once."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Maurice A. Robinson",
+      "title": "The Case for Byzantine Priority, in The New Testament in the Original Greek: Byzantine Textform 2005",
+      "year": 2005,
+      "note": "The leading modern statement of Byzantine priority."
+    },
+    {
+      "author": "Edward F. Hills",
+      "title": "The King James Version Defended: A Christian View of the New Testament Manuscripts",
+      "year": 1984,
+      "note": "A defense of the received text on providential-preservation grounds."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/matthew-6-13",
+    "critical-text-vs-majority-text-vs-textus-receptus/revelation-22-19",
+    "critical-text-vs-majority-text-vs-textus-receptus/john-5-3-4"
+  ]
+}

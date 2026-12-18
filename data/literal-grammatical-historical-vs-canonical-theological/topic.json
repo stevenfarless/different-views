@@ -1,0 +1,125 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological",
+  "schema_version": "0.3.0",
+  "title": "Literal-Grammatical-Historical vs. Canonical-Theological Interpretation",
+  "question": "Is a passage's meaning fixed by what its human author intended in the original setting, or can later Scripture disclose a fuller significance that the first author did not fully grasp?",
+  "description": "In plain terms: how should Christians read a Bible passage? One approach, called literal-grammatical-historical, says meaning is anchored in the original setting. Grammar, genre, and history show what the author meant, and later readers may apply that meaning but may not create a second one. Literal here does not mean ignoring figures of speech. It means taking the text in the sense its author intended, poetry as poetry and history as history. The other approach, called canonical-theological, agrees grammar and history matter, but adds that the Bible is one book with God as its ultimate author. Later parts can therefore reveal fuller significance in earlier parts, and patterns such as exodus, sonship, and sacrifice recur and grow until they reach Christ. These are emphases more than rival camps. Many interpreters combine them, and both sides in these entries affirm that the New Testament reads the Old Testament truly. They disagree over how to describe what the New Testament is doing, and over what ordinary readers may imitate.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Literal-grammatical-historical interpretation",
+      "also_called": "LGH",
+      "plain": "Reading a passage by its grammar, literary form, and historical setting to recover the author's intended meaning.",
+      "detail": "Often shortened to LGH or grammatical-historical. Literal means the intended sense, including intended figures of speech, not wooden literalism."
+    },
+    {
+      "term": "Canonical-theological interpretation",
+      "plain": "Reading each passage within the whole Bible, on the ground that God is the ultimate author of the whole, so later revelation can disclose fuller significance in earlier texts."
+    },
+    {
+      "term": "Typology",
+      "plain": "A real pattern in which an earlier person, event, or institution corresponds to and points toward a greater later fulfillment.",
+      "detail": "Both approaches accept typology in some form. They differ over how wide it runs and what controls it."
+    },
+    {
+      "term": "Fuller sense",
+      "also_called": "Sensus plenior",
+      "plain": "The idea that a text can carry significance intended by God that goes beyond what the human author consciously grasped, disclosed by later revelation.",
+      "detail": "From the Latin sensus plenior. Supporters say it is discovered in the canon, not invented by the reader. Critics ask what stops it becoming a license for overreading."
+    },
+    {
+      "term": "Single meaning",
+      "plain": "The claim that a text has one meaning, fixed in its original communicative act, though it may have many applications."
+    },
+    {
+      "term": "Recapitulation",
+      "plain": "The retracing of an earlier story in a later figure, as Jesus retraces Israel's exodus and wilderness testing. A key category for canonical reading."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Literal-Grammatical-Historical vs. Canonical-Theological Interpretation",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "Meaning is fixed by the human author's intended communication in its original setting, recovered through grammar, genre, and history. A text has one meaning and many applications. Typology is real where the text grounds it, and the New Testament's uses of the Old are true, but they are often better described as inspired application or pattern-recognition than as a second meaning. This approach is the shared baseline of most modern evangelical interpretation, including among many who also read canonically.",
+      "proponents": {
+        "historical": [
+          "Milton S. Terry",
+          "Benjamin B. Warfield"
+        ],
+        "modern": [
+          "Walter C. Kaiser Jr.",
+          "Moises Silva",
+          "Robert L. Thomas"
+        ]
+      }
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "Grammar and history are necessary but not sufficient. Because Scripture is a unified canon under divine authorship, earlier texts participate in patterns and promises whose full significance appears only as revelation unfolds, above all in Christ. The New Testament's reading of the Old is therefore a model to learn from, not an exception to explain away. Its stronger forms insist on controls: textual pattern, covenant structure, and explicit New Testament usage.",
+      "proponents": {
+        "historical": [
+          "Geerhardus Vos",
+          "Brevard S. Childs"
+        ],
+        "modern": [
+          "G. K. Beale",
+          "Richard B. Hays",
+          "James M. Hamilton Jr."
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Walter C. Kaiser Jr. and Moises Silva",
+      "title": "An Introduction to Biblical Hermeneutics: The Search for Meaning",
+      "year": 2007,
+      "note": "A leading statement of grammatical-historical interpretation."
+    },
+    {
+      "author": "Brevard S. Childs",
+      "title": "Biblical Theology of the Old and New Testaments",
+      "year": 1992,
+      "note": "The major canonical approach to reading the two testaments together."
+    },
+    {
+      "author": "D. A. Carson and G. K. Beale",
+      "title": "Commentary on the New Testament Use of the Old Testament",
+      "year": 2007,
+      "note": "Edited volume examining each New Testament quotation and allusion in context."
+    },
+    {
+      "author": "G. K. Beale",
+      "title": "The Right Doctrine from the Wrong Texts?",
+      "year": 1994,
+      "note": "Essays on how the New Testament uses the Old, edited by Beale."
+    },
+    {
+      "author": "Richard B. Hays",
+      "title": "Echoes of Scripture in the Letters of Paul",
+      "year": 1989,
+      "note": "A study of Paul's scriptural echoes and their theological force."
+    },
+    {
+      "author": "James M. Hamilton Jr.",
+      "title": "Typology: Understanding the Bible's Promise-Shaped Patterns",
+      "year": 2022,
+      "note": "A defense of typology as a feature of the Bible's own patterns."
+    },
+    {
+      "author": "Kevin J. Vanhoozer",
+      "title": "Is There a Meaning in This Text?",
+      "year": 1998,
+      "note": "A defense of determinate textual meaning that also engages canonical questions."
+    }
+  ]
+}

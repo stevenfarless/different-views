@@ -1,0 +1,159 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/john-11-33-35",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "Jesus wept",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 11,
+      "verse_start": 33,
+      "verse_end": 35,
+      "reference": "John 11:33-35"
+    }
+  ],
+  "question": "At Lazarus's tomb Jesus is deeply moved, troubled, and weeps, moments before raising the dead. What does that grief show about how the incarnate Son experienced human emotion?",
+  "framing": "In plain terms: Jesus arrives at Bethany knowing he will raise Lazarus, says so to Martha, and then, seeing Mary and the mourners weeping, is deeply moved in spirit, troubled, and weeps himself. The shortest verse in many translations carries a large question. Is this grief the complete human nature's real emotion, experienced by the person who also knows the outcome as God? Or does genuine grief of this kind belong to a unified consciousness that has veiled its access to omniscience, so that the sorrow is not performed over a known happy ending?",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "The grief is real because the human nature is complete, with real affections. Knowing the outcome as God does not make human sorrow feigned.",
+      "arguments": [
+        {
+          "claim": "Human emotion does not require ignorance of the outcome.",
+          "detail": "People grieve at gravesides while believing firmly in resurrection, and Jesus' tears are the human nature's true response to death and to his friends' pain. The person weeps according to the humanity he assumed, while knowing as God what he is about to do.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 33,
+              "verse_end": 35,
+              "reference": "John 11:33-35"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 25,
+              "verse_end": 26,
+              "reference": "John 11:25-26"
+            }
+          ]
+        },
+        {
+          "claim": "John presents sorrow and divine authority in one scene.",
+          "detail": "The same Jesus who weeps commands the stone removed and calls Lazarus out, and bystanders read the tears as love. John's portrait is exactly the Chalcedonian one: full humanity and full deity in one person, neither canceling the other.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 35,
+              "verse_end": 44,
+              "reference": "John 11:35-44"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: grief is not evidence of veiled omniscience, since grief and knowledge coexist in ordinary human experience. The scene shows the completeness of the humanity, which the classical account affirms without remainder."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "The trouble and tears are the unified person's experience in the face of death. Veiled access to omniscience makes the grief structurally like ours.",
+      "arguments": [
+        {
+          "claim": "Deeply moved and troubled describe inner experience, not a nature.",
+          "detail": "John's verbs describe Jesus himself, snorting with indignation or groaning, troubled in spirit, weeping. A consciousness serenely accessing full knowledge of the imminent reversal, while producing tears, is a harder picture to credit than a genuinely limited human experience of death's horror.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 33,
+              "verse_end": 35,
+              "reference": "John 11:33-35"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Hebrews 5:7"
+            }
+          ]
+        },
+        {
+          "claim": "The pattern matches the wider Gospel portrayal.",
+          "detail": "Growth, ignorance, temptation, grief, and dependence form one consistent picture of a unified human life. Functional kenosis explains the pattern with one mechanism, voluntary self-limitation, rather than distributing each feature to a nature.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 11,
+              "verse_start": 33,
+              "verse_end": 35,
+              "reference": "John 11:33-35"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 2,
+              "verse_start": 52,
+              "verse_end": 52,
+              "reference": "Luke 2:52"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 13,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Mark 13:32"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: the question is not whether the tears were real, which both sides affirm, but what account of Christ's consciousness makes them most intelligible. Distributing knowledge to one nature and grief to the other describes the formula and leaves the person's experience unexamined."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "edakrysen",
+      "language": "Greek",
+      "original": "ἐδάκρυσεν",
+      "note": "He shed tears, John's word in 11:35, distinct from the mourners' wailing. The quiet weeping of Jesus at the tomb is a touchstone for both models of how his human emotion related to his divine knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Thomas G. Weinandy",
+      "title": "In the Likeness of Sinful Flesh: An Essay on the Humanity of Christ",
+      "year": 1988,
+      "note": "Argues the classical account can take Christ's full humanity with complete seriousness."
+    },
+    {
+      "author": "Bruce L. McCormack",
+      "title": "The Humility of the Eternal Son: Reformed Kenoticism and the Repair of Chalcedon",
+      "year": 2021,
+      "note": "A major modern kenotic proposal that aims to keep Chalcedon's boundaries."
+    },
+    {
+      "author": "Stephen R. Holmes",
+      "title": "The Person of Christ",
+      "year": 2012,
+      "note": "A concise classical account of Chalcedonian Christology and its rivals."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/colossians-2-9",
+    "chalcedonian-christology-vs-kenotic-christology/matthew-4-1-11",
+    "chalcedonian-christology-vs-kenotic-christology/luke-2-52"
+  ]
+}

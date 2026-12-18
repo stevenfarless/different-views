@@ -1,0 +1,134 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/revelation-7-9-10",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "A multitude from every nation, tribe, people, and language",
+  "passages": [
+    {
+      "book": "REV",
+      "book_slug": "revelation",
+      "chapter": 7,
+      "verse_start": 9,
+      "verse_end": 10,
+      "reference": "Revelation 7:9-10"
+    }
+  ],
+  "question": "John sees the redeemed as a multitude from every nation, tribe, people, and language. Does the vision teach that ethnic identity is finally transcended, finally preserved, or both, and what follows for the church now?",
+  "framing": "Both sides love this text and read their hope in it. The multitude is one, wearing white robes, crying salvation to God and the Lamb, and it is still describable by nation, tribe, people, and language. The entry asks how that both-and should shape present practice.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "The multitude's unity is the headline: one people, one cry, one salvation. Their origins are noted as the breadth of redemption, not as permanent organizing categories. The church now should organize around the shared identity the vision displays.",
+      "arguments": [
+        {
+          "claim": "The description serves the unity.",
+          "detail": "Nation, tribe, people, and language are listed to show nobody is excluded, then the multitude speaks with one voice. The text's movement is from many origins to one worship, which colorblind writers take as the church's direction of travel.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 7,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Revelation 7:9-10"
+            }
+          ]
+        },
+        {
+          "claim": "No group stands nearer the throne.",
+          "detail": "All wear white robes washed in the Lamb's blood. Standing is equal and derived from Christ alone. Present arrangements assigning spiritual authority or moral status by race contradict the vision's equality.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 7,
+              "verse_start": 9,
+              "verse_end": 14,
+              "reference": "Revelation 7:9-14"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the preservation argument: colorblind writers agree origins are not erased in the vision and cultural particularity can be honored now. They argue the text gives no warrant for racial classification in justice or church governance, since the multitude's order is worship, not administration by group."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "The redeemed are still identifiable by nation, tribe, people, and language at the end. God does not save people by erasing their particularity. A church that requires cultural sameness, usually the majority's, as the price of unity is out of step with its own future.",
+      "arguments": [
+        {
+          "claim": "Particularity survives redemption.",
+          "detail": "John can still describe the multitude by its constituent peoples. Race-conscious writers argue this rebukes assimilationist unity, where minority believers must adopt majority customs to belong fully.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 7,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Revelation 7:9-10"
+            }
+          ]
+        },
+        {
+          "claim": "The vision judges present homogeneity.",
+          "detail": "A church content to be monoethnic in a multiethnic place, or to treat majority culture as simply biblical, is not yet displaying what Revelation 7 shows. Intentional, sometimes race-conscious, pursuit of visible diversity follows.",
+          "references": [
+            {
+              "book": "REV",
+              "book_slug": "revelation",
+              "chapter": 7,
+              "verse_start": 9,
+              "verse_end": 10,
+              "reference": "Revelation 7:9-10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the unity-headline reading: race-conscious writers agree unity is the headline. Their claim is about the kind of unity: a unity of distinct peoples reconciled, not a unity achieved by refusing to see peoples at all. That distinction, they argue, is exactly what the verse preserves."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ethnos",
+      "language": "Greek",
+      "original": "ἔθνος",
+      "note": "Nation. First in John's fourfold list, nation, tribe, people, and language, a formula for humanity in its particularity gathered into one multitude."
+    },
+    {
+      "term": "phyle",
+      "language": "Greek",
+      "original": "φυλή",
+      "note": "Tribe. A people bound by descent. Its presence in the final vision is central to the argument that particular identity is preserved, not erased, in redemption."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Michael O. Emerson and Christian Smith",
+      "title": "Divided by Faith",
+      "year": 2000,
+      "note": "A sociological study of evangelicalism and race in America."
+    },
+    {
+      "author": "Jemar Tisby",
+      "title": "The Color of Compromise",
+      "year": 2019,
+      "note": "A history of the American church's complicity in racism, arguing for race-conscious repair."
+    },
+    {
+      "author": "George Yancey",
+      "title": "Beyond Racial Gridlock: Embracing Mutual Responsibility",
+      "year": 2006,
+      "note": "A mediating Christian proposal criticizing both strict colorblindness and one-sided responsibility."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/galatians-3-26-29",
+    "colorblind-equality-vs-race-conscious-justice/james-2-1-9",
+    "colorblind-equality-vs-race-conscious-justice/genesis-1-26-28",
+    "colorblind-equality-vs-race-conscious-justice/leviticus-19-15"
+  ]
+}

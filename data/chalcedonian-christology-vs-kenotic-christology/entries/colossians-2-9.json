@@ -1,0 +1,159 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/colossians-2-9",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "The fullness of deity dwells bodily",
+  "passages": [
+    {
+      "book": "COL",
+      "book_slug": "colossians",
+      "chapter": 2,
+      "verse_start": 9,
+      "verse_end": 9,
+      "reference": "Colossians 2:9"
+    }
+  ],
+  "question": "Paul says that in Christ the whole fullness of deity dwells bodily. Does that exclude any self-limitation, or can fullness dwell bodily under voluntary restriction of its exercise?",
+  "framing": "In plain terms: against teachers offering a fuller spirituality, Paul insists the whole fullness of deity dwells in Christ bodily, and believers are filled in him. Chalcedonian Christology hears a direct exclusion of any diminished deity in the incarnate Christ. Kenotic Christology replies that the verse is about who Christ is, the fullness present in him, not about whether he voluntarily restricted the exercise of divine prerogatives during his earthly life. The verse tests whether kenotic models can say fullness with a straight face, and whether classical models can say bodily with one.",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "The whole fullness of deity dwells in Christ bodily. A deity with attributes surrendered or suspended is not the whole fullness.",
+      "arguments": [
+        {
+          "claim": "The language is total: whole fullness, bodily.",
+          "detail": "Paul does not say a reduced deity or a veiled portion dwells in Christ. The fullness of what God is, theotetos, resides in the incarnate Christ. Models in which the Son lacks or cannot exercise omniscience or omnipotence must explain how that is whole fullness.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 2,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Colossians 2:9"
+            },
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 1,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Colossians 1:19"
+            }
+          ]
+        },
+        {
+          "claim": "Attributes are constitutive, not detachable equipment.",
+          "detail": "Omniscience and omnipotence are not tools God can set down while remaining fully God. If the Son ceased to possess or exercise them, he would cease to be consubstantial with the Father, and the incarnation would be a change in God rather than an assumption of humanity.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 2,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Colossians 2:9"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "John 1:1"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: distinguishing possession from exercise only moves the problem. A person who cannot access his own omniscience for thirty years is, in his lived reality, not exercising the fullness Paul says dwells in him bodily."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "Fullness describes who Christ is, not the mode of his earthly exercise. Functional kenosis affirms the whole fullness present while its use was voluntarily restricted.",
+      "arguments": [
+        {
+          "claim": "The verse answers a question about sufficiency, not mechanism.",
+          "detail": "Paul is telling the Colossians they need no supplement beyond Christ. He is not legislating on how the incarnate Son related to his own attributes during the days of his flesh, and the verse cannot settle that further question by itself.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 2,
+              "verse_start": 8,
+              "verse_end": 10,
+              "reference": "Colossians 2:8-10"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "Philippians 2:7"
+            }
+          ]
+        },
+        {
+          "claim": "Bodily fullness is compatible with veiled exercise.",
+          "detail": "Functional models hold that the Son retained every attribute while restricting their exercise or his access to them. The fullness dwelt in him bodily throughout; what was laid aside was the independent use of prerogatives, in dependence on the Spirit.",
+          "references": [
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 2,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Colossians 2:9"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 4,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "Luke 4:1"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: fullness language must also reckon with the same Paul who wrote that Christ emptied himself and became poor for our sakes. Reading Colossians 2:9 as excluding all self-limitation sets Paul against Paul; the kenotic reading lets both statements stand."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "theotetos",
+      "language": "Greek",
+      "original": "θεότητος",
+      "note": "Deity or godhead, Paul's strong word in Colossians 2:9 for what God is in essence, as distinct from divine qualities. The strength of the word is why the verse anchors the classical case and why kenotic models must answer it directly."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Donald Macleod",
+      "title": "The Person of Christ",
+      "year": 1998,
+      "note": "A Reformed defense of the two-natures doctrine against kenotic revisions."
+    },
+    {
+      "author": "C. Stephen Evans (editor)",
+      "title": "Exploring Kenotic Christology: The Self-Emptying of God",
+      "year": 2006,
+      "note": "Essays presenting and assessing modern kenotic models, functional forms included."
+    },
+    {
+      "author": "Oliver D. Crisp",
+      "title": "Divinity and Humanity: The Incarnation Reconsidered",
+      "year": 2007,
+      "note": "A careful analytical defense of the classical two-natures account, including the krypsis distinction."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/hebrews-4-15",
+    "chalcedonian-christology-vs-kenotic-christology/john-11-33-35",
+    "chalcedonian-christology-vs-kenotic-christology/john-1-14"
+  ]
+}

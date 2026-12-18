@@ -1,0 +1,136 @@
+{
+  "id": "dispensationalism-vs-covenant-theology/galatians-3-26-29",
+  "schema_version": "0.3.0",
+  "topic": "dispensationalism-vs-covenant-theology",
+  "status": "draft",
+  "version": 1,
+  "title": "Abraham's offspring and heirs according to promise",
+  "passages": [
+    {
+      "book": "GAL",
+      "book_slug": "galatians",
+      "chapter": 3,
+      "verse_start": 26,
+      "verse_end": 29,
+      "reference": "Galatians 3:26-29"
+    }
+  ],
+  "question": "Paul tells Gentile believers they are Abraham's offspring and heirs according to promise. Does that make the church the heir of the Abrahamic promise as a whole, or only of its blessing strand, leaving land and nation to Israel?",
+  "framing": "Galatians 3 is the covenant side's strongest text and the dispensational side's hardest. Paul argues from the singular seed, identifies it as Christ, and concludes that those in Christ inherit the promise. The question is the scope of the inheritance he means.",
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "Paul is arguing about justification and blessing, not land tenure. Gentile believers truly become Abraham's spiritual offspring and heirs of the blessing. That does not transfer the national and land dimensions of the covenant, which Paul does not mention here.",
+      "arguments": [
+        {
+          "claim": "The argument's topic is justification by faith.",
+          "detail": "Galatians 3 answers how sinners are justified and receive the Spirit. The promise in view is the blessing of Abraham coming to the Gentiles. Reading a land transfer into the chapter imports a subject Paul is not addressing.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        },
+        {
+          "claim": "Seed can be collective without excluding the nation.",
+          "detail": "In Genesis, seed regularly means Abraham's descendants as a people. Paul's singular argument identifies Christ as the representative head. A representative head does not abolish the people he represents, including Israel's national future.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 12,
+              "verse_start": 1,
+              "verse_end": 3,
+              "reference": "Genesis 12:1-3"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the one-promise argument: dispensationalists reply that distinguishing dimensions of a covenant is normal. A covenant can promise blessing, nation, and land, and different dimensions can reach fulfillment at different times and through different recipients without the covenant being split apart."
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "Paul makes no distinction between strands. The promise, singular, was made to Abraham and his seed, who is Christ, and all who are in Christ are heirs of it. Splitting the promise into a church part and an Israel part imports a distinction Paul does not make.",
+      "arguments": [
+        {
+          "claim": "Paul's singular-seed argument covers the promise as such.",
+          "detail": "He does not say the blessing dimension was spoken to the seed. He says the promises were. Covenant theologians argue the burden lies on any reading that restricts his claim to one dimension.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        },
+        {
+          "claim": "Heir language is total, not partial.",
+          "detail": "Believers are heirs according to promise, with no qualification. In a letter fighting to keep Gentiles from seeking a lesser status, a partial inheritance would undercut Paul's point that in Christ there is neither Jew nor Greek.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the justification-only reading: covenant theologians reply that Paul himself connects justification to the Abrahamic promise as a whole, including inheritance. If the church inherits the promise in Christ, a separate outstanding land inheritance for ethnic Israel needs positive New Testament warrant, which they argue is never given."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "sperma",
+      "language": "Greek",
+      "original": "σπέρμα",
+      "note": "Seed or offspring, translating the Hebrew zera. Paul stresses its singular form in Galatians 3:16. The sides disagree over how much weight that grammatical point carries."
+    },
+    {
+      "term": "kleronomos",
+      "language": "Greek",
+      "original": "κληρονόμος",
+      "note": "Heir. Paul calls believers Abraham's heirs. The dispute is over the contents of the inheritance: blessing only, or the promise as a whole."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Peter J. Gentry and Stephen J. Wellum",
+      "title": "Kingdom through Covenant",
+      "year": 2018,
+      "note": "A covenantal reading of the biblical covenants, second edition."
+    },
+    {
+      "author": "Charles C. Ryrie",
+      "title": "Dispensationalism",
+      "year": 1995,
+      "note": "A standard statement of the dispensational position."
+    },
+    {
+      "author": "O. Palmer Robertson",
+      "title": "The Christ of the Covenants",
+      "year": 1980,
+      "note": "A classic covenant theology statement."
+    }
+  ],
+  "related_entries": [
+    "dispensationalism-vs-covenant-theology/acts-15-13-18",
+    "dispensationalism-vs-covenant-theology/romans-11-25-29",
+    "dispensationalism-vs-covenant-theology/ephesians-2-11-22",
+    "dispensationalism-vs-covenant-theology/genesis-12-1-3",
+    "egalitarianism-vs-complementarianism/galatians-3-26-29",
+    "colorblind-equality-vs-race-conscious-justice/galatians-3-26-29"
+  ]
+}

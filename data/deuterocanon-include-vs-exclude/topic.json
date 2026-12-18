@@ -1,0 +1,127 @@
+{
+  "id": "deuterocanon-include-vs-exclude",
+  "schema_version": "0.3.0",
+  "title": "Deuterocanon: Include as Scripture vs. Exclude from the Canon",
+  "question": "Do Tobit, Judith, 1-2 Maccabees, Wisdom of Solomon, Sirach, Baruch, and the additions to Daniel and Esther belong in the Old Testament as Scripture, or are they valuable ancient writings outside the canon?",
+  "description": "In plain terms: Catholic Bibles have a longer Old Testament than Protestant Bibles. The extra books, Tobit, Judith, 1-2 Maccabees, Wisdom of Solomon, Sirach, and Baruch, plus additions to Daniel and Esther, are called the deuterocanon by Catholics and the Apocrypha by most Protestants. Eastern Orthodox Bibles are longer still, with a wider collection that overlaps the Catholic list without matching it exactly, which is a standing reminder that 'the church received these books' and 'the Catholic list' are related claims, not identical ones. The historical weight is genuinely divided by tradition: the Catholic Church defined these books as canonical at the Council of Trent in 1546, Orthodox churches receive their wider collections through their own tradition, and Protestant churches since the Reformation have generally excluded the books from the canon while differing over whether to print and read them as useful, non-canonical writings. Behind the lists sits a deeper disagreement about the test for canonicity itself. One side says the church's reception of the Greek Scriptures governs. The other says the Old Testament is the collection Israel recognized before Christ, which the church receives rather than revises. The same evidence, Greek manuscripts, early lists, New Testament allusions, and conciliar decisions, counts differently depending on which test is applied, and these entries keep that difference in view.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Deuterocanon",
+      "plain": "The seven books and additions the Catholic Church receives as Scripture beyond the thirty-nine books Protestants and Catholics share: Tobit, Judith, 1-2 Maccabees, Wisdom of Solomon, Sirach, Baruch, and additions to Daniel and Esther.",
+      "detail": "The word means belonging to a second canon and was coined in the sixteenth century to distinguish these books from the protocanon without denying their worth. It is the Catholic term. Orthodox collections include these books and others, such as 1 Esdras, 3 Maccabees, and Psalm 151, so the deuterocanon is not the whole Orthodox Old Testament."
+    },
+    {
+      "term": "Apocrypha",
+      "plain": "The usual Protestant name for the same books, marking them as outside the canon. It comes from a Greek word meaning hidden.",
+      "detail": "Deuterocanon and Apocrypha name the same set of books from opposite judgments about them, which is why the choice of word already signals a position. Protestant traditions have differed over the books' use: some have printed and read them for instruction while denying them authority to establish doctrine."
+    },
+    {
+      "term": "Protocanon",
+      "plain": "The thirty-nine Old Testament books shared by Protestant and Catholic Bibles and included in Orthodox Bibles, corresponding to the twenty-four books of the traditional Jewish count.",
+      "detail": "The protocanon is the common core all sides affirm. The dispute is only about the books beyond it. Counting differs because the Jewish enumeration combines some books, such as the twelve minor prophets as one, that Christian Bibles count separately."
+    },
+    {
+      "term": "Septuagint",
+      "also_called": "LXX",
+      "plain": "The Greek translation of the Old Testament, made in stages before Christ and widely read by Greek-speaking Jews and the early church. Surviving Greek manuscripts include the deuterocanonical books.",
+      "detail": "There was no single fixed Septuagint edition in the ancient world. Surviving Greek codices such as Vaticanus, Sinaiticus, and Alexandrinus contain overlapping but different collections, including books beyond even the Orthodox list. Inclusion in a Greek codex shows a book circulated in scriptural collections; whether it proves equal canonical status is part of the dispute."
+    },
+    {
+      "term": "Masoretic Text",
+      "plain": "The standardized Hebrew text of the Old Testament, carefully preserved by Jewish scribes and finalized in the medieval period. It does not contain the deuterocanonical books and is the base of the Protestant Old Testament.",
+      "detail": "The Masoretic Text is a medieval standardization of a much older Hebrew tradition, not a medieval invention. The question dividing the sides is whether its narrower collection reflects the boundaries Israel recognized before Christ or a later narrowing of a once broader picture."
+    },
+    {
+      "term": "Canon",
+      "plain": "The recognized list of books that count as Scripture for a community. The dispute is over which list is right and, underneath that, over what test decides the list.",
+      "detail": "Two tests compete. The reception test asks which books the church, reading the Greek Scriptures, received and used. The recognition test asks which books Israel had recognized as Scripture before Christ, which the church then receives. Much of the argument is really about which test governs."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Deuterocanon: Include vs. Exclude",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering both positions, the wider Orthodox canon, and the questions the dispute turns on."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "The early church read the Greek Scriptures, in which these books circulated alongside the protocanon, and influential councils from Hippo and Carthage to Florence and Trent received them. The Jewish canon was not uniformly closed before Christ, so the narrower Hebrew list cannot simply be read back as the apostolic Bible. The Catholic Church holds this position by definition, and Orthodox churches receive these books within a wider collection.",
+      "proponents": {
+        "historical": [
+          "Augustine of Hippo",
+          "Synods of Hippo and Carthage",
+          "Council of Trent"
+        ],
+        "modern": [
+          "Joseph T. Lienhard",
+          "Denis M. Farkasfalvy"
+        ]
+      }
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "The Old Testament is the collection Israel recognized before Christ, attested by bounded early lists and preserved in the Hebrew canon. The New Testament never cites the deuterocanonical books with the formulas it uses for Scripture, and some of their teaching, such as prayer for the dead, lacks support in the shared books. Protestant churches generally hold this position, while differing over whether the books should still be read for instruction.",
+      "proponents": {
+        "historical": [
+          "Jerome",
+          "Martin Luther",
+          "Westminster Confession of Faith"
+        ],
+        "modern": [
+          "Roger T. Beckwith",
+          "Michael J. Kruger"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "An Introduction to the Apocrypha",
+      "year": 1957,
+      "note": "A standard introduction to the books, their contents, and their reception."
+    },
+    {
+      "author": "Lee Martin McDonald",
+      "title": "The Biblical Canon: Its Origin, Transmission, and Authority",
+      "year": 2007,
+      "note": "A wide-ranging history of how the canon formed, open to a broader early picture."
+    },
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    },
+    {
+      "author": "Joseph T. Lienhard",
+      "title": "The Bible, the Church, and Authority: The Canon of the Christian Bible in History and Theology",
+      "year": 1995,
+      "note": "A Catholic account of canon as received through the church."
+    },
+    {
+      "author": "Edmon L. Gallagher and John D. Meade",
+      "title": "The Biblical Canon Lists from Early Christianity",
+      "year": 2017,
+      "note": "The early canon lists collected and analyzed, useful to both sides."
+    },
+    {
+      "author": "Albert C. Sundberg Jr.",
+      "title": "The Old Testament of the Early Church",
+      "year": 1964,
+      "note": "Argues the early church's Old Testament was broader than the later rabbinic canon."
+    },
+    {
+      "author": "Karen H. Jobes and Moises Silva",
+      "title": "Invitation to the Septuagint",
+      "year": 2015,
+      "note": "On the Greek Old Testament the early church read, and what its contents do and do not prove."
+    }
+  ]
+}

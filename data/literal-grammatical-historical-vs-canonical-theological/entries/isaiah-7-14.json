@@ -1,0 +1,134 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological/isaiah-7-14",
+  "schema_version": "0.3.0",
+  "topic": "literal-grammatical-historical-vs-canonical-theological",
+  "status": "draft",
+  "version": 1,
+  "title": "A virgin shall conceive: sign to Ahaz, applied to Jesus",
+  "passages": [
+    {
+      "book": "ISA",
+      "book_slug": "isaiah",
+      "chapter": 7,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "Isaiah 7:14"
+    }
+  ],
+  "question": "Isaiah's sign was given to King Ahaz in a specific crisis, with a child whose early years would mark the timeline. When Matthew applies the verse to Jesus' birth, is he identifying its original meaning, or a fuller significance beyond the sign to Ahaz?",
+  "framing": "Isaiah 7 addresses Ahaz, threatened by two kings. God offers a sign: a young woman will conceive and bear a son called Immanuel, and before the child knows right from wrong the threat will pass. Matthew 1 quotes the verse for Jesus' conception by Mary. Both readings affirm Matthew. They describe his move differently.",
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "The sign had a near-term referent in Ahaz's day, since its timeline only functions as a sign if Ahaz's generation could verify it. Matthew applies the pattern to Jesus as its climactic instance. Application to a greater Immanuel does not erase the original sign.",
+      "arguments": [
+        {
+          "claim": "A sign must be checkable by its recipient.",
+          "detail": "Verses 15-16 tie the child's growth to the fall of the two threatening kings. That deadline makes sense only for a child born in Ahaz's time. Grammar and historical setting fix that first reference.",
+          "references": [
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 7,
+              "verse_start": 14,
+              "verse_end": 16,
+              "reference": "Isaiah 7:14-16"
+            }
+          ]
+        },
+        {
+          "claim": "The Hebrew word does not by itself mean virgin.",
+          "detail": "Almah means a young woman of marriageable age. Matthew quotes the Greek translation, which uses the word for virgin. The LGH reader notes the shift and treats Matthew's use as inspired application to the pattern's ultimate case.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 1,
+              "verse_start": 22,
+              "verse_end": 23,
+              "reference": "Matthew 1:22-23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that Matthew settles the meaning: Matthew's formula, this took place to fulfill, is used for pattern texts as well as predictions. Fulfillment language alone does not tell us whether Isaiah consciously predicted a virgin birth centuries later, and the Ahaz context says the sign belonged to his crisis."
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "The sign to Ahaz was real, and it was also more than Ahaz could see. Immanuel, God with us, is a theme Isaiah himself develops across chapters 7-12 toward a coming royal child. Matthew discloses the fuller significance the sign always carried.",
+      "arguments": [
+        {
+          "claim": "Isaiah's own book escalates the Immanuel theme.",
+          "detail": "Immanuel returns in Isaiah 8, and Isaiah 9 and 11 promise a royal child and a shoot from Jesse's stump. The sign sits inside a growing expectation that outruns Ahaz's crisis, within the Old Testament itself.",
+          "references": [
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 9,
+              "verse_start": 6,
+              "verse_end": 7,
+              "reference": "Isaiah 9:6-7"
+            }
+          ]
+        },
+        {
+          "claim": "Matthew presents Jesus as the true Immanuel.",
+          "detail": "Matthew frames his whole Gospel with God with us, from 1:23 to the risen Jesus' promise in 28:20. Canonical readers see deliberate design: the sign's deepest content, God present with his people in a child, is realized in Jesus.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 1,
+              "verse_start": 22,
+              "verse_end": 23,
+              "reference": "Matthew 1:22-23"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the checkable-sign argument: canonical readers agree the sign functioned for Ahaz. Their claim is that a sign can have a near horizon and a far one, especially when the prophet's own book keeps developing its theme. Denying the far horizon, they argue, flattens Isaiah as well as Matthew."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "almah",
+      "language": "Hebrew",
+      "original": "עַלְמָה",
+      "note": "Young woman. It does not specify virginity, though it can describe a virgin. The Greek translation used by Matthew renders it with the word for virgin."
+    },
+    {
+      "term": "immanuel",
+      "language": "Hebrew",
+      "original": "עִמָּנוּ אֵל",
+      "note": "God with us. The child's name is the sign's content. The readings differ over whether that content was exhausted in Ahaz's day or awaited its full form in Jesus."
+    }
+  ],
+  "sources": [
+    {
+      "author": "D. A. Carson and G. K. Beale",
+      "title": "Commentary on the New Testament Use of the Old Testament",
+      "year": 2007,
+      "note": "Edited volume examining each New Testament quotation and allusion in context."
+    },
+    {
+      "author": "Walter C. Kaiser Jr. and Moises Silva",
+      "title": "An Introduction to Biblical Hermeneutics: The Search for Meaning",
+      "year": 2007,
+      "note": "A leading statement of grammatical-historical interpretation."
+    },
+    {
+      "author": "G. K. Beale",
+      "title": "The Right Doctrine from the Wrong Texts?",
+      "year": 1994,
+      "note": "Essays on how the New Testament uses the Old, edited by Beale."
+    }
+  ],
+  "related_entries": [
+    "literal-grammatical-historical-vs-canonical-theological/hebrews-1-5-13",
+    "literal-grammatical-historical-vs-canonical-theological/genesis-3-15",
+    "literal-grammatical-historical-vs-canonical-theological/hosea-11-1",
+    "literal-grammatical-historical-vs-canonical-theological/psalm-22-1-18"
+  ]
+}

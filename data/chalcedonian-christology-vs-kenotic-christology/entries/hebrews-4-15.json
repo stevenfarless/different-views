@@ -1,0 +1,159 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/hebrews-4-15",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "Tempted in every way as we are",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 4,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Hebrews 4:15"
+    }
+  ],
+  "question": "Hebrews says Jesus was tempted in every way as we are, yet without sin, and so can sympathize with our weaknesses. What must be true of his inner life for that temptation and sympathy to be real?",
+  "framing": "In plain terms: the high priest who sympathizes with weakness was himself tempted in every respect as we are, yet without sin. Both sides affirm the temptation was real and the sinlessness complete. They differ over the conditions of the temptation. Could a person with immediate access to omnipotence and omniscience be tempted as we are, or does temptation like ours require the self-limitation kenotic models describe? Hebrews also says he learned obedience through suffering, which sharpens the same question.",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "Temptation is real because the human nature is complete, with real appetites, fear, and obedience to learn. Sinlessness does not make it staged.",
+      "arguments": [
+        {
+          "claim": "A complete humanity can be genuinely tempted.",
+          "detail": "Hunger, pain, fear of death, and the desire to avoid suffering are real in a complete human nature, and the Son experienced them through that nature. Temptation's reality depends on the pressure felt, not on any possibility that deity might fail.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 4,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 4:15"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 8,
+              "reference": "Hebrews 5:7-8"
+            }
+          ]
+        },
+        {
+          "claim": "Sympathy rests on shared experience, which the incarnation supplies.",
+          "detail": "He was made like his brothers in every respect and suffered when tempted, so he can help the tempted. The classical account affirms every word of that through the assumed humanity, without requiring the divine nature to be diminished.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 17,
+              "verse_end": 18,
+              "reference": "Hebrews 2:17-18"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 4,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 4:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: temptation does not require the possibility of sinning or the absence of divine resources; it requires real human pressure really endured. Subtracting from deity is not needed to make the sympathy genuine, and it endangers the sinlessness Hebrews insists on."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "Tempted in every way as we are must describe the person's actual experience. A Christ who could draw at will on omnipotence was not tempted under our conditions.",
+      "arguments": [
+        {
+          "claim": "Our temptation includes limitation and dependence.",
+          "detail": "We are tempted as finite creatures who cannot see the end or escape by power. If Jesus faced hunger with omnipotence immediately at hand and omniscience of the outcome fully accessed, his temptation differed in kind from ours, and the sympathy Hebrews promises thins out.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 4,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 4:15"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 4,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Matthew 4:3-4"
+            }
+          ]
+        },
+        {
+          "claim": "Learned obedience implies real process.",
+          "detail": "Hebrews says he learned obedience through what he suffered. Learning is a temporal, experiential process in a unified consciousness, exactly what functional kenosis, life in dependence on the Spirit, is designed to make room for.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "Hebrews 5:8"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 2,
+              "verse_start": 52,
+              "verse_end": 52,
+              "reference": "Luke 2:52"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: locating temptation in a nature while the person retains immediate divine access risks the functional docetism kenotic theologians warn against, limitation in formula and exemption in practice. The text's in every way as we are deserves a model where the conditions match."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "pepeirasmenon",
+      "language": "Greek",
+      "original": "πεπειρασμένον",
+      "note": "Having been tempted or tested, Hebrews' word for Christ's experience in 4:15. The same root describes the testing of believers. How fully the conditions of his testing matched ours is the point under dispute."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Thomas G. Weinandy",
+      "title": "In the Likeness of Sinful Flesh: An Essay on the Humanity of Christ",
+      "year": 1988,
+      "note": "Argues the classical account can take Christ's full humanity with complete seriousness."
+    },
+    {
+      "author": "Bruce L. McCormack",
+      "title": "The Humility of the Eternal Son: Reformed Kenoticism and the Repair of Chalcedon",
+      "year": 2021,
+      "note": "A major modern kenotic proposal that aims to keep Chalcedon's boundaries."
+    },
+    {
+      "author": "Stephen R. Holmes",
+      "title": "The Person of Christ",
+      "year": 2012,
+      "note": "A concise classical account of Chalcedonian Christology and its rivals."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/mark-13-32",
+    "chalcedonian-christology-vs-kenotic-christology/colossians-2-9",
+    "chalcedonian-christology-vs-kenotic-christology/philippians-2-5-11"
+  ]
+}

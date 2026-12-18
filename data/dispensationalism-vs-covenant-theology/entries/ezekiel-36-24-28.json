@@ -1,0 +1,134 @@
+{
+  "id": "dispensationalism-vs-covenant-theology/ezekiel-36-24-28",
+  "schema_version": "0.3.0",
+  "topic": "dispensationalism-vs-covenant-theology",
+  "status": "draft",
+  "version": 1,
+  "title": "Gathered to the land and given a new heart",
+  "passages": [
+    {
+      "book": "EZK",
+      "book_slug": "ezekiel",
+      "chapter": 36,
+      "verse_start": 24,
+      "verse_end": 28,
+      "reference": "Ezekiel 36:24-28"
+    }
+  ],
+  "question": "Ezekiel joins return to the land with cleansing, a new heart, and God's Spirit. Are those two halves fulfilled together for national Israel in the future, or is the spiritual half fulfilled in the church now in a way that reframes the land half?",
+  "framing": "Few texts join land and Spirit so tightly. God promises to gather Israel from the nations, sprinkle clean water, give a new heart, and put his Spirit within them, so they dwell in the land given to their fathers. The dispute is whether the halves can be separated in time and recipient.",
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "The passage promises one package to one people: regathering to the land plus national spiritual renewal. The church experiences the Spirit now, but Ezekiel's promise awaits its complete fulfillment for Israel, land included.",
+      "arguments": [
+        {
+          "claim": "Land and renewal are promised in one breath.",
+          "detail": "Verses 24 and 28 frame the cleansing and new heart with return to and dwelling in the land of the fathers. Splitting the package so the church gets the Spirit and nobody gets the land does not match the text's own shape.",
+          "references": [
+            {
+              "book": "EZK",
+              "book_slug": "ezekiel",
+              "chapter": 36,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "Ezekiel 36:24-28"
+            }
+          ]
+        },
+        {
+          "claim": "The motive is God's name among the nations.",
+          "detail": "God acts so the nations will know he is the Lord when he vindicates his holiness through Israel before their eyes. A visible national restoration fits that stated purpose in a way a purely inward fulfillment does not.",
+          "references": [
+            {
+              "book": "EZK",
+              "book_slug": "ezekiel",
+              "chapter": 36,
+              "verse_start": 24,
+              "verse_end": 28,
+              "reference": "Ezekiel 36:24-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the New Testament echoes of new heart and Spirit: dispensationalists gladly affirm the Spirit is given to the church now. They argue an echo or partial application does not exhaust a prophecy whose own terms include national regathering that has not yet occurred in the described form."
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "The heart of the promise is cleansing and the Spirit, fulfilled at Pentecost and in the new birth. The land language belongs to the old covenant form of the promise, and its substance, God dwelling with his renewed people, is fulfilled in Christ and the church.",
+      "arguments": [
+        {
+          "claim": "Jesus reads new birth through this passage.",
+          "detail": "In John 3 Jesus speaks of being born of water and the Spirit and expects Nicodemus, a teacher of Israel, to understand. Covenant theologians see Ezekiel 36 behind that teaching, applied to entry into God's kingdom now.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 3,
+              "verse_start": 3,
+              "verse_end": 10,
+              "reference": "John 3:3-10"
+            }
+          ]
+        },
+        {
+          "claim": "Paul applies the indwelling promise to the church.",
+          "detail": "In 2 Corinthians 6 Paul quotes the promise that God will dwell among his people and be their God, addressing the largely Gentile Corinthian church. The covenant formula of Ezekiel 36:28 is applied to the present community.",
+          "references": [
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 6,
+              "verse_start": 16,
+              "verse_end": 18,
+              "reference": "2 Corinthians 6:16-18"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the one-package argument: covenant theologians reply that prophecy often joins near and far horizons, and the New Testament itself shows which element is the substance. If the apostles apply the cleansing, Spirit, and dwelling to the church, readers should follow them rather than insist the land element controls the whole."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "lev chadash",
+      "language": "Hebrew",
+      "original": "לֵב חָדָשׁ",
+      "note": "New heart. Both sides agree God gives it by his Spirit. They disagree over whether Ezekiel's promise of it is exhausted by the church's present experience."
+    },
+    {
+      "term": "ruach",
+      "language": "Hebrew",
+      "original": "רוּחַ",
+      "note": "Spirit, breath, or wind. Ezekiel promises God's own Spirit within his people, the same gift the New Testament says was poured out at Pentecost."
+    }
+  ],
+  "sources": [
+    {
+      "author": "J. Dwight Pentecost",
+      "title": "Things to Come",
+      "year": 1958,
+      "note": "A detailed dispensational treatment of prophecy and the kingdom."
+    },
+    {
+      "author": "Peter J. Gentry and Stephen J. Wellum",
+      "title": "Kingdom through Covenant",
+      "year": 2018,
+      "note": "A covenantal reading of the biblical covenants, second edition."
+    },
+    {
+      "author": "Geerhardus Vos",
+      "title": "Biblical Theology",
+      "year": 1948,
+      "note": "A foundational work for covenantal and redemptive-historical reading."
+    }
+  ],
+  "related_entries": [
+    "dispensationalism-vs-covenant-theology/2-samuel-7-12-16",
+    "dispensationalism-vs-covenant-theology/jeremiah-31-31-34",
+    "dispensationalism-vs-covenant-theology/acts-15-13-18",
+    "dispensationalism-vs-covenant-theology/romans-11-25-29"
+  ]
+}

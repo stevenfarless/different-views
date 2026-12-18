@@ -1,0 +1,195 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/john-7-53-8-11",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "The woman caught in adultery",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 7,
+      "verse_start": 53,
+      "verse_end": 11,
+      "reference": "John 7:53-8:11"
+    }
+  ],
+  "question": "Does the story of Jesus and the woman caught in adultery belong in John's Gospel at this place, or was it a treasured story about Jesus that copyists later inserted here?",
+  "framing": "In plain terms: this is one of the best-loved stories in the Gospels, and also one of the least securely placed. It is missing from the earliest Greek copies of John, and in later copies it turns up in several different locations, including after Luke 21:38. The majority text and received text keep it here; critical editions usually bracket it. All three sides can agree the story is old and widely cherished. They disagree over whether John wrote it here and over what should settle that question.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "The passage was not part of John's Gospel as written, though the story itself may preserve an early tradition about Jesus.",
+      "arguments": [
+        {
+          "claim": "The earliest Greek witnesses do not have it, and later copies cannot agree where it goes.",
+          "detail": "The early papyri of John and the great codices Sinaiticus and Vaticanus pass straight from 7:52 to 8:12. When the story appears, it floats: here, after John 7:36, after John 21:25, or after Luke 21:38. Floating placement is the classic sign of a passage that circulated on its own and was inserted where copyists thought it fit.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 7,
+              "verse_start": 52,
+              "verse_end": 52,
+              "reference": "John 7:52"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 8,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "John 8:12"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 21,
+              "verse_start": 38,
+              "verse_end": 38,
+              "reference": "Luke 21:38"
+            }
+          ]
+        },
+        {
+          "claim": "It interrupts John's flow and differs in style.",
+          "detail": "John 7 ends with debate about Jesus' origin and 8:12 resumes his teaching in the temple. The inserted story breaks that connection, uses vocabulary John rarely uses, and calls the opponents scribes and Pharisees in a combination more typical of the other Gospels.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 7,
+              "verse_start": 53,
+              "verse_end": 11,
+              "reference": "John 7:53-8:11"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 8,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "John 8:12"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the majority and received-text case: the story's age and the church's love for it are not in dispute, and critical editions print it in brackets rather than hiding it. But wide later reception cannot turn a floating passage into John's original text. If reception settled originality, its several locations would each have to be original."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "The passage belongs in the text as the dominant Greek tradition carries it. Early loss or local omission explains the gap better than late invention.",
+      "arguments": [
+        {
+          "claim": "The great bulk of the Greek tradition includes the story here.",
+          "detail": "Most surviving Greek manuscripts place the passage at John 7:53-8:11, and the Byzantine stream is coherent about it. A story this distinctive, attached to this spot across the main transmission, is unlikely to be a late insertion that then overran the tradition almost completely.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 7,
+              "verse_start": 53,
+              "verse_end": 11,
+              "reference": "John 7:53-8:11"
+            }
+          ]
+        },
+        {
+          "claim": "There were motives to drop it, and early writers knew it.",
+          "detail": "Augustine reported that some removed the passage for fear it made adultery seem lightly treated. Early Christian writings such as the Didascalia already know a story of Jesus refusing to condemn a sinful woman. Omission by a few early copies, whether from scruple or local accident, fits that record.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 8,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "John 8:11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: absence from a small, regionally narrow set of early witnesses is asked to carry too much weight, and style judgments about a short narrative are easily overstated. The transmissional presumption favors the reading that actually carried the text through the Greek church."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "The passage stands in the received text and should be read as Scripture where the church has always read it. Its reception is part of the evidence, not an embarrassment to it.",
+      "arguments": [
+        {
+          "claim": "The church received and kept this story in its public text.",
+          "detail": "From the Byzantine tradition through the printed editions to the King James Version, the passage was read as part of John. On the preservation account, that sustained reception is how God kept the text identifiable, and a passage carried that way should not be demoted because a few early copies lack it.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 7,
+              "verse_start": 53,
+              "verse_end": 11,
+              "reference": "John 7:53-8:11"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 8,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "John 8:7"
+            }
+          ]
+        },
+        {
+          "claim": "The early evidence is mixed, not one-sided.",
+          "detail": "Some early writers know the story, Augustine explains a motive for removal, and the Latin tradition carries it broadly. Where the record is divided, the received reading keeps the benefit of the doubt rather than yielding to reconstruction.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 8,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "John 8:11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: bracketing a passage the church received for well over a thousand years, on the strength of silence in a few copies, makes the church's text wait on scholarly probability. To the majority case: the count agrees here, but reception and preservation, not numbers, are the ground of confidence."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "pericope",
+      "language": "Greek",
+      "original": "περικοπή",
+      "note": "A section cut out for reading. Scholars call this story the pericope adulterae, the passage about the adulteress. The name itself reflects its history as a detachable unit that appears in different places in different copies."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Zane C. Hodges and Arthur L. Farstad (editors)",
+      "title": "The Greek New Testament According to the Majority Text",
+      "year": 1985,
+      "note": "The majority-text edition, with its transmissional reasoning."
+    },
+    {
+      "author": "Edward F. Hills",
+      "title": "The King James Version Defended: A Christian View of the New Testament Manuscripts",
+      "year": 1984,
+      "note": "A defense of the received text on providential-preservation grounds."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/mark-16-9-20",
+    "critical-text-vs-majority-text-vs-textus-receptus/john-5-3-4",
+    "critical-text-vs-majority-text-vs-textus-receptus/matthew-6-13"
+  ]
+}

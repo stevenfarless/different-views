@@ -1,0 +1,151 @@
+{
+  "id": "plenary-vs-limited-inerrancy/matthew-5-17-18",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "Not an iota, not a dot",
+  "passages": [
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 5,
+      "verse_start": 17,
+      "verse_end": 18,
+      "reference": "Matthew 5:17-18"
+    }
+  ],
+  "question": "When Jesus says not an iota or a dot will pass from the Law until all is accomplished, is he guaranteeing the accuracy of Scripture's smallest details, or declaring the Law's permanence until its fulfillment?",
+  "framing": "In plain terms: Jesus says he came not to abolish the Law and the Prophets but to fulfill them, and that until heaven and earth pass away, not an iota, the smallest Greek letter, or a dot, the smallest stroke of a Hebrew letter, will pass from the Law. Plenary inerrantists hear confidence extending to individual letters. Limited inerrantists hear a declaration about the Law's enduring authority and fulfillment, in the idiom of emphasis, not a statement about textual precision.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "Jesus ties Scripture's permanence to its smallest letters. His confidence reaches details, not only the broad message.",
+      "arguments": [
+        {
+          "claim": "The saying deliberately descends to the smallest marks.",
+          "detail": "Iota and dot are the tiniest elements of writing. Choosing them makes the point that nothing of the Law, down to its least stroke, is disposable. That is a strange way to speak if incidental details may simply be wrong.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 18,
+              "reference": "Matthew 5:17-18"
+            }
+          ]
+        },
+        {
+          "claim": "Jesus argues from details elsewhere in the same way.",
+          "detail": "His resurrection argument turns on the present tense of 'I am the God of Abraham,' and his argument in John 10 turns on a single word. Practice matches precept: the details bear weight because they are trustworthy.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 22,
+              "verse_start": 31,
+              "verse_end": 32,
+              "reference": "Matthew 22:31-32"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 34,
+              "verse_end": 36,
+              "reference": "John 10:34-36"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: calling the saying idiom does not empty it. Emphatic idiom still emphasizes something, and what it emphasizes is the Law's inviolability at the level of its smallest parts. A doctrine that permits false affirmations in the text must explain why Jesus speaks this way about it."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "The saying is about the Law's authority and fulfillment, not about the errorlessness of incidental detail. Its scope is the scope of Jesus' argument.",
+      "arguments": [
+        {
+          "claim": "The context is fulfillment, not textual precision.",
+          "detail": "Jesus is answering whether he abolishes the Law. His point is that the Law stands until its purpose is accomplished in him. Nothing in the Sermon on the Mount context addresses census numbers, attributions, or ancient cosmology.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 20,
+              "reference": "Matthew 5:17-20"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "Luke 16:17"
+            }
+          ]
+        },
+        {
+          "claim": "Permanence of authority is not accuracy of every detail.",
+          "detail": "A law can remain fully in force while its copies contain copyists' variants, as the manuscript tradition of this very verse shows. Jesus' confidence in Scripture's theological reliability, which limited inerrancy affirms, does not by itself settle the status of incidental detail elsewhere.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 5,
+              "verse_start": 18,
+              "verse_end": 18,
+              "reference": "Matthew 5:18"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 35,
+              "verse_end": 35,
+              "reference": "John 10:35"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: Jesus' arguments from detail show Scripture's theological assertions can bear argumentative weight, which both sides affirm. They do not show that every numerical figure in every narrative is errorless, and treating a fulfillment saying as a precision guarantee reads a modern doctrine into an ancient sermon."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "iota",
+      "language": "Greek",
+      "original": "ἰῶτα",
+      "note": "The smallest Greek letter, corresponding to yod, the smallest Hebrew letter. Jesus pairs it with keraia, a tiny stroke or horn of a letter. The pair is the ancient equivalent of dotting every i, which is why the verse is claimed by both sides."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Benjamin B. Warfield",
+      "title": "The Inspiration and Authority of the Bible",
+      "year": 1948,
+      "note": "The classic Princeton formulation of plenary, verbal inspiration and inerrancy."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Biblical Inspiration",
+      "year": 1982,
+      "note": "A limited-inerrancy account from within evangelical scholarship."
+    },
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/2-peter-1-20-21",
+    "plenary-vs-limited-inerrancy/john-10-35",
+    "plenary-vs-limited-inerrancy/acts-7-14-16"
+  ]
+}

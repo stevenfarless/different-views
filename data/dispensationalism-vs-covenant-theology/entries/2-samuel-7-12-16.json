@@ -1,0 +1,134 @@
+{
+  "id": "dispensationalism-vs-covenant-theology/2-samuel-7-12-16",
+  "schema_version": "0.3.0",
+  "topic": "dispensationalism-vs-covenant-theology",
+  "status": "draft",
+  "version": 1,
+  "title": "The promise to David: a throne established forever",
+  "passages": [
+    {
+      "book": "2SA",
+      "book_slug": "2-samuel",
+      "chapter": 7,
+      "verse_start": 12,
+      "verse_end": 16,
+      "reference": "2 Samuel 7:12-16"
+    }
+  ],
+  "question": "Is the promise of an everlasting throne for David's house fulfilled in Christ's present heavenly reign, or does it also require a future earthly reign over restored Israel?",
+  "framing": "God promises David that his offspring will build a house for God's name and that his throne will be established forever. Both sides agree Jesus is the promised son of David. They disagree over where and how he reigns in fulfillment of this text, and whether a future national kingdom is still required.",
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "Jesus is David's heir, but the throne promised was David's throne over Israel. Christ's present heavenly session is real, yet the specific promise awaits his future reign over restored Israel in the kingdom.",
+      "arguments": [
+        {
+          "claim": "The throne in view is the throne of Israel's king.",
+          "detail": "The promise is spoken to Israel's king about his house and kingdom. Its natural sense is a Davidic king ruling God's people Israel. Dispensationalists argue that relocating the throne entirely to heaven changes the promise's content.",
+          "references": [
+            {
+              "book": "2SA",
+              "book_slug": "2-samuel",
+              "chapter": 7,
+              "verse_start": 12,
+              "verse_end": 16,
+              "reference": "2 Samuel 7:12-16"
+            }
+          ]
+        },
+        {
+          "claim": "The angel's announcement keeps the national frame.",
+          "detail": "Gabriel tells Mary her son will receive the throne of his father David and reign over the house of Jacob forever. The house of Jacob is Israel. That future-facing announcement is read as confirming a national fulfillment still to come.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 1,
+              "verse_start": 31,
+              "verse_end": 33,
+              "reference": "Luke 1:31-33"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the appeal to Acts 2: Peter's sermon shows Jesus exalted and reigning as Lord and Christ. Dispensationalists, especially in progressive form, can affirm a present reign inaugurated at the resurrection while denying it exhausts the Davidic promise to Israel. Inauguration is not yet consummation."
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "The promise is fulfilled in Jesus, raised and seated at God's right hand. The New Testament itself applies this text to the resurrection and ascension, so the Davidic throne is occupied now, and the church is the people of his kingdom.",
+      "arguments": [
+        {
+          "claim": "Peter applies the Davidic oath to the resurrection.",
+          "detail": "In Acts 2 Peter argues David foresaw the resurrection of the Christ, who is now exalted at God's right hand. Covenant theologians take this as the apostolic identification of the promise's fulfillment.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 2,
+              "verse_start": 29,
+              "verse_end": 36,
+              "reference": "Acts 2:29-36"
+            }
+          ]
+        },
+        {
+          "claim": "Hebrews applies the sonship line to Jesus directly.",
+          "detail": "Hebrews 1:5 quotes the promise, I will be to him a father and he shall be to me a son, as spoken of Jesus above the angels. The text's ultimate referent is Christ himself, not a future political arrangement.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 13,
+              "reference": "Hebrews 1:5-13"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the house of Jacob argument: covenant theologians reply that the New Testament redefines who belongs to Jacob's house around the Messiah, with Gentiles grafted in. The promise is kept to Israel by being kept to Israel's king and all who are united to him, not by a separate national program alongside the church."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "kisse",
+      "language": "Hebrew",
+      "original": "כִּסֵּא",
+      "note": "Throne. The dispute is over which throne the promise finally means: David's earthly throne restored, or the heavenly throne Christ now occupies as David's heir."
+    },
+    {
+      "term": "bayit",
+      "language": "Hebrew",
+      "original": "בַּיִת",
+      "note": "House. It means both a building and a dynasty. The wordplay matters in 2 Samuel 7, where David wants to build God a house and God promises to build David a house."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Charles C. Ryrie",
+      "title": "Dispensationalism",
+      "year": 1995,
+      "note": "A standard statement of the dispensational position."
+    },
+    {
+      "author": "Peter J. Gentry and Stephen J. Wellum",
+      "title": "Kingdom through Covenant",
+      "year": 2018,
+      "note": "A covenantal reading of the biblical covenants, second edition."
+    },
+    {
+      "author": "O. Palmer Robertson",
+      "title": "The Christ of the Covenants",
+      "year": 1980,
+      "note": "A classic covenant theology statement."
+    }
+  ],
+  "related_entries": [
+    "dispensationalism-vs-covenant-theology/genesis-12-1-3",
+    "dispensationalism-vs-covenant-theology/genesis-15-17-21",
+    "dispensationalism-vs-covenant-theology/jeremiah-31-31-34",
+    "dispensationalism-vs-covenant-theology/ezekiel-36-24-28"
+  ]
+}

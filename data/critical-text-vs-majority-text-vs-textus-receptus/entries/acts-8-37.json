@@ -1,0 +1,171 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/acts-8-37",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "The Ethiopian eunuch's confession",
+  "passages": [
+    {
+      "book": "ACT",
+      "book_slug": "acts",
+      "chapter": 8,
+      "verse_start": 37,
+      "verse_end": 37,
+      "reference": "Acts 8:37"
+    }
+  ],
+  "question": "When the Ethiopian official asks what prevents his baptism, did Philip require a confession of faith in a verse 37, or did later baptismal practice supply that exchange?",
+  "framing": "In plain terms: in the King James Version, Philip answers the eunuch's question with a condition, 'If thou believest with all thine heart, thou mayest,' and the eunuch confesses that Jesus Christ is the Son of God. Most Greek manuscripts, including the majority, do not have this verse, and modern translations usually move it to a footnote. This is a key passage for seeing that the majority text and the received text are different positions: here they part company, and each must argue against the other as well as against the critical text.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "Verse 37 is an early addition reflecting baptismal practice, not part of Acts as written.",
+      "arguments": [
+        {
+          "claim": "The Greek evidence is broadly against it.",
+          "detail": "The verse is absent from the early papyri, the great codices, and the great majority of Greek manuscripts. It appears in a small group of later Greek copies. When early, diverse, and majority evidence agree, the case for addition is strong.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 8,
+              "verse_start": 36,
+              "verse_end": 38,
+              "reference": "Acts 8:36-38"
+            }
+          ]
+        },
+        {
+          "claim": "The verse supplies exactly what later baptismal liturgy wanted.",
+          "detail": "A confession before baptism became standard practice, and the verse provides a scriptural model for it. Irenaeus and Cyprian already know a form of the confession, which shows the addition is ancient, but ancient addition is still addition.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 8,
+              "verse_start": 37,
+              "verse_end": 37,
+              "reference": "Acts 8:37"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 10,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Romans 10:9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the received-text case: early Latin and patristic support proves the confession circulated early, mainly in the West. It does not outweigh the combined Greek evidence, and a preservation account that requires this verse must explain why the Greek church's own copies so broadly lack it."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "Verse 37 is not part of the majority text and should not be printed as Acts. The majority method follows the Greek evidence even when it parts from the received text.",
+      "arguments": [
+        {
+          "claim": "The surviving Greek majority omits the verse.",
+          "detail": "Majority-text editions exclude Acts 8:37 because most Greek manuscripts, across the Byzantine tradition, do not contain it. This is the method working as designed: the dominant Greek stream, not a printed edition, sets the presumption.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 8,
+              "verse_start": 36,
+              "verse_end": 38,
+              "reference": "Acts 8:36-38"
+            }
+          ]
+        },
+        {
+          "claim": "Confessional loyalty cannot substitute for transmission evidence.",
+          "detail": "If the verse is original, its support must come from manuscripts, versions, and citations weighed as evidence. Its presence in the received text and the King James Version is a fact about reception, and reception is what is in question.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 8,
+              "verse_start": 37,
+              "verse_end": 37,
+              "reference": "Acts 8:37"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the received-text case: defending this verse by reception while elsewhere appealing to Byzantine dominance uses two standards. To the critical case: agreement here does not concede the wider method, since the majority presumption still governs where the Greek stream is united the other way."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "Verse 37 belongs to the received text. Its early Latin and patristic attestation shows it was preserved in the church's use even where Greek copies dropped it.",
+      "arguments": [
+        {
+          "claim": "The confession is attested early outside the surviving Greek majority.",
+          "detail": "Irenaeus in the second century and Cyprian in the third reflect the eunuch's confession, and Old Latin and Vulgate witnesses carry the verse. A reading preserved through the church's baptismal teaching and Latin transmission is not a late invention, whatever the surviving Greek count says.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 8,
+              "verse_start": 37,
+              "verse_end": 37,
+              "reference": "Acts 8:37"
+            }
+          ]
+        },
+        {
+          "claim": "Surviving manuscripts are a sample, not a census.",
+          "detail": "Greek copies were lost in large numbers, and the surviving majority reflects later standardization as well as early transmission. Preservation through ecclesiastical reception can carry a reading that the surviving Greek sample underrepresents, which is why the Reformation churches received the verse.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 8,
+              "verse_start": 36,
+              "verse_end": 38,
+              "reference": "Acts 8:36-38"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical and majority cases: both treat the surviving Greek sample as if it were the whole of transmission, and both must explain away second-century knowledge of the confession. The question is whether preservation is measured by surviving copies or by the text the church actually received and used."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "homologeo",
+      "language": "Greek",
+      "original": "ὁμολογέω",
+      "note": "To confess or profess openly. The disputed verse has the eunuch confess Jesus as Son of God before baptism, matching the confession language of Romans 10:9, which is one reason critics see baptismal liturgy behind the addition and defenders see apostolic practice preserved."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Zane C. Hodges and Arthur L. Farstad (editors)",
+      "title": "The Greek New Testament According to the Majority Text",
+      "year": 1985,
+      "note": "The majority-text edition, with its transmissional reasoning."
+    },
+    {
+      "author": "Edward F. Hills",
+      "title": "The King James Version Defended: A Christian View of the New Testament Manuscripts",
+      "year": 1984,
+      "note": "A defense of the received text on providential-preservation grounds."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/john-5-3-4",
+    "critical-text-vs-majority-text-vs-textus-receptus/1-john-5-7-8",
+    "critical-text-vs-majority-text-vs-textus-receptus/revelation-22-19"
+  ]
+}

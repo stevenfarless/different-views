@@ -1,0 +1,179 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/matthew-6-13",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "The doxology of the Lord's Prayer",
+  "passages": [
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 6,
+      "verse_start": 13,
+      "verse_end": 13,
+      "reference": "Matthew 6:13"
+    }
+  ],
+  "question": "Did Matthew's form of the Lord's Prayer end with 'For yours is the kingdom and the power and the glory forever,' or did the church's praying add that ending to the text?",
+  "framing": "In plain terms: nearly everyone who recites the Lord's Prayer ends with the doxology, the praise ascription about kingdom, power, and glory. The earliest copies of Matthew end the prayer at 'deliver us from evil,' and Luke's form of the prayer has no doxology either. The majority text and received text include it; critical editions usually omit it from the text while translations often keep it in a note or brackets. Few variants show so clearly how worship use and manuscript evidence can pull in opposite directions.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "The doxology is the church's liturgical ending absorbed into Matthew's text. It is ancient prayer, but probably not Matthew's wording.",
+      "arguments": [
+        {
+          "claim": "The earliest witnesses end the prayer without it.",
+          "detail": "The early papyri and the great codices Sinaiticus and Vaticanus stop at 'deliver us from evil,' and Luke's version of the prayer also lacks a doxology. Where the doxology appears, its wording varies, as liturgical forms do.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 6,
+              "verse_start": 13,
+              "verse_end": 13,
+              "reference": "Matthew 6:13"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 11,
+              "verse_start": 4,
+              "verse_end": 4,
+              "reference": "Luke 11:4"
+            }
+          ]
+        },
+        {
+          "claim": "Prayer use explains the addition naturally.",
+          "detail": "A prayer recited in worship gathers a closing ascription of praise, and the Didache, an early Christian manual, already ends the prayer with a shorter doxology. Copyists writing the prayer they prayed would supply the familiar ending.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 6,
+              "verse_start": 9,
+              "verse_end": 13,
+              "reference": "Matthew 6:9-13"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the majority and received-text case: the doxology's dominance is exactly what liturgical absorption predicts, so later numbers cannot distinguish original text from beloved addition. Printing it without a note hides a real question about Matthew's wording, however right the words are as prayer."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "The doxology belongs to the text as the dominant Greek tradition carries it. Early omission in a few witnesses does not outweigh that stream.",
+      "arguments": [
+        {
+          "claim": "The Byzantine tradition includes the doxology with broad coherence.",
+          "detail": "Most Greek manuscripts end Matthew's prayer with the kingdom, power, and glory ascription. That is the reading the Greek church transmitted, and the presumption lies with it until a stronger transmissional account displaces it.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 6,
+              "verse_start": 13,
+              "verse_end": 13,
+              "reference": "Matthew 6:13"
+            }
+          ]
+        },
+        {
+          "claim": "Early liturgical use can preserve as well as add.",
+          "detail": "The Didache shows a doxology attached to this prayer very early. That fact fits an original ending retained in worship at least as well as a later invention, and Matthew's fuller form of the prayer already differs from Luke's shorter one.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 6,
+              "verse_start": 9,
+              "verse_end": 13,
+              "reference": "Matthew 6:9-13"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 11,
+              "verse_start": 2,
+              "verse_end": 4,
+              "reference": "Luke 11:2-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: 'copyists prayed it, so they added it' is a plausible story, not a demonstrated one, and the same worship use would preserve an original ending with special tenacity. Internal-evidence stories should not override the main Greek stream on their own."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "The doxology stands in the received text and in the church's prayer. Removing it from the printed text on scholarly probability breaks with the text the church received.",
+      "arguments": [
+        {
+          "claim": "Reception in worship and text run together here.",
+          "detail": "The doxology was prayed, copied, printed in the received text, and carried into the King James Version as part of the Lord's Prayer. On the preservation account, that unbroken public use is how the text was kept, and it deserves more weight than silence in a few early copies.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 6,
+              "verse_start": 13,
+              "verse_end": 13,
+              "reference": "Matthew 6:13"
+            }
+          ]
+        },
+        {
+          "claim": "The burden of proof has not been met.",
+          "detail": "Early witnesses omit and later witnesses include, with wording variation in details. That divided record does not amount to compelling proof against a reading embedded in the church's received text and daily prayer.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 6,
+              "verse_start": 9,
+              "verse_end": 13,
+              "reference": "Matthew 6:9-13"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: a method that cannot leave the Lord's Prayer as the church received it, but must re-decide its ending by committee probability, illustrates the missing ecclesiastical endpoint. To the majority case: the conclusion agrees, though the ground is reception rather than count."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "doxologia",
+      "language": "Greek",
+      "original": "δοξολογία",
+      "note": "An ascription of glory or praise. Doxologies naturally attach to prayers in worship, which is why this ending is both so beloved and so textually disputed: liturgical use can preserve original words or supply new ones."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Zane C. Hodges and Arthur L. Farstad (editors)",
+      "title": "The Greek New Testament According to the Majority Text",
+      "year": 1985,
+      "note": "The majority-text edition, with its transmissional reasoning."
+    },
+    {
+      "author": "John William Burgon",
+      "title": "The Traditional Text of the Holy Gospels Vindicated and Established",
+      "year": 1896,
+      "note": "The classic nineteenth-century defense of the traditional, received text."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/1-john-5-7-8",
+    "critical-text-vs-majority-text-vs-textus-receptus/luke-22-43-44",
+    "critical-text-vs-majority-text-vs-textus-receptus/john-7-53-8-11"
+  ]
+}

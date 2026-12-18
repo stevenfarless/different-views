@@ -1,0 +1,159 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/john-1-14",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "The Word became flesh",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 14,
+      "reference": "John 1:14"
+    }
+  ],
+  "question": "When John says the Word became flesh and dwelt among us, full of grace and truth, does becoming flesh require self-limitation, or assumption of humanity without loss of deity?",
+  "framing": "In plain terms: John's prologue holds the two claims together in a few verses. The Word was God, and the Word became flesh. Chalcedonian Christology reads became as assumption: the Word took flesh to himself without ceasing to be what he was. Kenotic Christology asks whether a Word who retained immediate access to omniscience and omnipotence has really become flesh in the full sense, or only attached flesh to an unchanged divine experience. The verse itself states the fact both sides confess; the mechanism is what they dispute.",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "The Word became flesh by assuming a complete human nature, remaining fully God. Becoming describes the assumption, not a conversion of deity into humanity.",
+      "arguments": [
+        {
+          "claim": "John holds both claims without qualification.",
+          "detail": "The Word was God and the Word became flesh, and John sees his glory as of the only Son. Any account must preserve both at full strength, which is exactly what one person in two natures is built to do.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "John 1:1"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "John 1:14"
+            }
+          ]
+        },
+        {
+          "claim": "Flesh is assumed, deity is not surrendered.",
+          "detail": "Became flesh does not mean ceased to be God, any more than the Word's becoming the light of the world ended his eternal life with the Father. The classical reading is addition without subtraction, and John's glory language supports undiminished deity present in the flesh.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "John 1:14"
+            },
+            {
+              "book": "COL",
+              "book_slug": "colossians",
+              "chapter": 2,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "Colossians 2:9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: John gives no hint of attributes laid aside, and his emphasis on manifested glory in the flesh tells against a veiled or suspended deity. Real humanity is secured by the completeness of what was assumed."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "Becoming flesh must mean entering the real conditions of fleshly life, limitation included, or the becoming is thinner than John's word suggests.",
+      "arguments": [
+        {
+          "claim": "Flesh in John means creaturely limitation and mortality.",
+          "detail": "The Word became flesh, not merely appeared in it, and flesh elsewhere in John is weak, mortal, and dependent. A life with immediate access to omniscience and omnipotence at the personal level does not experience flesh from the inside as other humans do.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "John 1:14"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 6,
+              "verse_start": 63,
+              "verse_end": 63,
+              "reference": "John 6:63"
+            }
+          ]
+        },
+        {
+          "claim": "The glory seen is glory in humility.",
+          "detail": "John's glory is seen in grace and truth, in a life moving toward the cross, not in displays that bypass human conditions. Functional kenosis reads the prologue with Philippians 2: the self-emptying is how the Word's becoming flesh actually worked.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "John 1:14"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 7,
+              "verse_end": 8,
+              "reference": "Philippians 2:7-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: assumption language protects deity, but the question is whether it protects the reality of the human experience. If the person's conscious life always operated with divine resources immediately at hand, became flesh describes an addition to God more than an entrance into our condition."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "sarx",
+      "language": "Greek",
+      "original": "σάρξ",
+      "note": "Flesh, John's word in 1:14. It is a deliberately earthy word for real human existence, weakness included. Both sides claim it: one for the completeness of the nature assumed, the other for the genuineness of the limitation entered."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Stephen R. Holmes",
+      "title": "The Person of Christ",
+      "year": 2012,
+      "note": "A concise classical account of Chalcedonian Christology and its rivals."
+    },
+    {
+      "author": "C. Stephen Evans (editor)",
+      "title": "Exploring Kenotic Christology: The Self-Emptying of God",
+      "year": 2006,
+      "note": "Essays presenting and assessing modern kenotic models, functional forms included."
+    },
+    {
+      "author": "Thomas G. Weinandy",
+      "title": "In the Likeness of Sinful Flesh: An Essay on the Humanity of Christ",
+      "year": 1988,
+      "note": "Argues the classical account can take Christ's full humanity with complete seriousness."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/philippians-2-5-11",
+    "chalcedonian-christology-vs-kenotic-christology/luke-2-52",
+    "chalcedonian-christology-vs-kenotic-christology/colossians-2-9"
+  ]
+}

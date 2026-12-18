@@ -1,0 +1,150 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological/hosea-11-1",
+  "schema_version": "0.3.0",
+  "topic": "literal-grammatical-historical-vs-canonical-theological",
+  "status": "draft",
+  "version": 1,
+  "title": "Out of Egypt I called my son",
+  "passages": [
+    {
+      "book": "HOS",
+      "book_slug": "hosea",
+      "chapter": 11,
+      "verse_start": 1,
+      "verse_end": 1,
+      "reference": "Hosea 11:1"
+    },
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Matthew 2:15"
+    }
+  ],
+  "question": "Hosea 11:1 looks back at Israel's exodus. Matthew quotes it for Jesus' return from Egypt and calls it fulfilled. What kind of reading is Matthew doing, and may ordinary interpreters do the same?",
+  "framing": "This is the classic test case. Hosea speaks in the past tense about Israel, God's son, called out of Egypt, who then turned to idols. Matthew applies the sentence to the child Jesus brought back from Egypt after Herod's death. Nobody in this debate denies Matthew's authority. The dispute is over method.",
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "Hosea meant Israel's exodus, full stop. Matthew draws a typological correspondence: Jesus relives Israel's story as its true Son. That is inspired application of a pattern, and it works precisely because Hosea's meaning stays fixed on Israel.",
+      "arguments": [
+        {
+          "claim": "The context is retrospective and accusatory.",
+          "detail": "Hosea 11 recounts God's past love and Israel's rebellion. The verse cannot, in its own grammar and setting, be a prediction of Jesus. Any honest reading starts there.",
+          "references": [
+            {
+              "book": "HOS",
+              "book_slug": "hosea",
+              "chapter": 11,
+              "verse_start": 1,
+              "verse_end": 2,
+              "reference": "Hosea 11:1-2"
+            }
+          ]
+        },
+        {
+          "claim": "Typology needs a stable original referent.",
+          "detail": "A type only functions if the earlier reality is real and understood on its own terms. Israel really was God's son called from Egypt. Jesus corresponds to that pattern and exceeds it. Correspondence is not a second meaning hidden in Hosea's words.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 2,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Matthew 2:15-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that Matthew models a freer method: the apostles wrote under inspiration and could identify correspondences with an authority later readers do not have. Their practice shows patterns exist. It does not license readers to assign new meanings to texts at will."
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "Matthew is reading Hosea the way the canon invites. Sonship and exodus are load-bearing patterns: Israel the son fails, and Jesus the Son retraces the story faithfully. The fuller significance was built into the pattern by the divine author.",
+      "arguments": [
+        {
+          "claim": "The pattern is textual, not decorative.",
+          "detail": "Exodus calls Israel God's firstborn son. Hosea repeats the sonship. Matthew's Gospel then stages Jesus through Egypt, water, and wilderness, mirroring Israel's story step by step. The correspondence is dense and deliberate.",
+          "references": [
+            {
+              "book": "EXO",
+              "book_slug": "exodus",
+              "chapter": 4,
+              "verse_start": 22,
+              "verse_end": 23,
+              "reference": "Exodus 4:22-23"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 2,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Matthew 2:15-15"
+            }
+          ]
+        },
+        {
+          "claim": "Fulfilled is Matthew's chosen word.",
+          "detail": "Matthew does not say the verse merely resembles Jesus' story. He says it was fulfilled. Canonical readers argue a method that must redescribe Matthew's own claim as mere application is not describing apostolic practice accurately.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 2,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Matthew 2:15-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the unique-apostolic-authority reply: canonical readers grant the apostles' unique authority for doctrine. Their point is descriptive before it is permissive. If the apostles read this way at the center of their proclamation, a Christian hermeneutic should be able to say what they are doing without embarrassment, then state controls for imitation."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ben",
+      "language": "Hebrew",
+      "original": "בֵּן",
+      "note": "Son. Used of Israel collectively in Hosea and Exodus, and of Jesus individually in Matthew. The movement from corporate son to representative Son is the heart of the dispute."
+    },
+    {
+      "term": "pleroo",
+      "language": "Greek",
+      "original": "πληρόω",
+      "note": "To fulfill or fill up. Matthew's fulfillment formula covers predictions and patterns alike. The sides disagree over what kind of filling Hosea 11:1 receives."
+    }
+  ],
+  "sources": [
+    {
+      "author": "G. K. Beale",
+      "title": "The Right Doctrine from the Wrong Texts?",
+      "year": 1994,
+      "note": "Essays on how the New Testament uses the Old, edited by Beale."
+    },
+    {
+      "author": "Walter C. Kaiser Jr. and Moises Silva",
+      "title": "An Introduction to Biblical Hermeneutics: The Search for Meaning",
+      "year": 2007,
+      "note": "A leading statement of grammatical-historical interpretation."
+    },
+    {
+      "author": "James M. Hamilton Jr.",
+      "title": "Typology: Understanding the Bible's Promise-Shaped Patterns",
+      "year": 2022,
+      "note": "A defense of typology as a feature of the Bible's own patterns."
+    }
+  ],
+  "related_entries": [
+    "literal-grammatical-historical-vs-canonical-theological/genesis-3-15",
+    "literal-grammatical-historical-vs-canonical-theological/isaiah-7-14",
+    "literal-grammatical-historical-vs-canonical-theological/psalm-22-1-18",
+    "literal-grammatical-historical-vs-canonical-theological/daniel-9-24-27"
+  ]
+}

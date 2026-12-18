@@ -1,0 +1,159 @@
+{
+  "id": "plenary-vs-limited-inerrancy/mark-2-25-26",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "In the time of Abiathar the high priest",
+  "passages": [
+    {
+      "book": "MRK",
+      "book_slug": "mark",
+      "chapter": 2,
+      "verse_start": 25,
+      "verse_end": 26,
+      "reference": "Mark 2:25-26"
+    }
+  ],
+  "question": "Jesus says David ate the consecrated bread in the time of Abiathar the high priest, but 1 Samuel names Abiathar's father Ahimelech. Is this a loose era reference, or an incidental inaccuracy in Mark's report?",
+  "framing": "In plain terms: defending his disciples for plucking grain on the Sabbath, Jesus recalls David eating the bread of the Presence, which only priests could eat. Mark's Jesus dates it in the time of Abiathar the high priest. In 1 Samuel 21 the priest is Ahimelech; Abiathar is his son, who escapes Saul's massacre and becomes David's priest. Matthew and Luke tell the same story without naming the priest at all. The case is small, which is the point: the two doctrines differ precisely over whether small inaccuracies are possible.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "The phrase dates the episode to Abiathar's era and priestly house. Read by ancient conventions, it is imprecise at most, not false.",
+      "arguments": [
+        {
+          "claim": "Abiathar belongs to the episode and its aftermath.",
+          "detail": "Abiathar was Ahimelech's son, present in the priestly family, the sole survivor of Saul's slaughter of the priests, and David's high priest thereafter. 'In the time of Abiathar' can mark the period by its best-known priest, as ancient writers regularly dated by prominent figures.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 2,
+              "verse_start": 25,
+              "verse_end": 26,
+              "reference": "Mark 2:25-26"
+            },
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 22,
+              "verse_start": 20,
+              "verse_end": 23,
+              "reference": "1 Samuel 22:20-23"
+            }
+          ]
+        },
+        {
+          "claim": "The Greek phrase allows a broader sense.",
+          "detail": "The construction can mean in the passage about Abiathar, pointing to the section of Scripture, as in Mark 12:26, 'in the passage about the bush.' On that reading Jesus cites the text unit, not the officiating priest's name.",
+          "references": [
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 2,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Mark 2:26"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 12,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Mark 12:26"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: Matthew and Luke omitting the name shows editorial choice, not correction of an error, since they abbreviate Mark elsewhere too. A phrase with two legitimate senses, one of them accurate, should not be scored as a false affirmation."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "On its natural reading, the name is wrong: the priest was Ahimelech. This is the kind of incidental inaccuracy limited inerrancy expects and plenary inerrancy must explain away.",
+      "arguments": [
+        {
+          "claim": "1 Samuel is explicit about the priest's identity.",
+          "detail": "Ahimelech gives David the bread and is later killed for it; Abiathar escapes and joins David afterward. Mark's dating by Abiathar as high priest at the time does not match the narrative Mark is citing.",
+          "references": [
+            {
+              "book": "1SA",
+              "book_slug": "1-samuel",
+              "chapter": 21,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "1 Samuel 21:1-6"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 2,
+              "verse_start": 25,
+              "verse_end": 26,
+              "reference": "Mark 2:25-26"
+            }
+          ]
+        },
+        {
+          "claim": "The parallels quietly drop the detail.",
+          "detail": "Matthew 12 and Luke 6 retell the Sabbath controversy without the priest's name. That is consistent with the later evangelists avoiding a detail they knew or sensed was off, and it shows the detail was never load-bearing for the teaching.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 12,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Matthew 12:3-4"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 6,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Luke 6:3-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: era-reference and passage-reference readings are possible only with effort, and the effort must be repeated at case after case. The theological argument about the Sabbath stands either way; what the limited account declines is the claim that every such detail must be exact."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "epi Abiathar",
+      "language": "Greek",
+      "original": "ἐπὶ Ἀβιαθάρ",
+      "note": "In the time of Abiathar, Mark's phrase in 2:26. The preposition epi with a person usually means in the time of, which is why the natural reading names Abiathar as the priest of the episode and the debate turns on how much weight that natural reading carries."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    },
+    {
+      "author": "Peter Enns",
+      "title": "Inspiration and Incarnation: Evangelicals and the Problem of the Old Testament",
+      "year": 2005,
+      "note": "Argues inspiration works through genuinely human, ancient texts, phenomena included."
+    },
+    {
+      "author": "International Council on Biblical Inerrancy",
+      "title": "The Chicago Statement on Biblical Inerrancy",
+      "year": 1978,
+      "note": "The modern plenary-inerrancy standard, including its qualifications about genre and the original manuscripts."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/matthew-27-9-10",
+    "plenary-vs-limited-inerrancy/acts-7-14-16",
+    "plenary-vs-limited-inerrancy/2-peter-1-20-21"
+  ]
+}

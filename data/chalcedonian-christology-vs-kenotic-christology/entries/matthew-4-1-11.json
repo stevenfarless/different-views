@@ -1,0 +1,159 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/matthew-4-1-11",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "The temptation in the wilderness",
+  "passages": [
+    {
+      "book": "MAT",
+      "book_slug": "matthew",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 11,
+      "reference": "Matthew 4:1-11"
+    }
+  ],
+  "question": "In the wilderness Jesus, hungry after forty days, refuses to turn stones to bread and answers Satan from Deuteronomy. Was he refusing to use divine power he retained, or living within a self-limitation that made the refusal structural?",
+  "framing": "In plain terms: the Spirit leads Jesus into the wilderness to be tempted. Hungry, he is challenged to command stones to become bread, to throw himself from the temple, and to take the kingdoms of the world by worshiping Satan. Each time he answers with Scripture and refuses. Both sides see the second Adam succeeding where Israel and Adam failed. They differ over the conditions: a Son who retained omnipotence and refused its misuse, or a Son who had veiled his prerogatives and met the test in dependence on the Spirit and the word, as his followers must.",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "Jesus refuses to misuse divine power and prerogative. The temptation is real in his humanity; the refusal is the obedience of the Son who remains fully God.",
+      "arguments": [
+        {
+          "claim": "The temptations presuppose real divine sonship and power.",
+          "detail": "If you are the Son of God is the tempter's premise, and turning stones to bread is presented as something Jesus could do. The test is whether he will use his prerogatives outside the Father's will, not whether he possesses them.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 4,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "Matthew 4:3-4"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 14,
+              "reference": "John 1:14"
+            }
+          ]
+        },
+        {
+          "claim": "He answers as the obedient man, which the complete humanity explains.",
+          "detail": "Quoting Deuteronomy, trusting the Father, and refusing shortcuts are the acts of a complete human nature in perfect obedience. Nothing in the scene requires suspended attributes, only a humanity that does not grasp at divine privilege.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 4,
+              "verse_start": 4,
+              "verse_end": 10,
+              "reference": "Matthew 4:4-10"
+            },
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "Philippians 2:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: a temptation to misuse retained power is a genuine temptation, arguably sharper than one where the power is unavailable. The classical account does not make the wilderness staged; it makes the refusal meaningful."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "Jesus meets the test in dependence on the Spirit and Scripture, within a real self-limitation. That is why his victory is a pattern his followers can actually follow.",
+      "arguments": [
+        {
+          "claim": "The Spirit's leading frames the whole episode.",
+          "detail": "Jesus is led by the Spirit, fasts, hungers, and answers from the written word, the resources given to God's people. Functional kenosis reads this as the incarnate life lived in dependence rather than by drawing on veiled omnipotence.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 4,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "Matthew 4:1-4"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 4,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "Luke 4:1"
+            }
+          ]
+        },
+        {
+          "claim": "Tempted as we are requires comparable conditions.",
+          "detail": "Hebrews grounds our comfort in temptation in every way as we are. A test faced with omnipotence immediately accessible differs in kind from ours; a test faced within voluntary limitation matches the text's promise.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 4,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Hebrews 4:15"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 4,
+              "verse_start": 11,
+              "verse_end": 11,
+              "reference": "Matthew 4:11"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: if the stones-to-bread option was refused from a position of retained, accessible omnipotence, the hunger and the forty days do less work in the story than Matthew gives them. The kenotic reading lets the wilderness be the genuinely human ordeal the narrative portrays, while the Son remains fully God in being."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "peirazo",
+      "language": "Greek",
+      "original": "πειράζω",
+      "note": "To test or tempt, Matthew's word for Satan's approach and the Spirit's purpose in the wilderness. Testing reveals what is in a person. The debate is over the conditions under which the Son underwent the test."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Stephen R. Holmes",
+      "title": "The Person of Christ",
+      "year": 2012,
+      "note": "A concise classical account of Chalcedonian Christology and its rivals."
+    },
+    {
+      "author": "C. Stephen Evans (editor)",
+      "title": "Exploring Kenotic Christology: The Self-Emptying of God",
+      "year": 2006,
+      "note": "Essays presenting and assessing modern kenotic models, functional forms included."
+    },
+    {
+      "author": "Thomas G. Weinandy",
+      "title": "In the Likeness of Sinful Flesh: An Essay on the Humanity of Christ",
+      "year": 1988,
+      "note": "Argues the classical account can take Christ's full humanity with complete seriousness."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/john-11-33-35",
+    "chalcedonian-christology-vs-kenotic-christology/philippians-2-5-11",
+    "chalcedonian-christology-vs-kenotic-christology/mark-13-32"
+  ]
+}

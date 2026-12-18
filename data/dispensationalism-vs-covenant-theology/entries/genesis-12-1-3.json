@@ -1,0 +1,134 @@
+{
+  "id": "dispensationalism-vs-covenant-theology/genesis-12-1-3",
+  "schema_version": "0.3.0",
+  "topic": "dispensationalism-vs-covenant-theology",
+  "status": "draft",
+  "version": 1,
+  "title": "The call of Abraham: land, nation, and blessing to all peoples",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 12,
+      "verse_start": 1,
+      "verse_end": 3,
+      "reference": "Genesis 12:1-3"
+    }
+  ],
+  "question": "When God promises Abraham land, a great nation, and blessing for all families of the earth, are those three strands fulfilled together in Christ and the church, or does the land and nation strand still await fulfillment for national Israel?",
+  "framing": "This short passage contains the whole dispute in seed form. Both sides agree the blessing strand reaches the nations through Christ. They disagree about whether the land and nation strands travel with it into the church, or remain promises to Abraham's physical descendants as a nation.",
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "The promise has distinct strands. Blessing reaches all peoples through Christ and is shared by the church now. Land and national greatness were promised to Abraham's descendants as a people and still await their full literal fulfillment.",
+      "arguments": [
+        {
+          "claim": "The promise is addressed to Abraham and his offspring as a concrete people.",
+          "detail": "God tells Abraham to go to a land he will be shown and promises to make him a great nation. The first hearers would understand land and nation in ordinary territorial and ethnic terms. A reading that removes both needs strong textual warrant, and dispensationalists argue the burden of proof lies there.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 12,
+              "verse_start": 1,
+              "verse_end": 3,
+              "reference": "Genesis 12:1-3"
+            }
+          ]
+        },
+        {
+          "claim": "Sharing one strand does not cancel the others.",
+          "detail": "Paul applies the blessing strand to Gentile believers in Galatians 3. Dispensationalists read that as a real but partial application. Nothing in Galatians says the land strand has been transferred or withdrawn, so the original recipients still await it.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that Paul treats the promise as one whole: applying the blessing to the nations is exactly what Genesis 12:3 itself foresaw, so that application confirms the promise rather than redefining its other strands. Confirmation of one part is not cancellation of the rest."
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "The promise is one promise with one goal. Abraham's offspring, land, and worldwide blessing converge on Christ, and those united to Christ are Abraham's heirs. The land was a real first installment pointing to a greater inheritance.",
+      "arguments": [
+        {
+          "claim": "Paul identifies the offspring to whom the promise was made.",
+          "detail": "In Galatians 3 Paul argues the promises were spoken to Abraham and to his seed, singular, meaning Christ, and that those who belong to Christ are Abraham's offspring and heirs. Covenant theologians take this as the apostolic reading of Genesis 12 itself, not a secondary application.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        },
+        {
+          "claim": "The blessing to all families was the stated goal from the start.",
+          "detail": "Genesis 12:3 already aims beyond one nation. On this reading the nation and land served that wider purpose, so fulfillment in a multinational people in Christ matches the promise's own direction rather than replacing it.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 12,
+              "verse_start": 1,
+              "verse_end": 3,
+              "reference": "Genesis 12:1-3"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the burden-of-proof argument: covenant theologians reply that the New Testament itself supplies the warrant. If Paul says the seed is Christ and believers are the heirs, the question is not whether a later reading may move the promise, but whether readers will follow the apostle's own account of where it lands."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "zera",
+      "language": "Hebrew",
+      "original": "זֶרַע",
+      "note": "Seed or offspring. It can mean one descendant or a whole line of descendants. Paul's argument in Galatians 3 turns on reading it as pointing ultimately to Christ. Dispensationalists note the word ordinarily covers the national line as well."
+    },
+    {
+      "term": "berakhah",
+      "language": "Hebrew",
+      "original": "בְּרָכָה",
+      "note": "Blessing. Both sides agree the blessing of Abraham reaches the nations in Christ. They disagree over whether the land and nation promises are fulfilled in the same movement."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Charles C. Ryrie",
+      "title": "Dispensationalism",
+      "year": 1995,
+      "note": "A standard statement of the dispensational position."
+    },
+    {
+      "author": "O. Palmer Robertson",
+      "title": "The Christ of the Covenants",
+      "year": 1980,
+      "note": "A classic covenant theology statement."
+    },
+    {
+      "author": "Peter J. Gentry and Stephen J. Wellum",
+      "title": "Kingdom through Covenant",
+      "year": 2018,
+      "note": "A covenantal reading of the biblical covenants, second edition."
+    }
+  ],
+  "related_entries": [
+    "dispensationalism-vs-covenant-theology/galatians-3-26-29",
+    "dispensationalism-vs-covenant-theology/ephesians-2-11-22",
+    "dispensationalism-vs-covenant-theology/genesis-15-17-21",
+    "dispensationalism-vs-covenant-theology/2-samuel-7-12-16"
+  ]
+}

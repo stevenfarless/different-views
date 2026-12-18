@@ -1,0 +1,159 @@
+{
+  "id": "deuterocanon-include-vs-exclude/sirach-44-1-15",
+  "schema_version": "0.3.0",
+  "topic": "deuterocanon-include-vs-exclude",
+  "status": "draft",
+  "version": 1,
+  "title": "Let us now praise famous men",
+  "passages": [
+    {
+      "book": "SIR",
+      "book_slug": "sirach",
+      "chapter": 44,
+      "verse_start": 1,
+      "verse_end": 15,
+      "reference": "Sirach 44:1-15"
+    }
+  ],
+  "question": "Sirach's praise of Israel's famous men reads like a companion to Hebrews 11. Does its place in the Greek collections and the church's reading make it Scripture, or does its own author's framing place it among the other books?",
+  "framing": "In plain terms: Sirach, also called Ecclesiasticus, pauses its wisdom teaching to praise the famous men of Israel's history, from Enoch and Noah through the patriarchs and beyond. Note first that Sirach's canonical status is itself the dispute: Catholics and Orthodox receive it as Scripture, Protestants generally do not, though many have valued it. Sirach is unusually informative for the canon question because its author's grandson, who translated it into Greek, wrote a prologue describing the Law, the Prophets, and the other books of the fathers, and early church writers quoted Sirach constantly.",
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "Sirach was read, quoted, and copied as Scripture in the early church, and stands in the Greek collections the apostles' churches inherited.",
+      "arguments": [
+        {
+          "claim": "Early Christian use was extensive and unembarrassed.",
+          "detail": "Church writers quote Sirach's moral teaching as authoritative wisdom, and the book appears in the great Greek codices among the wisdom books. A book received that way across regions carries the reception evidence the inclusion position rests on.",
+          "references": [
+            {
+              "book": "SIR",
+              "book_slug": "sirach",
+              "chapter": 44,
+              "verse_start": 1,
+              "verse_end": 15,
+              "reference": "Sirach 44:1-15"
+            },
+            {
+              "book": "SIR",
+              "book_slug": "sirach",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "Sirach 1:1"
+            }
+          ]
+        },
+        {
+          "claim": "The prologue shows a living, broader scriptural world.",
+          "detail": "The translator speaks of the Law, the Prophets, and the other books, and offers his grandfather's work to readers who love learning. That is the sound of a scriptural culture wider than a closed list, the world in which the early church's Old Testament took shape.",
+          "references": [
+            {
+              "book": "SIR",
+              "book_slug": "sirach",
+              "chapter": 44,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Sirach 44:15"
+            },
+            {
+              "book": "PRO",
+              "book_slug": "proverbs",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 6,
+              "reference": "Proverbs 1:1-6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion case: distinguishing Sirach as useful but not canonical is a later precision read back into a church that quoted it as Scripture. The reception record, not a theory about when prophecy ceased, should govern."
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "Sirach's own prologue distinguishes the Law and Prophets from the other books, and its author presents himself as a sage, not a prophet. The book's value is not in question; its canonicity is.",
+      "arguments": [
+        {
+          "claim": "The prologue itself draws a line.",
+          "detail": "The translator groups the Law and the Prophets as the authoritative core and places his grandfather's work among the other books that follow. That contemporary distinction, from within the book's own front matter, matches the narrower canon's logic.",
+          "references": [
+            {
+              "book": "SIR",
+              "book_slug": "sirach",
+              "chapter": 44,
+              "verse_start": 1,
+              "verse_end": 15,
+              "reference": "Sirach 44:1-15"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 24,
+              "verse_start": 44,
+              "verse_end": 44,
+              "reference": "Luke 24:44"
+            }
+          ]
+        },
+        {
+          "claim": "The Hebrew canon's custodians did not receive it.",
+          "detail": "Sirach was written in Hebrew, yet it was not included in the Hebrew canon, though fragments survived at Qumran and Masada. A Hebrew wisdom book the Jewish community preserved but did not canonize is strong evidence that preservation and canonicity were already distinct categories.",
+          "references": [
+            {
+              "book": "SIR",
+              "book_slug": "sirach",
+              "chapter": 50,
+              "verse_start": 27,
+              "verse_end": 27,
+              "reference": "Sirach 50:27"
+            },
+            {
+              "book": "PRO",
+              "book_slug": "proverbs",
+              "chapter": 31,
+              "verse_start": 10,
+              "verse_end": 10,
+              "reference": "Proverbs 31:10"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inclusion case: constant quotation proves Sirach was loved and useful, which Protestant traditions have often granted by printing it for instruction. What quotation cannot prove is that the church's warm use overrode the boundary its own prologue acknowledges."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "sophia",
+      "language": "Greek",
+      "original": "σοφία",
+      "note": "Wisdom, the book's great theme and the quality Sirach praises in Israel's famous men. Wisdom literature is where the canon boundary is hardest to draw by content, since Sirach sounds so much like Proverbs, which is why both sides argue from reception and lists instead."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "An Introduction to the Apocrypha",
+      "year": 1957,
+      "note": "A standard introduction to the books, their contents, and their reception."
+    },
+    {
+      "author": "Edmon L. Gallagher and John D. Meade",
+      "title": "The Biblical Canon Lists from Early Christianity",
+      "year": 2017,
+      "note": "The early canon lists collected and analyzed, useful to both sides."
+    },
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    }
+  ],
+  "related_entries": [
+    "deuterocanon-include-vs-exclude/wisdom-of-solomon-2-12-20",
+    "deuterocanon-include-vs-exclude/john-10-22-23",
+    "deuterocanon-include-vs-exclude/hebrews-11-35-38"
+  ]
+}

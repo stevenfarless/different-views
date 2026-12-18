@@ -1,0 +1,167 @@
+{
+  "id": "deuterocanon-include-vs-exclude/wisdom-of-solomon-2-12-20",
+  "schema_version": "0.3.0",
+  "topic": "deuterocanon-include-vs-exclude",
+  "status": "draft",
+  "version": 1,
+  "title": "The righteous man who calls God his father",
+  "passages": [
+    {
+      "book": "WIS",
+      "book_slug": "wisdom-of-solomon",
+      "chapter": 2,
+      "verse_start": 12,
+      "verse_end": 20,
+      "reference": "Wisdom of Solomon 2:12-20"
+    }
+  ],
+  "question": "Wisdom describes wicked men plotting against a righteous man who calls God his father and is condemned to a shameful death. Did the New Testament writers draw on this as Scripture, or on the older pattern of the suffering righteous in the Psalms and Isaiah?",
+  "framing": "In plain terms: in Wisdom of Solomon, ungodly men resolve to test the righteous man who claims God as his father, reasoning that if he is God's son, God will rescue him from a shameful death. Readers hear the mockery at the cross: 'He trusts in God; let God deliver him now.' Note first that Wisdom's canonical status is itself the dispute: Catholics and Orthodox receive it as Scripture, Protestants generally do not. The question here is whether New Testament echoes of its language show the apostles treating it as Scripture.",
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "The passage's language and logic echo through the passion accounts and early Christian preaching, as expected if Wisdom stood among the church's Scriptures.",
+      "arguments": [
+        {
+          "claim": "The parallels are detailed, not just thematic.",
+          "detail": "A righteous man, reproached for calling God his father, tested by torment, condemned to a shameful death on the logic that God will rescue his son: the cluster matches Matthew's crucifixion mockery point by point. Early Christians read Wisdom as a witness to Christ because their Greek Scriptures contained it.",
+          "references": [
+            {
+              "book": "WIS",
+              "book_slug": "wisdom-of-solomon",
+              "chapter": 2,
+              "verse_start": 12,
+              "verse_end": 20,
+              "reference": "Wisdom of Solomon 2:12-20"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 27,
+              "verse_start": 41,
+              "verse_end": 43,
+              "reference": "Matthew 27:41-43"
+            }
+          ]
+        },
+        {
+          "claim": "Wisdom circulated inside the Greek scriptural collections.",
+          "detail": "The book stands in the great Greek codices alongside Psalms and Proverbs, and its teaching on the righteous and the ungodly shaped early Christian vocabulary. Reception of that breadth is evidence of canonical standing in the early church.",
+          "references": [
+            {
+              "book": "WIS",
+              "book_slug": "wisdom-of-solomon",
+              "chapter": 2,
+              "verse_start": 23,
+              "verse_end": 23,
+              "reference": "Wisdom of Solomon 2:23"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 5,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "Romans 5:12"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion case: tracing every echo back to Psalms and Isaiah explains the theme but not the specific father-son testing logic. The apostolic writers' Greek Bible included Wisdom, and their language shows its influence whether or not a citation formula appears."
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "The New Testament never cites Wisdom as Scripture. The parallels come from the shared pattern of the suffering righteous, which Wisdom itself borrowed from the Psalms and Isaiah.",
+      "arguments": [
+        {
+          "claim": "Echo is not citation, and the source pattern is protocanonical.",
+          "detail": "Psalm 22, Isaiah 53, and the righteous sufferer of the Psalms already contain the mockery, the trust, and the plea for rescue. Matthew's account can be explained from those texts, which the evangelists cite openly, without treating Wisdom as a source of authority.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 22,
+              "verse_start": 7,
+              "verse_end": 8,
+              "reference": "Psalms 22:7-8"
+            },
+            {
+              "book": "ISA",
+              "book_slug": "isaiah",
+              "chapter": 53,
+              "verse_start": 3,
+              "verse_end": 5,
+              "reference": "Isaiah 53:3-5"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 27,
+              "verse_start": 43,
+              "verse_end": 43,
+              "reference": "Matthew 27:43"
+            }
+          ]
+        },
+        {
+          "claim": "Influence does not settle canonicity, as Jude and Enoch show.",
+          "detail": "A book can shape vocabulary and imagination without being Scripture. The exclusion position grants Wisdom's antiquity, beauty, and influence, and denies only that influence amounts to canon.",
+          "references": [
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 15,
+              "reference": "Jude 1:14-15"
+            },
+            {
+              "book": "WIS",
+              "book_slug": "wisdom-of-solomon",
+              "chapter": 2,
+              "verse_start": 12,
+              "verse_end": 20,
+              "reference": "Wisdom of Solomon 2:12-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inclusion case: if verbal echo canonized a book, the argument would prove too much, as the Enoch case shows. What is missing is any apostolic treatment of Wisdom with the formulas and authority given to the protocanon, and that absence is systematic, not accidental."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "dikaios",
+      "language": "Greek",
+      "original": "δίκαιος",
+      "note": "Righteous, the word Wisdom uses for the persecuted man and Matthew uses in the same passion context. Shared vocabulary shows a shared world of Scripture and tradition; whether it shows shared canonicity is the disputed inference."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "An Introduction to the Apocrypha",
+      "year": 1957,
+      "note": "A standard introduction to the books, their contents, and their reception."
+    },
+    {
+      "author": "Albert C. Sundberg Jr.",
+      "title": "The Old Testament of the Early Church",
+      "year": 1964,
+      "note": "Argues the early church's Old Testament was broader than the later rabbinic canon."
+    },
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    }
+  ],
+  "related_entries": [
+    "deuterocanon-include-vs-exclude/2-maccabees-12-43-46",
+    "deuterocanon-include-vs-exclude/sirach-44-1-15",
+    "deuterocanon-include-vs-exclude/romans-3-2"
+  ]
+}

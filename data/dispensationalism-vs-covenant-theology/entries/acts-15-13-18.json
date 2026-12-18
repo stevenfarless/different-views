@@ -1,0 +1,134 @@
+{
+  "id": "dispensationalism-vs-covenant-theology/acts-15-13-18",
+  "schema_version": "0.3.0",
+  "topic": "dispensationalism-vs-covenant-theology",
+  "status": "draft",
+  "version": 1,
+  "title": "James at the Jerusalem council: Amos and the Gentiles",
+  "passages": [
+    {
+      "book": "ACT",
+      "book_slug": "acts",
+      "chapter": 15,
+      "verse_start": 13,
+      "verse_end": 18,
+      "reference": "Acts 15:13-18"
+    }
+  ],
+  "question": "When James quotes Amos about rebuilding David's fallen tent to justify receiving Gentiles, is he saying the prophecy is being fulfilled in the church now, or only that Gentile inclusion agrees with what the prophets foresaw for a later age?",
+  "framing": "The Jerusalem council faced a practical question: must Gentile believers keep the law of Moses? James answered by quoting Amos 9, about God rebuilding David's tent so that the rest of mankind may seek the Lord. How that quotation functions is a test case for the whole debate.",
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "James says the prophets agree with Gentile inclusion. He does not say Amos is being fulfilled in the church. The rebuilding of David's tent remains a future kingdom event, and present Gentile blessing is consistent with it without being its fulfillment.",
+      "arguments": [
+        {
+          "claim": "James uses the language of agreement, not fulfillment.",
+          "detail": "His words are that the words of the prophets agree with what God is doing among the Gentiles. Dispensationalists note he does not use the fulfillment formulas Matthew uses elsewhere, which suggests a looser relation.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 15,
+              "verse_start": 13,
+              "verse_end": 18,
+              "reference": "Acts 15:13-18"
+            }
+          ]
+        },
+        {
+          "claim": "Amos in context is about Israel's restoration.",
+          "detail": "Amos 9 promises Israel planted in its land never again to be uprooted. Reading the rebuilding of David's tent as the present church, on this view, detaches verse 11 from the national restoration that surrounds it.",
+          "references": [
+            {
+              "book": "AMO",
+              "book_slug": "amos",
+              "chapter": 9,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "Amos 9:11-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the claim that James must be claiming fulfillment: a text can agree with a present development by showing God's long-standing purpose to bless Gentiles, without the prophesied event itself having arrived. Agreement is a real relation, and it is the one James names."
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "James treats Amos as fulfilled in what God is doing now. David's tent is being rebuilt in the risen Christ and his multinational people, which is why Gentiles can be received without becoming Jews first.",
+      "arguments": [
+        {
+          "claim": "The argument only works if the prophecy is in effect.",
+          "detail": "James is settling present church practice. If Amos described only a distant future, it could not authorize receiving Gentiles now. The quotation functions as a fulfillment claim, whatever the exact formula.",
+          "references": [
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 15,
+              "verse_start": 13,
+              "verse_end": 18,
+              "reference": "Acts 15:13-18"
+            }
+          ]
+        },
+        {
+          "claim": "The rebuilt tent gathers the nations, as Amos said.",
+          "detail": "Amos foresaw the nations called by God's name seeking the Lord under restored Davidic rule. Covenant theologians see exactly that in the church's mission, with Christ the Davidic king already enthroned.",
+          "references": [
+            {
+              "book": "AMO",
+              "book_slug": "amos",
+              "chapter": 9,
+              "verse_start": 11,
+              "verse_end": 15,
+              "reference": "Amos 9:11-15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the agreement-not-fulfillment distinction: covenant theologians reply that this loads more weight on one verb than it can bear. James quotes the passage as God's own explanation of the present moment, introduced as what is written. The natural reading is that Scripture is being realized, not merely rhyming with events."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "skene",
+      "language": "Greek",
+      "original": "σκηνή",
+      "note": "Tent or tabernacle. Amos speaks of David's fallen tent, meaning his fallen dynasty. The dispute is whether its rebuilding is the church now or a future kingdom."
+    },
+    {
+      "term": "ethne",
+      "language": "Greek",
+      "original": "ἔθνη",
+      "note": "Nations or Gentiles. Both sides agree God always intended to bless them. They disagree over whether their present inclusion fulfills Amos or only anticipates his fulfillment."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Craig A. Blaising and Darrell L. Bock",
+      "title": "Progressive Dispensationalism",
+      "year": 1993,
+      "note": "The progressive form, which allows more continuity between Israel and the church."
+    },
+    {
+      "author": "Peter J. Gentry and Stephen J. Wellum",
+      "title": "Kingdom through Covenant",
+      "year": 2018,
+      "note": "A covenantal reading of the biblical covenants, second edition."
+    },
+    {
+      "author": "Charles C. Ryrie",
+      "title": "Dispensationalism",
+      "year": 1995,
+      "note": "A standard statement of the dispensational position."
+    }
+  ],
+  "related_entries": [
+    "dispensationalism-vs-covenant-theology/jeremiah-31-31-34",
+    "dispensationalism-vs-covenant-theology/ezekiel-36-24-28",
+    "dispensationalism-vs-covenant-theology/romans-11-25-29",
+    "dispensationalism-vs-covenant-theology/galatians-3-26-29"
+  ]
+}

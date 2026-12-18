@@ -1,0 +1,159 @@
+{
+  "id": "deuterocanon-include-vs-exclude/john-10-22-23",
+  "schema_version": "0.3.0",
+  "topic": "deuterocanon-include-vs-exclude",
+  "status": "draft",
+  "version": 1,
+  "title": "Jesus at the Feast of Dedication",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 10,
+      "verse_start": 22,
+      "verse_end": 23,
+      "reference": "John 10:22-23"
+    }
+  ],
+  "question": "Jesus attends the Feast of Dedication in Jerusalem, the festival 1 Maccabees instituted to celebrate the temple's rededication. Does his presence give the Maccabean books a standing, or only confirm the history they record?",
+  "framing": "In plain terms: John places Jesus in the temple at the Feast of Dedication, in winter. That feast, Hanukkah, was instituted after Judas Maccabeus cleansed and rededicated the temple, an event recorded in 1 Maccabees 4 and 2 Maccabees 10. Note that the Maccabean books' canonical status is itself the dispute: Catholics and Orthodox receive them as Scripture, Protestants generally do not. The narrower question here is what Jesus' attendance at their festival does and does not show.",
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "Jesus keeps a feast that exists only because of the Maccabean rededication. The history and its books stood inside the religious life he shared and affirmed.",
+      "arguments": [
+        {
+          "claim": "The feast presupposes the Maccabean story as true and binding.",
+          "detail": "Hanukkah was not commanded in the Law. It rests on the Maccabean decree recorded in 1 Maccabees. Jesus' untroubled presence at the feast treats that history and its institution as part of Israel's faithful life, not as a foreign addition.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 22,
+              "verse_end": 23,
+              "reference": "John 10:22-23"
+            },
+            {
+              "book": "1MA",
+              "book_slug": "1-maccabees",
+              "chapter": 4,
+              "verse_start": 59,
+              "verse_end": 59,
+              "reference": "1 Maccabees 4:59"
+            }
+          ]
+        },
+        {
+          "claim": "The New Testament's world is unintelligible without the deuterocanonical history.",
+          "detail": "Pharisees, Sadducees, synagogue practice, and the temple's recent past all come through the Maccabean period. A canon that excludes the books recording that world, while depending on it at every turn, draws the boundary in a place the apostolic church did not experience.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 22,
+              "verse_end": 23,
+              "reference": "John 10:22-23"
+            },
+            {
+              "book": "2MA",
+              "book_slug": "2-maccabees",
+              "chapter": 10,
+              "verse_start": 5,
+              "verse_end": 8,
+              "reference": "2 Maccabees 10:5-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion case: granting that attendance is not a citation still leaves Jesus honoring an institution founded on these books' events. If the books were merely human history, the feast they founded would carry a different weight than Jesus' presence gives it."
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "Attending a feast confirms the history behind it, not the canonicity of the books recording it. Jesus also kept customs and used traditions without canonizing their sources.",
+      "arguments": [
+        {
+          "claim": "History can be true and honored without being Scripture.",
+          "detail": "The temple really was rededicated, and the feast really was kept. Affirming those facts, as Jesus' presence does, says nothing about whether 1 Maccabees belongs in the canon, any more than quoting Enoch canonized 1 Enoch.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 22,
+              "verse_end": 23,
+              "reference": "John 10:22-23"
+            },
+            {
+              "book": "JUD",
+              "book_slug": "jude",
+              "chapter": 1,
+              "verse_start": 14,
+              "verse_end": 15,
+              "reference": "Jude 1:14-15"
+            }
+          ]
+        },
+        {
+          "claim": "Jesus never cites Maccabees as Scripture.",
+          "detail": "At the feast itself, Jesus argues from Psalm 82, a protocanonical text, with the words 'Scripture cannot be broken.' His argumentative practice at Hanukkah points to where he locates scriptural authority.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 10,
+              "verse_start": 34,
+              "verse_end": 36,
+              "reference": "John 10:34-36"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 82,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Psalms 82:6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inclusion case: the argument from the feast proves the Maccabean history mattered, which no one denies. Canonical status needs the further step, and Jesus' own citation practice in this very scene does not take it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "enkainia",
+      "language": "Greek",
+      "original": "ἐγκαίνια",
+      "note": "Dedication or renewal, John's word for the feast in 10:22. It is the festival later called Hanukkah, instituted in the Maccabean books, which is why this brief scene carries weight in the canon debate at all."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "An Introduction to the Apocrypha",
+      "year": 1957,
+      "note": "A standard introduction to the books, their contents, and their reception."
+    },
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    },
+    {
+      "author": "Joseph T. Lienhard",
+      "title": "The Bible, the Church, and Authority: The Canon of the Christian Bible in History and Theology",
+      "year": 1995,
+      "note": "A Catholic account of canon as received through the church."
+    }
+  ],
+  "related_entries": [
+    "deuterocanon-include-vs-exclude/sirach-44-1-15",
+    "deuterocanon-include-vs-exclude/luke-24-44",
+    "deuterocanon-include-vs-exclude/jude-14-15"
+  ]
+}

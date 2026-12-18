@@ -1,0 +1,143 @@
+{
+  "id": "plenary-vs-limited-inerrancy/2-peter-1-20-21",
+  "schema_version": "0.3.0",
+  "topic": "plenary-vs-limited-inerrancy",
+  "status": "draft",
+  "version": 1,
+  "title": "Carried along by the Holy Spirit",
+  "passages": [
+    {
+      "book": "2PE",
+      "book_slug": "2-peter",
+      "chapter": 1,
+      "verse_start": 20,
+      "verse_end": 21,
+      "reference": "2 Peter 1:20-21"
+    }
+  ],
+  "question": "When Peter says no prophecy came by human will but men spoke from God as they were carried along by the Holy Spirit, does that describe a superintendence that excludes error, or a divine origin that works through real human authors?",
+  "framing": "In plain terms: Peter insists prophecy did not originate in human interpretation or human will. Men spoke from God, carried along by the Holy Spirit, the way wind carries a ship. Plenary inerrantists hear effective divine superintendence of the whole process. Limited inerrantists hear a claim about prophecy's origin that leaves the human authors' language, knowledge, and minor inaccuracies intact. The verse says much about where Scripture comes from and little, directly, about the precision of its incidental details, which is why both sides claim it.",
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "Men spoke from God, carried by the Spirit. A process God superintends that closely does not produce false affirmations.",
+      "arguments": [
+        {
+          "claim": "The denial of human origin is categorical.",
+          "detail": "No prophecy of Scripture came by the prophet's own interpretation or will. The initiative, and therefore the responsibility for the content, lies with God. A God who carries the speakers cannot be made the author of their errors.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 1,
+              "verse_start": 20,
+              "verse_end": 21,
+              "reference": "2 Peter 1:20-21"
+            }
+          ]
+        },
+        {
+          "claim": "Carried along implies effective control, not mere influence.",
+          "detail": "The verb pictures a ship borne by wind: the movement is real and directed. Joined with 2 Timothy 3:16, the picture is of dual authorship in which the divine author guarantees the product, human style and all.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 21,
+              "reference": "2 Peter 1:21"
+            },
+            {
+              "book": "2TI",
+              "book_slug": "2-timothy",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "2 Timothy 3:16"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the limited case: accommodation to human language is granted, but this text will not allow the human element to be set against the divine as a source of error. If the Spirit carried the speakers, the burden lies on any account that then attributes false affirmations to the result."
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "Peter's subject is prophecy's origin, not a theory of dictation or precision. Carried along describes divine initiative working through, not instead of, human authors.",
+      "arguments": [
+        {
+          "claim": "The passage is about prophecy and its interpretation.",
+          "detail": "Peter is answering scoffers and grounding confidence in the prophetic word about Christ's return. He is not legislating about census figures, place names, or the conventions of ancient historiography, and importing those questions stretches the text.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 1,
+              "verse_start": 16,
+              "verse_end": 21,
+              "reference": "2 Peter 1:16-21"
+            }
+          ]
+        },
+        {
+          "claim": "Human authorship remains real on any reading.",
+          "detail": "The men spoke, in their own languages, genres, and knowledge. A ship carried by wind is still a ship, with its own timbers. Inspiration that works through genuinely human authors can accomplish God's teaching purpose without converting every incidental detail into a divine affirmation.",
+          "references": [
+            {
+              "book": "2PE",
+              "book_slug": "2-peter",
+              "chapter": 1,
+              "verse_start": 21,
+              "verse_end": 21,
+              "reference": "2 Peter 1:21"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 4,
+              "reference": "Luke 1:1-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the plenary case: the deduction proves too much if pressed without qualification, since Scripture contains reported falsehood that God did not affirm. The necessary distinction between what God affirms and what the human text contains or assumes is exactly the distinction limited inerrancy applies, and Peter's verse does not tell us where its boundary falls."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "pheromenoi",
+      "language": "Greek",
+      "original": "φερόμενοι",
+      "note": "Carried along or borne, Peter's word for how the Holy Spirit moved the prophets. The image is of wind carrying a ship. Both sides use it: one for effective divine control, the other for divine initiative that still leaves a real human vessel."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Norman L. Geisler (editor)",
+      "title": "Inerrancy",
+      "year": 1980,
+      "note": "A multi-author defense of plenary inerrancy and its entailments."
+    },
+    {
+      "author": "Peter Enns",
+      "title": "Inspiration and Incarnation: Evangelicals and the Problem of the Old Testament",
+      "year": 2005,
+      "note": "Argues inspiration works through genuinely human, ancient texts, phenomena included."
+    },
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    }
+  ],
+  "related_entries": [
+    "plenary-vs-limited-inerrancy/2-timothy-3-16-17",
+    "plenary-vs-limited-inerrancy/matthew-5-17-18",
+    "plenary-vs-limited-inerrancy/mark-2-25-26"
+  ]
+}

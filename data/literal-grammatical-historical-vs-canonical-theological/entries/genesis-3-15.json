@@ -1,0 +1,134 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological/genesis-3-15",
+  "schema_version": "0.3.0",
+  "topic": "literal-grammatical-historical-vs-canonical-theological",
+  "status": "draft",
+  "version": 1,
+  "title": "The offspring of the woman and the serpent",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 3,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Genesis 3:15"
+    }
+  ],
+  "question": "Does Genesis 3:15, in its original setting, promise a coming individual who will crush the serpent, or does it describe ongoing conflict between the serpent's offspring and the woman's, which later Scripture narrows to Christ?",
+  "framing": "God tells the serpent that the woman's offspring will bruise its head and it will bruise his heel. Christians have long read this as the first gospel promise. The question here is narrower: what did the sentence mean in Genesis 3, and how does the rest of the Bible relate to that meaning?",
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "In context the verse announces enmity between the serpent's line and the woman's line, with mutual wounding. That is the meaning. Later Scripture legitimately traces the pattern to Christ's victory, but that is application and escalation built on the original sense, not a hidden second sense.",
+      "arguments": [
+        {
+          "claim": "Offspring is ordinarily collective.",
+          "detail": "The Hebrew word for offspring usually means descendants as a group. Genesis 3 sets up a continuing conflict between two lines, which the following chapters narrate in Cain, Abel, and Seth. Grammar and context support the collective reading first.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 3,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Genesis 3:15"
+            }
+          ]
+        },
+        {
+          "claim": "The New Testament never quotes the verse as a direct prediction.",
+          "detail": "Romans 16:20 echoes it, promising God will soon crush Satan under the believers' feet. An echo applied to the church fits pattern and application. It does not claim Moses' audience heard a prediction of one man's cross and resurrection.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 16,
+              "verse_start": 20,
+              "verse_end": 20,
+              "reference": "Romans 16:20-20"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the fuller-sense claim: the LGH reader can affirm everything the canon shows about Christ crushing the serpent. The disagreement is about where that truth lives. Calling it the verse's original meaning, on this view, reads later clarity back into a text whose own grammar is broader."
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "The verse is a promise whose full significance unfolds across the canon. The conflict of offspring narrows through Abraham, Judah, and David to one offspring, Christ, in whom the serpent is decisively crushed. Later revelation discloses what the promise always carried.",
+      "arguments": [
+        {
+          "claim": "The canon itself narrows the offspring theme.",
+          "detail": "Genesis repeatedly selects one line, through Seth, Noah, Abraham, Isaac, and Jacob, and Paul identifies Christ as Abraham's singular seed. The narrowing is a feature of the Bible's own story, not a reader's invention.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 16,
+              "verse_end": 16,
+              "reference": "Galatians 3:16-16"
+            }
+          ]
+        },
+        {
+          "claim": "The wound pattern fits Christ with unusual precision.",
+          "detail": "A bruised heel and a crushed head, victory through being wounded, matches the cross and resurrection pattern that the New Testament presents as the serpent's defeat. Canonical readers argue such fit is designed, given divine authorship.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 3,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Genesis 3:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the collective-offspring argument: canonical readers accept the collective sense in Genesis 3. Their claim is that collective and individual are not rivals in biblical promise, since the group is represented and finally embodied in one head. The original sense is the seedbed, not the ceiling."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "zera",
+      "language": "Hebrew",
+      "original": "זֶרַע",
+      "note": "Offspring or seed. It can denote a whole line of descendants or a single descendant. That flexibility is exactly what the two readings weigh differently."
+    },
+    {
+      "term": "shuph",
+      "language": "Hebrew",
+      "original": "שׁוּף",
+      "note": "To bruise or crush. The same verb is used for both wounds in Genesis 3:15, which is why translations often use the same English word for head and heel."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Walter C. Kaiser Jr. and Moises Silva",
+      "title": "An Introduction to Biblical Hermeneutics: The Search for Meaning",
+      "year": 2007,
+      "note": "A leading statement of grammatical-historical interpretation."
+    },
+    {
+      "author": "D. A. Carson and G. K. Beale",
+      "title": "Commentary on the New Testament Use of the Old Testament",
+      "year": 2007,
+      "note": "Edited volume examining each New Testament quotation and allusion in context."
+    },
+    {
+      "author": "James M. Hamilton Jr.",
+      "title": "Typology: Understanding the Bible's Promise-Shaped Patterns",
+      "year": 2022,
+      "note": "A defense of typology as a feature of the Bible's own patterns."
+    }
+  ],
+  "related_entries": [
+    "literal-grammatical-historical-vs-canonical-theological/galatians-4-21-31",
+    "literal-grammatical-historical-vs-canonical-theological/hebrews-1-5-13",
+    "literal-grammatical-historical-vs-canonical-theological/isaiah-7-14",
+    "literal-grammatical-historical-vs-canonical-theological/hosea-11-1"
+  ]
+}

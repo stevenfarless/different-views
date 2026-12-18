@@ -1,0 +1,134 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/deuteronomy-10-17-19",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "God shows no partiality, and loves the sojourner",
+  "passages": [
+    {
+      "book": "DEU",
+      "book_slug": "deuteronomy",
+      "chapter": 10,
+      "verse_start": 17,
+      "verse_end": 19,
+      "reference": "Deuteronomy 10:17-19"
+    }
+  ],
+  "question": "Deuteronomy says God is not partial and takes no bribe, and in the next breath commands Israel to love the sojourner. How do those two statements fit together for each side?",
+  "framing": "This passage is cited by both sides because it contains both themes in three verses: divine impartiality and commanded love for the outsider, grounded in Israel's own memory of being sojourners in Egypt. It is a good test of whether the two themes compete or complete each other.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "God's impartiality is the model for human judgment. Love for the sojourner is commanded as personal and communal kindness to actual outsiders, not as a mandate for racial classification in law or policy.",
+      "arguments": [
+        {
+          "claim": "Impartiality describes God's own justice.",
+          "detail": "The great God shows no partiality and accepts no bribe, and executes justice for the fatherless and widow. Human justice imitates that character by refusing to weigh identity in place of the merits.",
+          "references": [
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 10,
+              "verse_start": 17,
+              "verse_end": 19,
+              "reference": "Deuteronomy 10:17-19"
+            }
+          ]
+        },
+        {
+          "claim": "The sojourner command is about concrete neighbors.",
+          "detail": "Israel is to love the sojourner because Israel was a sojourner. The command addresses treatment of real outsiders in the community. It does not instruct Israel to distribute rights by ethnic category.",
+          "references": [
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 10,
+              "verse_start": 17,
+              "verse_end": 19,
+              "reference": "Deuteronomy 10:17-19"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the memory argument: colorblind writers affirm truthful memory of national wrongs and concrete love of outsiders. They argue memory produces humility and hospitality, and that converting it into group-based policy entitlements goes beyond the text's own application."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "The passage joins impartiality to historically aware love. Israel must love the sojourner because of what Israel experienced. Memory of group experience is given as a moral reason, which supports attending to racial history rather than treating it as irrelevant.",
+      "arguments": [
+        {
+          "claim": "God's impartiality protects the vulnerable, in this text.",
+          "detail": "The impartial God executes justice for the fatherless and widow and loves the sojourner, giving him food and clothing. Impartiality here is not indifference to condition. It is refusal to let power decide outcomes.",
+          "references": [
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 10,
+              "verse_start": 17,
+              "verse_end": 19,
+              "reference": "Deuteronomy 10:17-19"
+            }
+          ]
+        },
+        {
+          "claim": "Group memory is a stated ground of obligation.",
+          "detail": "You were sojourners in Egypt is addressed to the nation across generations. Present duty is grounded in a shared past the hearers did not personally live. Race-conscious writers cite this pattern for corporate memory and obligation.",
+          "references": [
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 10,
+              "verse_start": 17,
+              "verse_end": 19,
+              "reference": "Deuteronomy 10:17-19"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the concrete-neighbor reading: race-conscious writers agree the command is concrete. Their point is that the text itself reasons from group history to present duty, so appeals to history are not foreign to biblical ethics. The remaining question is which modern duties follow, argued case by case."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ger",
+      "language": "Hebrew",
+      "original": "גֵּר",
+      "note": "Sojourner or resident alien. A non-Israelite living within Israel, protected by law. The category shows Israel's law could name an outsider group for protection without partiality in judgment."
+    },
+    {
+      "term": "mishpat",
+      "language": "Hebrew",
+      "original": "מִשְׁפָּט",
+      "note": "Justice or judgment. In this passage God executes mishpat for the fatherless and widow, joining impartiality to defense of the vulnerable."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Jemar Tisby",
+      "title": "The Color of Compromise",
+      "year": 2019,
+      "note": "A history of the American church's complicity in racism, arguing for race-conscious repair."
+    },
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    },
+    {
+      "author": "Stephen R. Haynes",
+      "title": "Noah's Curse: The Biblical Justification of American Slavery",
+      "year": 2002,
+      "note": "A history of how Genesis 9 was racialized to defend slavery."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/genesis-1-26-28",
+    "colorblind-equality-vs-race-conscious-justice/leviticus-19-15",
+    "colorblind-equality-vs-race-conscious-justice/luke-10-25-37",
+    "colorblind-equality-vs-race-conscious-justice/acts-17-26"
+  ]
+}

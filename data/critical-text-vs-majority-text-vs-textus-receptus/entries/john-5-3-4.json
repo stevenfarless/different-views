@@ -1,0 +1,194 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/john-5-3-4",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "The angel at the pool of Bethesda",
+  "passages": [
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 5,
+      "verse_start": 3,
+      "verse_end": 4,
+      "reference": "John 5:3-4"
+    }
+  ],
+  "question": "Did John explain that an angel stirred the pool at Bethesda and the first person in was healed, or did a copyist add that explanation to clarify the sick man's words in verse 7?",
+  "framing": "In plain terms: at the pool of Bethesda a paralyzed man tells Jesus he has no one to put him in the water when it is stirred. Some copies explain the stirring in verses 3-4: an angel came down at certain seasons and the first person in was healed. The majority text and received text include the explanation; critical editions usually leave it out or bracket it. The dispute is a clean test case for how each method treats a helpful, widely copied explanation that the earliest witnesses lack.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "Verses 3-4, in whole or in part, are a copyist's explanation that entered the text. John left the stirring unexplained until the man's own words.",
+      "arguments": [
+        {
+          "claim": "The earliest witnesses lack the explanation, and those that have it vary.",
+          "detail": "The early papyri and the great codices do not contain the angel explanation, and later copies differ in its wording, with some marking it as doubtful. Variation in wording is what an explanatory note absorbed into the text at different times and places would produce.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "John 5:3-4"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "John 5:7"
+            }
+          ]
+        },
+        {
+          "claim": "The explanation exists to answer a question the text raises.",
+          "detail": "Verse 7 mentions stirred water with no reason given. Supplying the local belief about an angel is exactly the kind of clarification copyists added, and its Greek contains words John does not use elsewhere.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "John 5:7"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "John 5:3-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the majority and received-text case: a helpful explanation is precisely the sort of reading that spreads once added, so later dominance is expected either way and cannot decide the question. The early absence, the varied wording, and the clarifying function point the same direction."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "The explanation belongs to the text. The dominant Greek tradition carries it, and early omission is the fact needing explanation.",
+      "arguments": [
+        {
+          "claim": "Most Greek manuscripts include the angel explanation.",
+          "detail": "The Byzantine tradition reads verses 3-4 as part of John, and that breadth of attestation carries the usual presumption. Deleting widely attested text because a few early copies omit it assigns those copies authority their numbers and region do not earn.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "John 5:3-4"
+            }
+          ]
+        },
+        {
+          "claim": "Omission also has plausible causes.",
+          "detail": "A copyist could skip from one similar phrase to another, or a scribe troubled by the angel tradition could drop it. The man's words in verse 7 assume the stirring belief, which reads more naturally if the narrator has already explained it.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "John 5:7"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "John 5:3-4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: 'a copyist might have added this' is a possibility, not a demonstration, and internal-evidence arguments of that kind can be run in both directions. Local speculation should not override the coherent testimony of the main Greek stream without stronger cause."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "The verses stand in the received text and in the church's reading of John. They should be kept unless the evidence against them is compelling, and it is not.",
+      "arguments": [
+        {
+          "claim": "Reception and use support keeping the passage.",
+          "detail": "The explanation was carried in the Byzantine tradition, the printed received text, and the King James Version, and it shaped how the church read the healing at Bethesda for centuries. Preservation through reception gives such a reading a standing that scholarly reconstruction should not lightly overturn.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "John 5:3-4"
+            }
+          ]
+        },
+        {
+          "claim": "The textual facts are divided, not decisive.",
+          "detail": "Early copies omit, later copies include, and wording varies in details while the substance is stable. A divided record is exactly where the received text's burden of proof matters: keep what the church received until the contrary case is clear.",
+          "references": [
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 3,
+              "verse_end": 4,
+              "reference": "John 5:3-4"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 7,
+              "reference": "John 5:7"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical case: probability judgments about what a copyist might do are reversible and revisable, and building the church's text on them passage by passage leaves no settled endpoint. To the majority case: the agreement is real, but the ground is the received text, not the count."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Bethesda",
+      "language": "Aramaic",
+      "note": "The pool in John 5, called Bethesda in most copies and Bethzatha or Bethsaida in others. Even the pool's name varies among the manuscripts, a reminder that this passage was copied with unusual freedom."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Maurice A. Robinson",
+      "title": "The Case for Byzantine Priority, in The New Testament in the Original Greek: Byzantine Textform 2005",
+      "year": 2005,
+      "note": "The leading modern statement of Byzantine priority."
+    },
+    {
+      "author": "Edward F. Hills",
+      "title": "The King James Version Defended: A Christian View of the New Testament Manuscripts",
+      "year": 1984,
+      "note": "A defense of the received text on providential-preservation grounds."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/john-7-53-8-11",
+    "critical-text-vs-majority-text-vs-textus-receptus/acts-8-37",
+    "critical-text-vs-majority-text-vs-textus-receptus/luke-22-43-44"
+  ]
+}

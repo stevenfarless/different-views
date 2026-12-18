@@ -1,0 +1,128 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology",
+  "schema_version": "0.3.0",
+  "title": "Chalcedonian Christology vs. Kenotic Christology",
+  "question": "In becoming human, did the Son of God remain fully divine without surrendering or suspending any divine attribute, living a true human life through a complete human nature, or did he genuinely empty himself by renouncing, suspending, or veiling the exercise of divine prerogatives?",
+  "description": "In plain terms: both views affirm that Jesus Christ is fully God and fully human, that he died and rose for our salvation, and that Philippians 2, where Christ emptied himself, is central evidence. They differ over what that emptying involved. Chalcedonian Christology, the historic orthodoxy defined at the Council of Chalcedon in 451 and received by Catholic, Orthodox, and most Protestant churches, holds that the one person of the Son assumed a complete human nature without confusion, change, division, or separation, and without giving up or suspending anything that makes him God. The incarnation is addition, not subtraction. Kenotic Christology, a minority position that took shape in nineteenth-century German theology and continues in revised forms, holds that the self-emptying was a real self-limitation: the Son renounced, suspended, or genuinely veiled the exercise of divine prerogatives such as omniscience and omnipotence, so that his human growth, ignorance, temptation, and dependence were the unified experience of one person. Kenotic models differ among themselves. Older ontological forms spoke of relinquishing attributes; most modern functional forms say the attributes were retained but their exercise or his access to them was voluntarily restricted. A third idea, krypsis, that the Word kept exercising his attributes while veiling the human nature's access to them, is distinct from both and is noted where it matters rather than assigned to either side.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Chalcedonian Christology",
+      "plain": "Jesus Christ is one person, the eternal Son, in two complete natures, divine and human, without confusion, change, division, or separation. He is fully God and fully man at once.",
+      "detail": "The four withouts are boundaries. Without confusion and without change guard the deity from being blended or diminished. Without division and without separation guard the unity of the person. Critics grant the boundaries while asking whether the formula explains how the one person actually lived; defenders reply that boundary precision is what the biblical data require."
+    },
+    {
+      "term": "Kenotic Christology",
+      "also_called": "Kenosis",
+      "plain": "In the incarnation the Son genuinely emptied himself, as Philippians 2:7 says, by renouncing, suspending, or veiling the exercise of divine prerogatives to live a truly limited human life.",
+      "detail": "Kenosis is the Greek word for emptying. Ontological kenotic models, in the nineteenth-century forms of Thomasius and Gess, spoke of relinquishing attributes. Functional models, the form most modern defenders hold, say the Son retained every attribute but voluntarily restricted their exercise or his access to them, living in dependence on the Holy Spirit. The difference between those forms matters in every argument that follows."
+    },
+    {
+      "term": "Nature and person",
+      "plain": "Nature answers what someone is; person answers who someone is. Chalcedon says Christ has two whats, divine and human natures, and one who, the eternal Son.",
+      "detail": "This distinction does the heavy lifting in the classical account. Christ can be omniscient according to the divine nature and ignorant according to the human nature, because the properties belong to the natures and are predicated of the one person. Kenotic critics ask what that means for the person's actual conscious experience; defenders answer that a complete human mind is precisely what makes the ignorance real."
+    },
+    {
+      "term": "Communicatio idiomatum",
+      "plain": "The sharing of properties: because the person is one, what belongs to either nature can be said of the person. The Lord of glory was crucified; this man is omnipotent.",
+      "detail": "The phrase is Latin for communication of properties. Defenders use it to safeguard both unity and distinction: God the Son truly suffered, according to the human nature. Critics reply that in careless hands it becomes a verbal solution that restates the puzzle instead of describing Christ's lived unity."
+    },
+    {
+      "term": "Functional docetism",
+      "plain": "The kenotic charge that a Christ who always retained immediate access to omniscience and omnipotence only appeared to live under human limits, whatever the theory said.",
+      "detail": "Docetism was the ancient error that Christ only seemed human. Functional docetism is not that error; it is the claim that a model can affirm real humanity in formula while making the limitations performative in practice. Chalcedonian defenders deny the charge, pointing to the completeness of the human nature."
+    },
+    {
+      "term": "Krypsis",
+      "plain": "The view that the Word continued to exercise his divine attributes during the incarnation while veiling the human nature's access to them, so the human life was genuinely limited without any suspension in God.",
+      "detail": "Krypsis, from the Greek for hiding, is related to both positions and identical to neither. It agrees with Chalcedon that nothing in God was surrendered or suspended, and with kenotic models that Christ's human experience was genuinely limited. It is flagged here so the two main views are not treated as the only options."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Chalcedonian Christology vs. Kenotic Christology",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering both positions, their arguments, and the questions the dispute turns on."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "The Son assumed a complete human nature, body, mind, will, and affections, while remaining fully God without surrender or suspension of any divine attribute. Growth, ignorance, temptation, and suffering are real because the humanity is complete, not because deity was reduced. This is the historic orthodoxy of Chalcedon, received across Catholic, Orthodox, and most Protestant traditions.",
+      "proponents": {
+        "historical": [
+          "Council of Chalcedon",
+          "Leo the Great",
+          "John of Damascus"
+        ],
+        "modern": [
+          "Donald Macleod",
+          "Thomas G. Weinandy",
+          "Stephen R. Holmes"
+        ]
+      }
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "Philippians 2 describes a real self-emptying. The Son voluntarily renounced, suspended, or veiled the exercise of divine prerogatives, living a unified human life of growth, ignorance, temptation, and dependence on the Spirit. Modern functional forms insist he remained fully God while restricting the use of, or access to, his attributes. This is a minority position, held in several distinct forms since the nineteenth century.",
+      "proponents": {
+        "historical": [
+          "Gottfried Thomasius",
+          "Wolfgang Friedrich Gess"
+        ],
+        "modern": [
+          "C. Stephen Evans",
+          "Ronald J. Feenstra",
+          "Bruce L. McCormack"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Oliver D. Crisp",
+      "title": "Divinity and Humanity: The Incarnation Reconsidered",
+      "year": 2007,
+      "note": "A careful analytical defense of the classical two-natures account, including the krypsis distinction."
+    },
+    {
+      "author": "C. Stephen Evans (editor)",
+      "title": "Exploring Kenotic Christology: The Self-Emptying of God",
+      "year": 2006,
+      "note": "Essays presenting and assessing modern kenotic models, functional forms included."
+    },
+    {
+      "author": "Stephen R. Holmes",
+      "title": "The Person of Christ",
+      "year": 2012,
+      "note": "A concise classical account of Chalcedonian Christology and its rivals."
+    },
+    {
+      "author": "Donald Macleod",
+      "title": "The Person of Christ",
+      "year": 1998,
+      "note": "A Reformed defense of the two-natures doctrine against kenotic revisions."
+    },
+    {
+      "author": "Thomas G. Weinandy",
+      "title": "In the Likeness of Sinful Flesh: An Essay on the Humanity of Christ",
+      "year": 1988,
+      "note": "Argues the classical account can take Christ's full humanity with complete seriousness."
+    },
+    {
+      "author": "Bruce L. McCormack",
+      "title": "The Humility of the Eternal Son: Reformed Kenoticism and the Repair of Chalcedon",
+      "year": 2021,
+      "note": "A major modern kenotic proposal that aims to keep Chalcedon's boundaries."
+    },
+    {
+      "author": "Gordon D. Fee",
+      "title": "Paul's Letter to the Philippians",
+      "year": 1995,
+      "note": "Close exegesis of the self-emptying passage at the center of the debate."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "deuterocanon-include-vs-exclude/luke-24-44",
+  "schema_version": "0.3.0",
+  "topic": "deuterocanon-include-vs-exclude",
+  "status": "draft",
+  "version": 1,
+  "title": "The Law, the Prophets, and the Psalms",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 24,
+      "verse_start": 44,
+      "verse_end": 44,
+      "reference": "Luke 24:44"
+    }
+  ],
+  "question": "When the risen Jesus sums up Scripture as the Law of Moses, the Prophets, and the Psalms, is he naming the three parts of the Hebrew canon, with no room for the deuterocanon, or speaking loosely of the Scriptures he fulfilled?",
+  "framing": "In plain terms: on the evening of the resurrection, Jesus says everything written about him in the Law of Moses, the Prophets, and the Psalms must be fulfilled. That threefold shape matches the traditional Jewish division of the Hebrew Bible into Law, Prophets, and Writings, with Psalms as the first and largest book of the Writings. One side hears a table of contents that leaves no shelf for Tobit or Maccabees. The other hears a summary of where the promises are found, not a canon list.",
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "Jesus is describing where the promises about him are written, not issuing a canon list. The verse cannot bear the weight of excluding books it never mentions.",
+      "arguments": [
+        {
+          "claim": "A summary of fulfilled Scripture is not a table of contents.",
+          "detail": "Jesus names three bodies of writing that testify about him. He does not say these are all the Scriptures there are, and a statement about where prophecy is found cannot by itself settle the status of books that make no such claim.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 24,
+              "verse_start": 44,
+              "verse_end": 44,
+              "reference": "Luke 24:44"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 24,
+              "verse_start": 27,
+              "verse_end": 27,
+              "reference": "Luke 24:27"
+            }
+          ]
+        },
+        {
+          "claim": "The Psalms heading may cover a broader third collection.",
+          "detail": "In the Greek Scriptures the early church read, the third division was not yet a closed list in every community, and books such as Wisdom and Sirach circulated among the writings. Naming the Psalms as the head of that collection does not fix its far boundary.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 24,
+              "verse_start": 44,
+              "verse_end": 44,
+              "reference": "Luke 24:44"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 1,
+              "verse_start": 1,
+              "verse_end": 2,
+              "reference": "Psalms 1:1-2"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion case: the threefold shape is real, and inclusion does not deny it. The question is whether a resurrection-day summary was meant to close the canon. Building an exclusion on silence about books Jesus was not discussing asks the verse to do work its context does not assign it."
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "Jesus' threefold summary matches the Hebrew canon's structure. The Scriptures he treats as the witness to himself are the Law, Prophets, and Writings of Israel's Bible.",
+      "arguments": [
+        {
+          "claim": "The three divisions correspond to the Jewish canon.",
+          "detail": "Law, Prophets, and Psalms standing for the Writings is exactly how the Hebrew Bible was organized and counted. Jesus, speaking to Jewish disciples about their Scriptures, uses the shape of the collection Israel recognized, in which the deuterocanonical books had no place.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 24,
+              "verse_start": 44,
+              "verse_end": 44,
+              "reference": "Luke 24:44"
+            },
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 31,
+              "verse_start": 26,
+              "verse_end": 26,
+              "reference": "Deuteronomy 31:26"
+            }
+          ]
+        },
+        {
+          "claim": "No fourth category appears anywhere in Jesus' teaching.",
+          "detail": "Jesus and the apostles argue from the Law, the Prophets, and the Psalms, and never appeal to Tobit, Maccabees, or Wisdom as Scripture. The consistent pattern fits a canon with these boundaries.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 5,
+              "verse_start": 17,
+              "verse_end": 17,
+              "reference": "Matthew 5:17"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 16,
+              "verse_start": 29,
+              "verse_end": 31,
+              "reference": "Luke 16:29-31"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inclusion case: calling the verse a loose summary explains away its precise threefold form. If the apostolic church possessed a broader Old Testament, some trace of that broader shape in Jesus' own summary would be expected, and there is none."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "nomos, prophetai, psalmoi",
+      "language": "Greek",
+      "original": "νόμος, προφῆται, ψαλμοί",
+      "note": "Law, Prophets, Psalms: the three terms of Luke 24:44. Whether 'Psalms' names one book or heads the whole third division of the Hebrew Bible is the small grammatical question under the larger canon question."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    },
+    {
+      "author": "Lee Martin McDonald",
+      "title": "The Biblical Canon: Its Origin, Transmission, and Authority",
+      "year": 2007,
+      "note": "A wide-ranging history of how the canon formed, open to a broader early picture."
+    },
+    {
+      "author": "Edmon L. Gallagher and John D. Meade",
+      "title": "The Biblical Canon Lists from Early Christianity",
+      "year": 2017,
+      "note": "The early canon lists collected and analyzed, useful to both sides."
+    }
+  ],
+  "related_entries": [
+    "deuterocanon-include-vs-exclude/john-10-22-23",
+    "deuterocanon-include-vs-exclude/romans-3-2",
+    "deuterocanon-include-vs-exclude/2-maccabees-12-43-46"
+  ]
+}

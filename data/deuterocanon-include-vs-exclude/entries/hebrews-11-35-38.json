@@ -1,0 +1,159 @@
+{
+  "id": "deuterocanon-include-vs-exclude/hebrews-11-35-38",
+  "schema_version": "0.3.0",
+  "topic": "deuterocanon-include-vs-exclude",
+  "status": "draft",
+  "version": 1,
+  "title": "Tortured, refusing release",
+  "passages": [
+    {
+      "book": "HEB",
+      "book_slug": "hebrews",
+      "chapter": 11,
+      "verse_start": 35,
+      "verse_end": 38,
+      "reference": "Hebrews 11:35-38"
+    }
+  ],
+  "question": "When Hebrews praises those who were tortured and refused release to gain a better resurrection, is it drawing on the Maccabean martyrs as Scripture, or using known history the way it uses other traditions?",
+  "framing": "In plain terms: the roll call of faith in Hebrews 11 ends with unnamed sufferers: women who received their dead back, others tortured and refusing release, people stoned, sawn in two, and wandering in deserts. The tortured who refuse release closely match the mother and seven sons in 2 Maccabees 7, who die rather than break the law, hoping for resurrection. One side sees the New Testament treating a deuterocanonical book as a witness of faith. The other notes that the same list uses traditions found in no canon, such as Isaiah being sawn in two, so use is not the same as canonicity.",
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "Hebrews holds up the Maccabean martyrs as examples of faith in the same breath as the heroes of the protocanon. That is how a community treats its Scriptures.",
+      "arguments": [
+        {
+          "claim": "The match with 2 Maccabees 7 is specific, not generic.",
+          "detail": "Torture, an offered release, refusal, and hope of a better resurrection is the exact shape of the seven brothers' deaths in 2 Maccabees 7. The author expects readers to recognize the story and honor it as they honor Abraham and Moses in the same chapter.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 11,
+              "verse_start": 35,
+              "verse_end": 35,
+              "reference": "Hebrews 11:35"
+            },
+            {
+              "book": "2MA",
+              "book_slug": "2-maccabees",
+              "chapter": 7,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "2 Maccabees 7:9"
+            }
+          ]
+        },
+        {
+          "claim": "The author draws on the wider Greek Scriptures without apology.",
+          "detail": "Hebrews quotes the Old Testament in its Greek form throughout. An author formed by the Septuagint collections, reaching naturally for a Maccabean example, fits a church whose Old Testament was broader than the Hebrew list.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 11,
+              "verse_start": 35,
+              "verse_end": 38,
+              "reference": "Hebrews 11:35-38"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 6,
+              "verse_end": 6,
+              "reference": "Hebrews 1:6"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion case: granting that allusion is not formal citation still leaves the author commending deuterocanonical martyrs as faith's exemplars to a wavering church. That pastoral use is evidence of the book's standing, even if it is not a citation formula."
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "Hebrews uses the martyrs' story as history and example, not as cited Scripture. The chapter also uses traditions from outside every canon, which proves use and canonicity are different things.",
+      "arguments": [
+        {
+          "claim": "There is no citation formula, and the chapter mixes sources freely.",
+          "detail": "Hebrews introduces Old Testament quotations with formulas such as 'God says' elsewhere, but here there is only allusion. The same list includes being sawn in two, a tradition about Isaiah found in no canonical book, so inclusion in the roll call cannot certify a source as Scripture.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 11,
+              "verse_start": 37,
+              "verse_end": 37,
+              "reference": "Hebrews 11:37"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 1,
+              "verse_start": 5,
+              "verse_end": 5,
+              "reference": "Hebrews 1:5"
+            }
+          ]
+        },
+        {
+          "claim": "True history does not need to be canonical to be used.",
+          "detail": "The Maccabean martyrdoms really happened and really exemplify faith. A preacher can honor them exactly as he honors other faithful sufferers without thereby adding 2 Maccabees to the canon.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 11,
+              "verse_start": 35,
+              "verse_end": 38,
+              "reference": "Hebrews 11:35-38"
+            },
+            {
+              "book": "1MA",
+              "book_slug": "1-maccabees",
+              "chapter": 2,
+              "verse_start": 50,
+              "verse_end": 64,
+              "reference": "1 Maccabees 2:50-64"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inclusion case: if allusion in Hebrews 11 canonized its sources, the sawn-in-two tradition would be Scripture too. The argument proves the author knew and valued the story, which the exclusion position has never denied."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "kreittonos anastaseos",
+      "language": "Greek",
+      "original": "κρείττονος ἀναστάσεως",
+      "note": "A better resurrection, the hope Hebrews 11:35 ascribes to the tortured who refused release. The phrase echoes the martyrs' own resurrection hope in 2 Maccabees 7, which is why the allusion is thought to point there."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "An Introduction to the Apocrypha",
+      "year": 1957,
+      "note": "A standard introduction to the books, their contents, and their reception."
+    },
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    },
+    {
+      "author": "Albert C. Sundberg Jr.",
+      "title": "The Old Testament of the Early Church",
+      "year": 1964,
+      "note": "Argues the early church's Old Testament was broader than the later rabbinic canon."
+    }
+  ],
+  "related_entries": [
+    "deuterocanon-include-vs-exclude/romans-3-2",
+    "deuterocanon-include-vs-exclude/jude-14-15",
+    "deuterocanon-include-vs-exclude/sirach-44-1-15"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "plenary-vs-limited-inerrancy",
+  "schema_version": "0.3.0",
+  "title": "Plenary Inerrancy vs. Limited Inerrancy",
+  "question": "Is Scripture without error in everything it affirms, including incidental historical and numerical details, or is it without error in what it intends to teach about salvation, theology, and ethics, while its incidental details reflect its human authors' time?",
+  "description": "In plain terms: both views in this topic agree that Scripture is God's word, divinely inspired, and fully authoritative for faith and practice. This is a dispute inside evangelical and conservative Protestant scholarship, not between believers and skeptics; the view that the Bible is merely a human religious book is outside its scope. Plenary inerrancy holds that because God is Scripture's ultimate author and God cannot err, Scripture as originally given is without error in everything it affirms, historical, geographical, and numerical details included. Limited inerrancy holds that Scripture is without error in what it intends to teach, chiefly salvation, theology, and ethics, while incidental details of history, numbers, and ancient cosmology reflect the human authors' world and can contain minor inaccuracies that do not touch its teaching. Two related words need care. Infallibility, that Scripture unfailingly accomplishes God's saving purpose, is a claim about efficacy and is not a simple synonym for either position, though limited inerrantists often prefer it. And plenary inerrancy is usually stated about the original manuscripts, the autographs, not about any later copy or translation. The honest spectrum runs from the Chicago Statement's plenary formulation through several mediating evangelical positions to limited inerrancy, with orthodox theologians of real stature at more than one point on it.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Plenary inerrancy",
+      "also_called": "Verbal plenary inspiration",
+      "plain": "Scripture, as originally given, is without error in everything it affirms, because inspiration extends to the words themselves and God, its ultimate author, cannot lie or err.",
+      "detail": "Plenary means full or complete: the scope covers all subject matter Scripture touches, not only faith and practice. The Chicago Statement of 1978 is its standard modern form, and it includes qualifications: inerrancy is claimed for the original manuscripts, and ordinary language, rounding, and ancient literary conventions are not errors."
+    },
+    {
+      "term": "Limited inerrancy",
+      "plain": "Scripture is without error in everything it intends to teach, above all salvation, theology, and ethics. Incidental details of history, numbers, and cosmology may reflect the human authors' knowledge and contain minor inaccuracies.",
+      "detail": "Limited describes the scope of the errorlessness claim, not the authority of Scripture, which this view affirms fully for its intended teaching. The position stands or falls on whether what Scripture intends to teach can be distinguished from what it assumes or accommodates, and who gets to draw that line."
+    },
+    {
+      "term": "Infallibility",
+      "plain": "Scripture unfailingly accomplishes the purpose for which God gave it: it does not fail in making people wise for salvation and guiding faith and life.",
+      "detail": "Infallibility and inerrancy are related but distinct. Infallibility is about efficacy, that Scripture achieves its aim. Inerrancy is about accuracy, that its assertions contain no falsehood. Limited inerrantists often say infallibility is the older and sufficient claim; plenary inerrantists reply that a Scripture containing false assertions could not be fully trusted to accomplish its purpose either."
+    },
+    {
+      "term": "Autographs",
+      "plain": "The original manuscripts of the biblical books as they came from their authors. Plenary inerrancy is normally claimed for these, not for later copies or translations.",
+      "detail": "No autograph survives. Plenary inerrantists say inspiration attaches to the act of authorship, so copyists' errors do not touch the doctrine, and the manuscript tradition lets us recover the original wording closely. Limited inerrantists ask whether a doctrine about lost documents can be tested, since any apparent error can be reassigned to copyists."
+    },
+    {
+      "term": "Accommodation",
+      "plain": "God speaking in forms his first hearers could understand: their language, their picture of the world, their ways of telling history.",
+      "detail": "Both sides affirm accommodation to human language. They divide over whether God also accommodated to human error, using an ancient framework that contains inaccuracies as the vehicle for true teaching, or whether God can speak simply without ever speaking falsely."
+    },
+    {
+      "term": "Phenomena of Scripture",
+      "plain": "The actual features of the biblical text that any doctrine of inspiration must explain: parallel accounts that differ, numbers that do not match, quotations attributed loosely, ancient cosmology.",
+      "detail": "Limited inerrantists argue the phenomena should shape the doctrine. Plenary inerrantists argue the doctrine, drawn from Scripture's own claims, should govern how the phenomena are read, with genre and convention doing much of the work. Which direction the reasoning runs is close to the heart of the dispute."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Plenary Inerrancy vs. Limited Inerrancy",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering both positions, their arguments, and the questions the dispute turns on."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "plenary-inerrancy",
+      "name": "Plenary inerrancy",
+      "summary": "God cannot lie, Scripture is God-breathed, and the character of the author determines the character of the product. Scripture as originally given therefore contains no false affirmation on any subject it addresses, though it speaks in ordinary language, rounds numbers, reports speeches in substance, and must be read by genre. This is the position of the Chicago Statement and of many evangelical churches and institutions.",
+      "proponents": {
+        "historical": [
+          "Benjamin B. Warfield",
+          "Charles Hodge"
+        ],
+        "modern": [
+          "Norman L. Geisler",
+          "R. C. Sproul"
+        ]
+      }
+    },
+    {
+      "view_id": "limited-inerrancy",
+      "name": "Limited inerrancy (infallibility)",
+      "summary": "Inspiration's stated purpose is to make people wise for salvation, and Scripture is without error in that intended teaching. God accommodated his revelation to ancient language, cosmology, and historical conventions, so incidental discrepancies in numbers, names, and attributions are genuine minor inaccuracies of the human authors that do not undermine Scripture's authority. Respected evangelical scholars have held this position while affirming orthodox doctrine across the board.",
+      "proponents": {
+        "historical": [],
+        "modern": [
+          "I. Howard Marshall",
+          "F. F. Bruce",
+          "Peter Enns"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Benjamin B. Warfield",
+      "title": "The Inspiration and Authority of the Bible",
+      "year": 1948,
+      "note": "The classic Princeton formulation of plenary, verbal inspiration and inerrancy."
+    },
+    {
+      "author": "International Council on Biblical Inerrancy",
+      "title": "The Chicago Statement on Biblical Inerrancy",
+      "year": 1978,
+      "note": "The modern plenary-inerrancy standard, including its qualifications about genre and the original manuscripts."
+    },
+    {
+      "author": "Norman L. Geisler (editor)",
+      "title": "Inerrancy",
+      "year": 1980,
+      "note": "A multi-author defense of plenary inerrancy and its entailments."
+    },
+    {
+      "author": "I. Howard Marshall",
+      "title": "Biblical Inspiration",
+      "year": 1982,
+      "note": "A limited-inerrancy account from within evangelical scholarship."
+    },
+    {
+      "author": "Peter Enns",
+      "title": "Inspiration and Incarnation: Evangelicals and the Problem of the Old Testament",
+      "year": 2005,
+      "note": "Argues inspiration works through genuinely human, ancient texts, phenomena included."
+    },
+    {
+      "author": "Jack B. Rogers and Donald K. McKim",
+      "title": "The Authority and Interpretation of the Bible: An Historical Approach",
+      "year": 1979,
+      "note": "Argues the pre-modern church affirmed infallibility in a functional sense and plenary inerrancy is a later, stronger formulation."
+    },
+    {
+      "author": "Craig L. Blomberg",
+      "title": "Can We Still Believe the Bible? An Evangelical Engagement with Contemporary Questions",
+      "year": 2014,
+      "note": "A mediating evangelical treatment of the phenomena and the doctrine."
+    }
+  ]
+}

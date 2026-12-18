@@ -1,0 +1,116 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice",
+  "schema_version": "0.3.0",
+  "title": "Colorblind Equality vs. Race-Conscious Justice",
+  "question": "Does biblical justice normally require treating people without regard to race, or does it sometimes require explicit attention to racial history and group patterns in order to treat people fairly?",
+  "description": "In plain terms: Christians on both sides of this debate affirm that every person bears God's image, that racism is sin, and that the church should display unity across ethnic lines. They disagree about what fairness requires in a society where race has shaped law, wealth, housing, education, and church life. Colorblind equality says the ordinary rule of justice is equal treatment without racial classification, preference, or presumption, with narrow exceptions for specific, proven discrimination. Race-conscious justice says equal treatment sometimes requires naming race explicitly, because rules that ignore race can preserve inequalities created by earlier racial exclusion. A mediating position, mutual responsibility, criticizes both strict colorblindness and one-sided accounts of racial responsibility, and is noted in the terminology. These entries examine passages both sides cite. A passage can establish a principle, such as impartiality or love of neighbor, without by itself settling a modern policy. Part of the honest work in each entry is marking where exegesis ends and application begins.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Colorblind equality",
+      "plain": "The view that justice normally requires judging persons by conduct, need, qualification, and direct injury rather than by racial classification.",
+      "detail": "In this dataset it means procedural impartiality, not refusing to discuss racial history or collect racial data. Its defenders allow narrow exceptions tied to specific proven discrimination."
+    },
+    {
+      "term": "Race-conscious justice",
+      "plain": "The view that justice sometimes requires explicit attention to race, because racial classification has shaped institutions and their present effects.",
+      "detail": "Diagnosis, targeted reform, restitution, and racial preference are distinct measures within this view and require separate justification. Defending one does not automatically defend all."
+    },
+    {
+      "term": "Impartiality",
+      "plain": "Judging without favoritism. Both sides claim it. They disagree over whether it requires identical rules or can require differentiated remedies in unequal conditions."
+    },
+    {
+      "term": "Structural racism",
+      "also_called": "Systemic racism",
+      "plain": "A disputed term. Race-conscious writers use it for laws, practices, and accumulated arrangements that sustain racial disadvantage without requiring personal hostility.",
+      "detail": "Colorblind writers accept the term only where a specific racial mechanism or institutional continuity is demonstrated, and argue that unequal outcomes alone do not prove it. Also called systemic racism."
+    },
+    {
+      "term": "Corporate responsibility",
+      "plain": "The claim that a continuing institution or community can owe confession or repair for earlier wrongs it maintains, benefits from, or has not addressed.",
+      "detail": "Both sides distinguish this from inherited personal guilt, which would blame a person merely for ancestry. They disagree over how far corporate obligation extends."
+    },
+    {
+      "term": "Mutual responsibility",
+      "plain": "A mediating position associated with George Yancey. It criticizes pure colorblindness, majority assimilation, and one-sided racial responsibility, and calls all communities to self-critique and shared work."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Colorblind Equality vs. Race-Conscious Justice",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "Justice normally requires equal treatment under universal rules, judging persons by conduct, need, qualification, and demonstrated injury rather than race. Racial history should be told truthfully and specific wrongs repaired, including by institutions that committed them. But race itself should not ordinarily determine rights, burdens, benefits, guilt, or standing, because racial categories are imprecise, because ancestry does not transfer personal guilt, and because universal rules protect everyone regardless of who holds power.",
+      "proponents": {
+        "historical": [
+          "John Marshall Harlan"
+        ],
+        "modern": [
+          "Coleman Hughes",
+          "Voddie Baucham"
+        ]
+      }
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "Justice sometimes requires explicit attention to race because sin becomes embedded in laws, institutions, and distributions of resources, and neutral rules can preserve what earlier exclusion built. This view argues for race-conscious diagnosis, honest corporate confession, and, where a specific injury is demonstrated and neutral means cannot repair it, narrowly tailored remedies. Its careful forms deny inherited personal guilt and deny that disparity alone proves discrimination.",
+      "proponents": {
+        "historical": [
+          "W. E. B. Du Bois"
+        ],
+        "modern": [
+          "Jemar Tisby",
+          "Michael O. Emerson",
+          "Soong-Chan Rah"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    },
+    {
+      "author": "Jemar Tisby",
+      "title": "The Color of Compromise",
+      "year": 2019,
+      "note": "A history of the American church's complicity in racism, arguing for race-conscious repair."
+    },
+    {
+      "author": "Michael O. Emerson and Christian Smith",
+      "title": "Divided by Faith",
+      "year": 2000,
+      "note": "A sociological study of evangelicalism and race in America."
+    },
+    {
+      "author": "George Yancey",
+      "title": "Beyond Racial Gridlock: Embracing Mutual Responsibility",
+      "year": 2006,
+      "note": "A mediating Christian proposal criticizing both strict colorblindness and one-sided responsibility."
+    },
+    {
+      "author": "Stephen R. Haynes",
+      "title": "Noah's Curse: The Biblical Justification of American Slavery",
+      "year": 2002,
+      "note": "A history of how Genesis 9 was racialized to defend slavery."
+    },
+    {
+      "author": "Richard Delgado and Jean Stefancic",
+      "title": "Critical Race Theory: An Introduction",
+      "year": 2023,
+      "note": "An introduction to the legal theory behind some race-conscious analysis, fourth edition."
+    }
+  ]
+}

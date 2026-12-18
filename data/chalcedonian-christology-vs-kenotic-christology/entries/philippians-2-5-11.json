@@ -1,0 +1,144 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/philippians-2-5-11",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "He emptied himself",
+  "passages": [
+    {
+      "book": "PHP",
+      "book_slug": "philippians",
+      "chapter": 2,
+      "verse_start": 5,
+      "verse_end": 11,
+      "reference": "Philippians 2:5-11"
+    }
+  ],
+  "question": "When Paul says Christ, being in the form of God, emptied himself by taking the form of a servant, does the emptying mean humiliation by addition, or a real renunciation or restriction of divine prerogatives?",
+  "framing": "In plain terms: this is the passage the whole debate is named from. Christ did not count equality with God a thing to be grasped, but emptied himself, taking the form of a servant, being born in human likeness, and humbling himself to death on a cross. The Greek verb for emptied himself, ekenosen, gives kenotic Christology its name. Both sides read the same hymn. One hears the emptying explained by the taking: he emptied himself by adding servant form. The other hears a real self-limitation of which the servant form is the concrete expression.",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "The emptying is explained by the taking. Paul describes humiliation by addition of servant form, not divestment of divine attributes.",
+      "arguments": [
+        {
+          "claim": "The participles define the manner of emptying.",
+          "detail": "He emptied himself by taking the form of a servant and being born in human likeness. The grammar points to addition: the Son who was in the form of God assumed a lowly human form. Paul says nothing about surrendering omniscience or omnipotence, and importing that mechanism goes beyond the text.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "Philippians 2:6-8"
+            }
+          ]
+        },
+        {
+          "claim": "The context is status reversal and obedience, not metaphysics.",
+          "detail": "The hymn moves from equality with God to cross to exaltation, and Paul cites it to teach humility. Its stress falls on refusing to exploit status and obeying to death, a pattern of humiliation that requires no change in the divine nature.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 5,
+              "verse_end": 11,
+              "reference": "Philippians 2:5-11"
+            },
+            {
+              "book": "JHN",
+              "book_slug": "john",
+              "chapter": 13,
+              "verse_start": 3,
+              "verse_end": 5,
+              "reference": "John 13:3-5"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: the ordinary force of emptied is real, but Paul himself supplies its content, and the content is taking servant form. A reading that adds attribute-suspension to the hymn must find that mechanism somewhere, and the hymn does not state it."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "Paul chose a strong verb. Emptied himself means a real renunciation or functional restriction, with servant form as its expression, not a denial of it.",
+      "arguments": [
+        {
+          "claim": "Addition alone does not exhaust the language.",
+          "detail": "Paul did not merely say Christ took servant form. He said Christ emptied himself, and the ordinary force of the verb indicates giving something up or restricting its use. A purely additive reading makes the hymn's most striking word do no work.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 6,
+              "verse_end": 7,
+              "reference": "Philippians 2:6-7"
+            }
+          ]
+        },
+        {
+          "claim": "Not grasping equality implies a real laying aside of its exercise.",
+          "detail": "Equality with God was Christ's by right, yet he did not exploit it, instead accepting the conditions of a servant's life, obedience, and death. Functional kenotic models read this as voluntary non-use of prerogatives, retained in being, restricted in exercise, for the sake of a genuinely human life.",
+          "references": [
+            {
+              "book": "PHP",
+              "book_slug": "philippians",
+              "chapter": 2,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "Philippians 2:6-8"
+            },
+            {
+              "book": "2CO",
+              "book_slug": "2-corinthians",
+              "chapter": 8,
+              "verse_start": 9,
+              "verse_end": 9,
+              "reference": "2 Corinthians 8:9"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: the participles tell us how the emptying took shape, in servant form and human likeness, without reducing it to a change of costume. If nothing was actually laid aside or restricted, the descent from form of God to death on a cross is status language with no corresponding reality in the Son's lived experience."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ekenosen",
+      "language": "Greek",
+      "original": "ἐκένωσεν",
+      "note": "He emptied himself, Philippians 2:7, the verb that gives kenotic Christology its name. The whole debate can be stated as a question about this word: does it name humiliation by addition, or real self-limitation in the exercise of divine prerogatives?"
+    }
+  ],
+  "sources": [
+    {
+      "author": "Gordon D. Fee",
+      "title": "Paul's Letter to the Philippians",
+      "year": 1995,
+      "note": "Close exegesis of the self-emptying passage at the center of the debate."
+    },
+    {
+      "author": "C. Stephen Evans (editor)",
+      "title": "Exploring Kenotic Christology: The Self-Emptying of God",
+      "year": 2006,
+      "note": "Essays presenting and assessing modern kenotic models, functional forms included."
+    },
+    {
+      "author": "Stephen R. Holmes",
+      "title": "The Person of Christ",
+      "year": 2012,
+      "note": "A concise classical account of Chalcedonian Christology and its rivals."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/matthew-4-1-11",
+    "chalcedonian-christology-vs-kenotic-christology/john-1-14",
+    "chalcedonian-christology-vs-kenotic-christology/hebrews-4-15",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/philippians-2-5-11"
+  ]
+}

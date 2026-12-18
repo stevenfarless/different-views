@@ -1,0 +1,142 @@
+{
+  "id": "literal-grammatical-historical-vs-canonical-theological/psalm-22-1-18",
+  "schema_version": "0.3.0",
+  "topic": "literal-grammatical-historical-vs-canonical-theological",
+  "status": "draft",
+  "version": 1,
+  "title": "My God, my God, why have you forsaken me?",
+  "passages": [
+    {
+      "book": "PSA",
+      "book_slug": "psalms",
+      "chapter": 22,
+      "verse_start": 1,
+      "verse_end": 18,
+      "reference": "Psalm 22:1-18"
+    }
+  ],
+  "question": "Psalm 22 is a lament that moves from abandonment to praise, with details Christians associate with the cross. Did David, or the psalmist, describe his own suffering in heightened poetic language that Jesus later embodied, or does the psalm carry a fuller predictive significance?",
+  "framing": "Jesus quotes the psalm's first line from the cross, and the Gospels echo its details, including divided garments and lots cast for clothing. Both readings affirm the psalm truly points to Christ. They differ over how its details relate to the psalmist's own experience.",
+  "views": [
+    {
+      "view_id": "literal-grammatical-historical",
+      "name": "Literal-grammatical-historical reading",
+      "summary": "The psalm is a lament in conventional poetic imagery: bulls, lions, dogs, poured-out water, melted heart. The psalmist describes his own affliction. Jesus, quoting it, identifies with the righteous sufferer and fulfills the pattern in its ultimate form.",
+      "arguments": [
+        {
+          "claim": "The imagery is standard lament language.",
+          "detail": "Animal enemies and bodily collapse appear across the Psalms as metaphors for mortal danger. Reading each image as a literal prediction of crucifixion mechanics ignores the genre, which grammatical-historical reading is bound to respect.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 22,
+              "verse_start": 1,
+              "verse_end": 18,
+              "reference": "Psalm 22:1-18"
+            }
+          ]
+        },
+        {
+          "claim": "The psalm ends in the sufferer's own vindication.",
+          "detail": "The speaker vows praise in the congregation and sees the nations turn to God. That arc fits a delivered sufferer whose experience becomes a pattern. Jesus' resurrection is the pattern's climax, reached by correspondence.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 22,
+              "verse_start": 22,
+              "verse_end": 31,
+              "reference": "Psalm 22:22-31"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the detail-matching argument: the Gospels' echoes show the evangelists read the psalm christologically, which the LGH reader affirms. Echo and embodiment, however, are not the same as the psalmist intending a transcript of the crucifixion. Genre discipline keeps both truths intact."
+    },
+    {
+      "view_id": "canonical-theological",
+      "name": "Canonical-theological reading",
+      "summary": "The psalm's details exceed any single sufferer's biography and converge on the cross with a specificity the canon presents as designed. David, as prophet and type of the coming king, spoke better than he knew.",
+      "arguments": [
+        {
+          "claim": "Some details strain a purely personal reading.",
+          "detail": "Pierced hands and feet, bones on display, garments divided and lots cast: the cluster matches crucifixion practice in a way generic lament imagery does not fully explain. Canonical readers argue the accumulation matters.",
+          "references": [
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 22,
+              "verse_start": 16,
+              "verse_end": 18,
+              "reference": "Psalm 22:16-18"
+            }
+          ]
+        },
+        {
+          "claim": "The New Testament treats the psalm as speaking of Christ.",
+          "detail": "All four Gospels echo it at the cross, and Hebrews puts its praise section on Jesus' lips. The apostolic reading is not incidental illustration. It identifies the psalm's ultimate speaker and subject.",
+          "references": [
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 27,
+              "verse_start": 46,
+              "verse_end": 46,
+              "reference": "Matthew 27:46-46"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 2,
+              "verse_start": 12,
+              "verse_end": 12,
+              "reference": "Hebrews 2:12-12"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the genre argument: canonical readers agree lament conventions are present. Their claim is that convention and fuller significance coexist. A psalm can be a true lament in David's mouth and, by divine authorship, a script for the greater Son of David. Genre sets the floor, not the ceiling."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "azav",
+      "language": "Hebrew",
+      "original": "עָזַב",
+      "note": "To forsake or abandon. The psalm's opening cry, quoted by Jesus. The readings differ over whether Jesus quotes a pattern of abandonment or words written for his own abandonment."
+    },
+    {
+      "term": "kaari",
+      "language": "Hebrew",
+      "original": "כָּאֲרִי",
+      "note": "Like a lion, in the received Hebrew text of verse 16, where some ancient translations read pierced. The textual question is a reminder that both approaches depend on careful work with the words as given."
+    }
+  ],
+  "sources": [
+    {
+      "author": "James M. Hamilton Jr.",
+      "title": "Typology: Understanding the Bible's Promise-Shaped Patterns",
+      "year": 2022,
+      "note": "A defense of typology as a feature of the Bible's own patterns."
+    },
+    {
+      "author": "D. A. Carson and G. K. Beale",
+      "title": "Commentary on the New Testament Use of the Old Testament",
+      "year": 2007,
+      "note": "Edited volume examining each New Testament quotation and allusion in context."
+    },
+    {
+      "author": "Walter C. Kaiser Jr. and Moises Silva",
+      "title": "An Introduction to Biblical Hermeneutics: The Search for Meaning",
+      "year": 2007,
+      "note": "A leading statement of grammatical-historical interpretation."
+    }
+  ],
+  "related_entries": [
+    "literal-grammatical-historical-vs-canonical-theological/isaiah-7-14",
+    "literal-grammatical-historical-vs-canonical-theological/hosea-11-1",
+    "literal-grammatical-historical-vs-canonical-theological/daniel-9-24-27",
+    "literal-grammatical-historical-vs-canonical-theological/galatians-4-21-31"
+  ]
+}

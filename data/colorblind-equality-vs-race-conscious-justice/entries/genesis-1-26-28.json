@@ -1,0 +1,136 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/genesis-1-26-28",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "Made in the image of God",
+  "passages": [
+    {
+      "book": "GEN",
+      "book_slug": "genesis",
+      "chapter": 1,
+      "verse_start": 26,
+      "verse_end": 28,
+      "reference": "Genesis 1:26-28"
+    }
+  ],
+  "question": "Both sides ground human equality in the image of God. Does that shared foundation settle how justice should treat racial categories, or does it leave the policy question open?",
+  "framing": "Genesis 1 says God created humankind in his image, male and female, and gave them dominion. This is the most cited text in the debate and the point of deepest agreement. The entry asks what work the text can and cannot do for each side.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "The image of God belongs to every person equally, before any group identity. Justice therefore addresses persons, not racial blocs, and any system that sorts moral worth or standing by race contradicts creation.",
+      "arguments": [
+        {
+          "claim": "Equal worth is creational, not earned or assigned.",
+          "detail": "The image is given to humankind as such. No nation, ancestry, or appearance carries more of it. Colorblind equality argues this establishes the person as the unit of justice and makes racial classification a suspect basis for distributing rights or burdens.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        },
+        {
+          "claim": "The text knows one human family.",
+          "detail": "Genesis presents a single humanity from a single creation. Racial categories, which divide that humanity by appearance and ancestry, have no creational status. Building permanent policy on them gives them a weight creation does not.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the race-conscious use of this text: colorblind writers agree the image of God condemns racism and demands repair of specific wrongs. They argue the text establishes equal worth and personal dignity, and that moving from equal worth to race-based remedies requires additional premises the passage does not supply."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "The image of God is exactly why racial injustice matters so much. When institutions systematically diminish image-bearers of one group, naming that pattern is not partiality. It is taking Genesis 1 seriously in a fallen world.",
+      "arguments": [
+        {
+          "claim": "Equal worth makes unequal treatment a theological offense.",
+          "detail": "If every person bears God's image, arrangements that predictably burden one racial group are not mere policy failures. Race-conscious justice argues the church must be willing to identify such arrangements by name, including racially, to defend the image.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        },
+        {
+          "claim": "Dominion is shared, so exclusion from it matters.",
+          "detail": "The mandate to fill, subdue, and rule is given to humankind together. Histories that excluded a group from land, education, and leadership restricted their exercise of that calling. Repair may need to address the group that was excluded as a group.",
+          "references": [
+            {
+              "book": "GEN",
+              "book_slug": "genesis",
+              "chapter": 1,
+              "verse_start": 26,
+              "verse_end": 28,
+              "reference": "Genesis 1:26-28"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the person-as-unit argument: race-conscious writers agree persons bear the image and deny that groups have worth apart from persons. Their claim is that persons were harmed through group classification, so defending persons sometimes requires analyzing and remedying at the level where the harm was organized."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "tzelem Elohim",
+      "language": "Hebrew",
+      "original": "צֶלֶם אֱלֹהִים",
+      "note": "Image of God. The shared foundation of the whole debate. Both sides derive equal human worth from it and disagree over what institutional conclusions follow."
+    },
+    {
+      "term": "adam",
+      "language": "Hebrew",
+      "original": "אָדָם",
+      "note": "Humankind. Genesis 1 uses it for humanity as a whole, male and female, before any division into nations or peoples."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    },
+    {
+      "author": "Jemar Tisby",
+      "title": "The Color of Compromise",
+      "year": 2019,
+      "note": "A history of the American church's complicity in racism, arguing for race-conscious repair."
+    },
+    {
+      "author": "George Yancey",
+      "title": "Beyond Racial Gridlock: Embracing Mutual Responsibility",
+      "year": 2006,
+      "note": "A mediating Christian proposal criticizing both strict colorblindness and one-sided responsibility."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/james-2-1-9",
+    "colorblind-equality-vs-race-conscious-justice/revelation-7-9-10",
+    "colorblind-equality-vs-race-conscious-justice/leviticus-19-15",
+    "colorblind-equality-vs-race-conscious-justice/deuteronomy-10-17-19",
+    "eternal-functional-subordination-vs-classical-trinitarian-relations/genesis-1-26-28",
+    "egalitarianism-vs-complementarianism/genesis-1-26-28"
+  ]
+}

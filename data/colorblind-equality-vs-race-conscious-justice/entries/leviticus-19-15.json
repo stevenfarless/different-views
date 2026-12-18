@@ -1,0 +1,134 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/leviticus-19-15",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "You shall not be partial in judgment",
+  "passages": [
+    {
+      "book": "LEV",
+      "book_slug": "leviticus",
+      "chapter": 19,
+      "verse_start": 15,
+      "verse_end": 15,
+      "reference": "Leviticus 19:15"
+    }
+  ],
+  "question": "Leviticus forbids partiality to the poor and deference to the great in judgment. Does biblical impartiality require race-neutral rules, or can it require attention to group vulnerability?",
+  "framing": "This verse is the colorblind side's anchor text and one the race-conscious side must answer. It sits in a chapter that also commands love of neighbor and special care in harvesting for the poor and the sojourner, which both sides notice.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "The verse states the governing norm directly: judgment by righteousness, not by the identity of the parties. Favoring a group because of who they are, even a disadvantaged group, is the partiality the text forbids.",
+      "arguments": [
+        {
+          "claim": "The prohibition runs in both directions.",
+          "detail": "Do not be partial to the poor or defer to the great. The symmetry is the point. A court, school, or church that adjusts standards by racial identity repeats the forbidden move with a new beneficiary.",
+          "references": [
+            {
+              "book": "LEV",
+              "book_slug": "leviticus",
+              "chapter": 19,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Leviticus 19:15"
+            }
+          ]
+        },
+        {
+          "claim": "Relevant factors are acts and evidence.",
+          "detail": "Biblical judgment weighs conduct, testimony, injury, and need. Race establishes none of these for an individual. Where racial discrimination is proven in a specific case, it should be punished as the act it is.",
+          "references": [
+            {
+              "book": "LEV",
+              "book_slug": "leviticus",
+              "chapter": 19,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Leviticus 19:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the vulnerability argument: colorblind writers point to the same chapter's commands to leave gleanings for the poor. Care for the needy is commanded, and it is keyed to need, which can be identified directly, rather than to racial membership as a proxy for need."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "The verse forbids corrupt favoritism in judgment. It does not forbid noticing that some groups are predictably vulnerable, which Israel's law does constantly. Impartiality means fair judgment, not blindness to conditions.",
+      "arguments": [
+        {
+          "claim": "The same law names vulnerable groups for protection.",
+          "detail": "Widow, orphan, poor, and sojourner are named throughout the law precisely because equal justice requires attention to predictable vulnerability. Naming a group to prevent exploitation is not the partiality Leviticus condemns.",
+          "references": [
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 10,
+              "verse_start": 17,
+              "verse_end": 19,
+              "reference": "Deuteronomy 10:17-19"
+            }
+          ]
+        },
+        {
+          "claim": "Judgment and remedy are different acts.",
+          "detail": "A judge deciding a case must not favor either party. Repairing a demonstrated pattern of exclusion is a different act from judging a case, and Leviticus 19:15 governs the first directly and the second only by extension, which must be argued rather than assumed.",
+          "references": [
+            {
+              "book": "LEV",
+              "book_slug": "leviticus",
+              "chapter": 19,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Leviticus 19:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the symmetry argument: race-conscious writers agree courts must not favor parties by race. They argue the verse is being asked to settle questions it does not address, such as whether an institution may examine its own racial patterns or repair a proven exclusion. Those require further argument, which they supply from other texts."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "lo tissa panim",
+      "language": "Hebrew",
+      "original": "לֹא־תִשָּׂא פָנִים",
+      "note": "Do not lift the face, the idiom for showing partiality. It pictures accepting a person's face, or status, instead of weighing the case."
+    },
+    {
+      "term": "tzedek",
+      "language": "Hebrew",
+      "original": "צֶדֶק",
+      "note": "Righteousness or justice. Leviticus commands judging the neighbor in righteousness. The debate is over what righteousness requires when starting conditions are unequal."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    },
+    {
+      "author": "George Yancey",
+      "title": "Beyond Racial Gridlock: Embracing Mutual Responsibility",
+      "year": 2006,
+      "note": "A mediating Christian proposal criticizing both strict colorblindness and one-sided responsibility."
+    },
+    {
+      "author": "Jemar Tisby",
+      "title": "The Color of Compromise",
+      "year": 2019,
+      "note": "A history of the American church's complicity in racism, arguing for race-conscious repair."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/revelation-7-9-10",
+    "colorblind-equality-vs-race-conscious-justice/genesis-1-26-28",
+    "colorblind-equality-vs-race-conscious-justice/deuteronomy-10-17-19",
+    "colorblind-equality-vs-race-conscious-justice/luke-10-25-37"
+  ]
+}

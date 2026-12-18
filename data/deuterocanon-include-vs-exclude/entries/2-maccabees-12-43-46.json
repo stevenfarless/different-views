@@ -1,0 +1,159 @@
+{
+  "id": "deuterocanon-include-vs-exclude/2-maccabees-12-43-46",
+  "schema_version": "0.3.0",
+  "topic": "deuterocanon-include-vs-exclude",
+  "status": "draft",
+  "version": 1,
+  "title": "Prayer and offering for the dead",
+  "passages": [
+    {
+      "book": "2MA",
+      "book_slug": "2-maccabees",
+      "chapter": 12,
+      "verse_start": 43,
+      "verse_end": 46,
+      "reference": "2 Maccabees 12:43-46"
+    }
+  ],
+  "question": "Judas Maccabeus collects money for a sin offering for fallen soldiers and prays for the dead. Is this Scripture teaching the church to pray for the dead, or a non-canonical book introducing a doctrine the shared Scriptures do not teach?",
+  "framing": "In plain terms: after a battle, Judas Maccabeus finds idol tokens on his fallen soldiers, collects a large sum, and sends it to Jerusalem for a sin offering, acting, the writer says, with the resurrection in mind. The writer calls it a holy and pious thought to pray for the dead. Note first that this book's canonical status is itself the dispute: Catholics and Orthodox receive 2 Maccabees as Scripture, Protestants generally do not. The passage is therefore both evidence in the canon debate and a doctrine that depends on its outcome, and both sides know the circle that creates.",
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "Within the received canon, the passage teaches that prayer and offering for the dead are pious and hopeful, grounded in belief in the resurrection.",
+      "arguments": [
+        {
+          "claim": "The writer commends the act, and the commendation is theological.",
+          "detail": "The passage does not merely report what Judas did. It explains why: he believed in the resurrection and acted so the dead might be released from their sin. Read as Scripture, it supports the church's prayer for the dead as an act of hope, not superstition.",
+          "references": [
+            {
+              "book": "2MA",
+              "book_slug": "2-maccabees",
+              "chapter": 12,
+              "verse_start": 43,
+              "verse_end": 46,
+              "reference": "2 Maccabees 12:43-46"
+            },
+            {
+              "book": "DAN",
+              "book_slug": "daniel",
+              "chapter": 12,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Daniel 12:2"
+            }
+          ]
+        },
+        {
+          "claim": "Doctrinal development is not doctrinal contradiction.",
+          "detail": "Resurrection hope itself developed across the Old Testament, from Sheol's shadows to Daniel's awakening dead. A practice that grows from that hope extends the shared witness rather than contradicting it, and the burden is to show actual contradiction, not mere absence elsewhere.",
+          "references": [
+            {
+              "book": "2MA",
+              "book_slug": "2-maccabees",
+              "chapter": 12,
+              "verse_start": 44,
+              "verse_end": 45,
+              "reference": "2 Maccabees 12:44-45"
+            },
+            {
+              "book": "PSA",
+              "book_slug": "psalms",
+              "chapter": 49,
+              "verse_start": 15,
+              "verse_end": 15,
+              "reference": "Psalms 49:15"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion case: calling the doctrine novel assumes the narrower canon first and then faults the book for teaching what only it teaches. That circle cannot decide the canon question. The historical evidence for the book's reception must be weighed before its doctrine is used against it."
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "The passage introduces prayer and offering for the dead, a doctrine without clear support in the shared books and in tension with their witness about death and judgment. That is a mark against the book's canonicity.",
+      "arguments": [
+        {
+          "claim": "The doctrine lacks protocanonical support.",
+          "detail": "No book in the shared canon commends prayer or offerings to release the dead from sin. The New Testament speaks of death followed by judgment, and of Christ's offering as once for all, which sits uneasily with offerings that benefit the already dead.",
+          "references": [
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 9,
+              "verse_start": 27,
+              "verse_end": 28,
+              "reference": "Hebrews 9:27-28"
+            },
+            {
+              "book": "2MA",
+              "book_slug": "2-maccabees",
+              "chapter": 12,
+              "verse_start": 43,
+              "verse_end": 46,
+              "reference": "2 Maccabees 12:43-46"
+            }
+          ]
+        },
+        {
+          "claim": "Similar teaching clusters in the disputed books.",
+          "detail": "Almsgiving that atones for sin appears in Tobit and Sirach as well. A pattern of doctrine found only outside the Hebrew canon, and later central to practices the Reformers rejected, is exactly what a canon boundary is meant to test.",
+          "references": [
+            {
+              "book": "TOB",
+              "book_slug": "tobit",
+              "chapter": 12,
+              "verse_start": 8,
+              "verse_end": 9,
+              "reference": "Tobit 12:8-9"
+            },
+            {
+              "book": "SIR",
+              "book_slug": "sirach",
+              "chapter": 3,
+              "verse_start": 30,
+              "verse_end": 30,
+              "reference": "Sirach 3:30"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inclusion case: development language can bless any addition. The question is whether a book may introduce a practice of this weight on its own authority, when the custodians of the oracles did not receive it and the apostles never cite it. Novelty of this size raises the evidential bar, and reception evidence divided by Jerome's dissent does not clear it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "hilasmos",
+      "language": "Greek",
+      "original": "ἱλασμός",
+      "note": "Propitiation or sin offering, the word family behind the offering Judas sends for the dead. The same root describes Christ's work in 1 John 2:2, which is why the two sides argue so sharply over whether the passage complements or competes with that offering."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "An Introduction to the Apocrypha",
+      "year": 1957,
+      "note": "A standard introduction to the books, their contents, and their reception."
+    },
+    {
+      "author": "Joseph T. Lienhard",
+      "title": "The Bible, the Church, and Authority: The Canon of the Christian Bible in History and Theology",
+      "year": 1995,
+      "note": "A Catholic account of canon as received through the church."
+    },
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    }
+  ],
+  "related_entries": [
+    "deuterocanon-include-vs-exclude/jude-14-15",
+    "deuterocanon-include-vs-exclude/wisdom-of-solomon-2-12-20",
+    "deuterocanon-include-vs-exclude/luke-24-44"
+  ]
+}

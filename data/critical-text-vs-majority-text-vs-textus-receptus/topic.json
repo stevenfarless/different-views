@@ -1,0 +1,145 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus",
+  "schema_version": "0.3.0",
+  "title": "Critical Text vs. Majority Text vs. Textus Receptus",
+  "question": "When the surviving Greek manuscripts of the New Testament disagree about the wording, which approach best identifies the original text: weighing all the evidence case by case, following the majority of manuscripts, or keeping the printed text received at the Reformation?",
+  "description": "In plain terms: no original New Testament manuscript survives, and the thousands of hand-written copies that do survive differ from one another in many small places and a few large ones. Three approaches compete for how to decide the original wording. The critical text weighs every kind of evidence at each disputed point and prints the reading editors judge earliest; it is the basis of most modern translations and the majority position among textual scholars. The majority text follows, with refinements, the readings found in most surviving Greek manuscripts, which mostly belong to the later Byzantine tradition. The textus receptus keeps the printed Greek text that came out of the Reformation era and underlies the King James Version, on the ground that God preserved his word in the text the church received and used. Two distinctions matter throughout. The majority text and the textus receptus often agree, because both stand close to the Byzantine tradition, but they are not the same thing: at places such as Acts 8:37 and 1 John 5:7-8 the majority of Greek manuscripts goes against the received text. And defending the textus receptus is not identical to King James onlyism, the further claim that the King James translation itself is the preserved standard; some received-text defenders argue about the Greek text without making that claim about the English. All three views affirm that Scripture was inspired as first given, that copyists introduced changes, and that the text has come down substantially intact. They differ over what preservation must produce and how much weight later numbers and church reception carry against early and diverse witnesses.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Critical text",
+      "plain": "A Greek New Testament reconstructed by weighing all the evidence at each disputed point: manuscript age and relationships, ancient translations, early church writers, and which reading best explains how the others arose.",
+      "detail": "Reasoned eclecticism is the name for this case-by-case weighing. The Nestle-Aland and United Bible Societies editions are the best known critical texts, and most modern translations follow them. Editors now also use the Coherence-Based Genealogical Method, which maps how readings and manuscripts are related across many disputed points at once. The aim is usually stated as the initial text, the earliest recoverable form, which may or may not be provably identical to the author's own copy."
+    },
+    {
+      "term": "Majority text",
+      "also_called": "Byzantine textform",
+      "plain": "The form of the Greek text found in most surviving manuscripts. Because most surviving copies were made in the Greek-speaking Byzantine world, the majority text and the Byzantine text are close relatives.",
+      "detail": "Majority text and Byzantine priority are related but not identical. A simple majority approach counts surviving manuscripts at each point. Byzantine priority, associated with Maurice Robinson, treats the Byzantine tradition as a coherent historical stream deserving a presumption, while still allowing local evidence to distinguish subgroups or occasionally support a minority reading. Neither is a mechanical vote in its careful forms."
+    },
+    {
+      "term": "Textus receptus",
+      "also_called": "Received text",
+      "plain": "The family of printed Greek New Testaments produced from Erasmus in 1516 through Stephanus, Beza, and the Elzevir printers, whose 1633 preface called it the text now received by all. It underlies the King James Version.",
+      "detail": "The received text is a printed tradition, not a single ancient manuscript, and its editions differ from one another in hundreds of places. The form usually compared today is F. H. A. Scrivener's reconstruction of the Greek behind the King James Version. Defending this Greek text is distinct from King James onlyism, which makes the further claim for the English translation itself."
+    },
+    {
+      "term": "Variant reading",
+      "also_called": "Variation unit",
+      "plain": "A place where the surviving copies disagree about the wording, and the competing wordings found there.",
+      "detail": "Most variants are spelling, word order, or a small word added or dropped, with no effect on meaning. A few, such as the ending of Mark or the heavenly witnesses in 1 John 5, are large. Textual criticism is decided reading by reading, so one famous example cannot settle the whole method."
+    },
+    {
+      "term": "External and internal evidence",
+      "plain": "External evidence is about the witnesses: how old, how many, how widely spread, and how independent. Internal evidence is about the wording itself: what the author likely wrote and what copyists likely changed.",
+      "detail": "Copyists tended to smooth rough grammar, harmonize parallel passages, expand titles, and add familiar liturgical wording. Internal evidence asks which reading best explains the others through habits like those. The three views use both kinds of evidence; they differ over how much weight each carries."
+    },
+    {
+      "term": "Providential preservation",
+      "plain": "The belief that God has kept his word available to his people through history. The dispute is over what form that keeping must take.",
+      "detail": "Received-text defenders say preservation must produce an identifiable text the church actually possessed and used. Majority-text defenders point to the dominant Greek stream as the identifiable form, without requiring one printed edition to be flawless. Critical-text defenders say God preserved the text through the whole manuscript tradition, so every original reading survives somewhere among the copies even if no single copy or edition is perfect."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Critical Text vs. Majority Text vs. Textus Receptus",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering all three positions, their methods, and the questions the dispute turns on."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "Weigh all the evidence at each disputed point and print the reading that best explains the rest. A thousand late copies descended from one exemplar count for less than a few early witnesses from independent lines and regions. This is the approach behind the Nestle-Aland text and most modern translations, and it is the majority position among textual scholars, though editions keep being revised as evidence and methods improve.",
+      "proponents": {
+        "historical": [
+          "Brooke Foss Westcott",
+          "Fenton John Anthony Hort"
+        ],
+        "modern": [
+          "Bruce M. Metzger",
+          "David C. Parker",
+          "Tommy Wasserman",
+          "Peter J. Gurry"
+        ]
+      }
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "The readings that dominate the surviving Greek tradition deserve a strong presumption. A reading present near the start of a broad copying tradition had the most chances to multiply, and the rise of the coherent Byzantine textform needs a better explanation than late standardization alone. This is a minority position in scholarship but a serious transmissional argument, and it is not the same as the received text: the majority goes against the textus receptus at Acts 8:37, 1 John 5:7-8, and Revelation 22:19.",
+      "proponents": {
+        "historical": [],
+        "modern": [
+          "Zane C. Hodges",
+          "Arthur L. Farstad",
+          "Maurice A. Robinson",
+          "William G. Pierpont"
+        ]
+      }
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "God preserved his words in a form the church could possess, recognize, and use, and that preservation came to settled expression in the printed text received by the Reformation churches. A reading established in centuries of church use should be displaced only on compelling evidence. This view is held by a minority of scholars and some confessional churches. It should not be confused with the majority text, which counts manuscripts, or with King James onlyism, which makes a further claim about the English translation.",
+      "proponents": {
+        "historical": [
+          "Desiderius Erasmus",
+          "Robert Estienne (Stephanus)",
+          "Theodore Beza",
+          "John William Burgon"
+        ],
+        "modern": [
+          "Edward F. Hills",
+          "Jakob van Bruggen"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Tommy Wasserman and Peter J. Gurry",
+      "title": "A New Approach to Textual Criticism: An Introduction to the Coherence-Based Genealogical Method",
+      "year": 2017,
+      "note": "How modern critical editors map relationships among manuscripts."
+    },
+    {
+      "author": "David C. Parker",
+      "title": "An Introduction to the New Testament Manuscripts and Their Texts",
+      "year": 2008,
+      "note": "A critical-text account of the manuscript tradition and its history."
+    },
+    {
+      "author": "Maurice A. Robinson",
+      "title": "The Case for Byzantine Priority, in The New Testament in the Original Greek: Byzantine Textform 2005",
+      "year": 2005,
+      "note": "The leading modern statement of Byzantine priority."
+    },
+    {
+      "author": "Zane C. Hodges and Arthur L. Farstad (editors)",
+      "title": "The Greek New Testament According to the Majority Text",
+      "year": 1985,
+      "note": "The majority-text edition, with its transmissional reasoning."
+    },
+    {
+      "author": "Edward F. Hills",
+      "title": "The King James Version Defended: A Christian View of the New Testament Manuscripts",
+      "year": 1984,
+      "note": "A defense of the received text on providential-preservation grounds."
+    },
+    {
+      "author": "John William Burgon",
+      "title": "The Traditional Text of the Holy Gospels Vindicated and Established",
+      "year": 1896,
+      "note": "The classic nineteenth-century defense of the traditional, received text."
+    }
+  ]
+}

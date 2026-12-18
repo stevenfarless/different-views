@@ -1,0 +1,159 @@
+{
+  "id": "chalcedonian-christology-vs-kenotic-christology/luke-2-52",
+  "schema_version": "0.3.0",
+  "topic": "chalcedonian-christology-vs-kenotic-christology",
+  "status": "draft",
+  "version": 1,
+  "title": "Jesus increased in wisdom",
+  "passages": [
+    {
+      "book": "LUK",
+      "book_slug": "luke",
+      "chapter": 2,
+      "verse_start": 52,
+      "verse_end": 52,
+      "reference": "Luke 2:52"
+    }
+  ],
+  "question": "Luke says Jesus increased in wisdom and stature and in favor with God and man. How does a person who is fully God genuinely grow in wisdom?",
+  "framing": "In plain terms: the boy Jesus who astonished the teachers still grew. Luke's summary says he increased in wisdom as he increased in height, and in favor with God and people. Everyone in this debate affirms the growth was real. The question is how it was real for a person who, as God, knows all things. One answer locates the growth in the complete human mind the Son assumed. The other asks whether growth is genuine if omniscience remained immediately accessible to the person growing.",
+  "views": [
+    {
+      "view_id": "chalcedonian-christology",
+      "name": "Chalcedonian Christology",
+      "summary": "Jesus grew according to his complete human nature, which includes a human mind that learns. Growth is real because the humanity is complete, not because deity was reduced.",
+      "arguments": [
+        {
+          "claim": "A complete human nature includes a developing intellect.",
+          "detail": "Chalcedon confesses Christ fully human, and a human mind that does not develop is not fully human. The Son genuinely learned through his human intellect while remaining omniscient according to the divine nature, the properties of each nature predicated of the one person.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 2,
+              "verse_start": 52,
+              "verse_end": 52,
+              "reference": "Luke 2:52"
+            },
+            {
+              "book": "HEB",
+              "book_slug": "hebrews",
+              "chapter": 5,
+              "verse_start": 8,
+              "verse_end": 8,
+              "reference": "Hebrews 5:8"
+            }
+          ]
+        },
+        {
+          "claim": "Luke himself holds growth and divine sonship together.",
+          "detail": "The same chapter that reports growth reports the boy in his Father's house and the angel's announcement of the Son of God. Luke sees no contradiction, and the two-natures account explains why there is none.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 2,
+              "verse_start": 49,
+              "verse_end": 52,
+              "reference": "Luke 2:49-52"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 1,
+              "verse_start": 35,
+              "verse_end": 35,
+              "reference": "Luke 1:35"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the kenotic case: growth does not require subtraction from deity, only completeness of humanity. The kenotic move solves a problem the classical account already addresses, at the cost of introducing change or suspension into God."
+    },
+    {
+      "view_id": "kenotic-christology",
+      "name": "Kenotic Christology",
+      "summary": "Growth in wisdom is the experience of a unified person. If the person always had immediate access to omniscience, the growth was appearance, not development.",
+      "arguments": [
+        {
+          "claim": "Persons grow; natures are abstractions.",
+          "detail": "Luke does not say a human nature increased in wisdom. He says Jesus did. A genuinely unified consciousness cannot simultaneously know all things and be learning, so the Son must have veiled his access to omniscience to undergo real cognitive development.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 2,
+              "verse_start": 52,
+              "verse_end": 52,
+              "reference": "Luke 2:52"
+            },
+            {
+              "book": "MRK",
+              "book_slug": "mark",
+              "chapter": 13,
+              "verse_start": 32,
+              "verse_end": 32,
+              "reference": "Mark 13:32"
+            }
+          ]
+        },
+        {
+          "claim": "Favor with God implies a real human relation.",
+          "detail": "Increasing in favor with God describes a human life lived before the Father in dependence and obedience. Functional kenosis, life by the Spirit's power and revelation, makes that dependence structural rather than theatrical.",
+          "references": [
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 2,
+              "verse_start": 52,
+              "verse_end": 52,
+              "reference": "Luke 2:52"
+            },
+            {
+              "book": "LUK",
+              "book_slug": "luke",
+              "chapter": 4,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "Luke 4:1"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the Chalcedonian case: assigning growth to one nature and omniscience to the other answers the formula question and leaves the lived question untouched. What was it like to be the incarnate Son, learning while omniscient? Kenotic models exist because that question deserves an answer, not a distinction."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "proekopten",
+      "language": "Greek",
+      "original": "προέκοπτεν",
+      "note": "He kept advancing or increasing, Luke's verb for Jesus' growth in wisdom. It describes real progress over time. The debate is over how that progress relates to the omniscience Christ possesses as God."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Thomas G. Weinandy",
+      "title": "In the Likeness of Sinful Flesh: An Essay on the Humanity of Christ",
+      "year": 1988,
+      "note": "Argues the classical account can take Christ's full humanity with complete seriousness."
+    },
+    {
+      "author": "C. Stephen Evans (editor)",
+      "title": "Exploring Kenotic Christology: The Self-Emptying of God",
+      "year": 2006,
+      "note": "Essays presenting and assessing modern kenotic models, functional forms included."
+    },
+    {
+      "author": "Oliver D. Crisp",
+      "title": "Divinity and Humanity: The Incarnation Reconsidered",
+      "year": 2007,
+      "note": "A careful analytical defense of the classical two-natures account, including the krypsis distinction."
+    }
+  ],
+  "related_entries": [
+    "chalcedonian-christology-vs-kenotic-christology/john-1-14",
+    "chalcedonian-christology-vs-kenotic-christology/mark-13-32",
+    "chalcedonian-christology-vs-kenotic-christology/john-11-33-35"
+  ]
+}

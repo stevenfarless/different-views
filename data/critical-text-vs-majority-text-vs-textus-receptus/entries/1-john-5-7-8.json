@@ -1,0 +1,171 @@
+{
+  "id": "critical-text-vs-majority-text-vs-textus-receptus/1-john-5-7-8",
+  "schema_version": "0.3.0",
+  "topic": "critical-text-vs-majority-text-vs-textus-receptus",
+  "status": "draft",
+  "version": 1,
+  "title": "The heavenly witnesses",
+  "passages": [
+    {
+      "book": "1JN",
+      "book_slug": "1-john",
+      "chapter": 5,
+      "verse_start": 7,
+      "verse_end": 8,
+      "reference": "1 John 5:7-8"
+    }
+  ],
+  "question": "Did John write that there are three witnesses in heaven, the Father, the Word, and the Holy Spirit, or did that Trinitarian formula grow in the Latin tradition and enter printed Greek texts late?",
+  "framing": "In plain terms: the King James Version of 1 John 5:7-8 speaks of three heavenly witnesses, the Father, the Word, and the Holy Ghost, and says these three are one. Nearly all Greek manuscripts, including the majority, lack the heavenly witnesses and mention only the Spirit, the water, and the blood. This passage, often called the Comma Johanneum, is the sharpest test of the difference between the majority text and the received text, and of how much weight Latin reception can carry against the Greek record.",
+  "views": [
+    {
+      "view_id": "critical-text",
+      "name": "Critical Text",
+      "summary": "The heavenly witnesses are a Latin theological expansion that entered Greek copies very late. They were not written by John.",
+      "arguments": [
+        {
+          "claim": "Greek attestation is tiny, late, and dependent.",
+          "detail": "Only a handful of late Greek manuscripts contain the words, several with them added in margins, and the earliest clear Greek appearance is medieval. The passage is absent from the early Greek witnesses, the ancient versions outside Latin, and the Greek church writers who argued about the Trinity and would have used it.",
+          "references": [
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 8,
+              "reference": "1 John 5:7-8"
+            }
+          ]
+        },
+        {
+          "claim": "Its history can be traced growing in Latin.",
+          "detail": "Latin writers first allude to the three witnesses as a Trinitarian reading of the Spirit, water, and blood, and the gloss gradually became text in Latin copies. Erasmus left it out of his first two editions for lack of Greek support and included it in the third under pressure, after a Greek copy containing it was produced.",
+          "references": [
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "1 John 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the received-text case: Latin reception explains how the words reached the printed text, but a gloss that can be watched growing in one language tradition is not preserved apostolic wording. Keeping it requires a preservation theory that overrides the entire Greek record at this point."
+    },
+    {
+      "view_id": "majority-text",
+      "name": "Majority Text (Byzantine priority)",
+      "summary": "The majority text excludes the heavenly witnesses. The Greek tradition is nearly unanimous, and the method follows it.",
+      "arguments": [
+        {
+          "claim": "The surviving Greek majority does not support the received reading.",
+          "detail": "Majority-text and Byzantine editions print only the Spirit, the water, and the blood, because that is what the Greek manuscripts overwhelmingly read. A defense of the majority text cannot also claim the authority of the received text where the two conflict.",
+          "references": [
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 8,
+              "reference": "1 John 5:7-8"
+            }
+          ]
+        },
+        {
+          "claim": "The question is evidential, not confessional.",
+          "detail": "The doctrine of the Trinity does not need this verse and is not weakened without it. What the manuscripts transmit is the question, and on that question the Greek evidence is about as one-sided as textual evidence gets.",
+          "references": [
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "1 John 5:6-8"
+            },
+            {
+              "book": "MAT",
+              "book_slug": "matthew",
+              "chapter": 28,
+              "verse_start": 19,
+              "verse_end": 19,
+              "reference": "Matthew 28:19"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the received-text case: appealing to reception here abandons the transmissional argument used elsewhere, since the Greek church's own stream never received these words in any numbers. To the critical case: agreement on this verse does not settle the wider dispute over Byzantine presumption."
+    },
+    {
+      "view_id": "textus-receptus",
+      "name": "Textus Receptus (received text)",
+      "summary": "The heavenly witnesses stand in the received text, carried by the Latin church's long use and received by the Reformation churches. Their absence from most surviving Greek copies does not settle their origin.",
+      "arguments": [
+        {
+          "claim": "The Latin tradition preserved the reading for over a thousand years.",
+          "detail": "Old Latin and Vulgate witnesses, and Latin writers from Cyprian's allusions onward, attest the heavenly witnesses in some form. On the preservation account, God can keep a reading through one branch of the church's transmission while Greek copies lose it, and the Reformation churches received it as Scripture.",
+          "references": [
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 5,
+              "verse_start": 7,
+              "verse_end": 8,
+              "reference": "1 John 5:7-8"
+            }
+          ]
+        },
+        {
+          "claim": "The surviving Greek sample is not the whole of transmission.",
+          "detail": "Manuscripts perished unevenly, and the surviving majority reflects which copies happened to last and which stream was standardized. Counting survivors cannot by itself prove a reading was absent from the early text, especially where another ancient branch carries it.",
+          "references": [
+            {
+              "book": "1JN",
+              "book_slug": "1-john",
+              "chapter": 5,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "1 John 5:6-8"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the critical and majority cases: both assume the surviving Greek record is a fair sample of the original transmission, which is the very point in dispute. A method that can delete the church's received Trinitarian proof text on a head count has decided in advance that reception counts for nothing."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "comma",
+      "language": "Greek",
+      "original": "κόμμα",
+      "note": "A short clause or phrase. Comma Johanneum, the Johannine clause, is the scholarly name for the heavenly witnesses wording. The name is neutral about origin; the dispute is whether the clause is John's or a Latin gloss that became text."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Bruce M. Metzger",
+      "title": "A Textual Commentary on the Greek New Testament",
+      "year": 1994,
+      "note": "Explains the editorial decisions behind the United Bible Societies text, reading by reading."
+    },
+    {
+      "author": "Maurice A. Robinson",
+      "title": "The Case for Byzantine Priority, in The New Testament in the Original Greek: Byzantine Textform 2005",
+      "year": 2005,
+      "note": "The leading modern statement of Byzantine priority."
+    },
+    {
+      "author": "Edward F. Hills",
+      "title": "The King James Version Defended: A Christian View of the New Testament Manuscripts",
+      "year": 1984,
+      "note": "A defense of the received text on providential-preservation grounds."
+    }
+  ],
+  "related_entries": [
+    "critical-text-vs-majority-text-vs-textus-receptus/acts-8-37",
+    "critical-text-vs-majority-text-vs-textus-receptus/matthew-6-13",
+    "critical-text-vs-majority-text-vs-textus-receptus/mark-16-9-20"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "dispensationalism-vs-covenant-theology",
+  "schema_version": "0.3.0",
+  "title": "Dispensationalism vs. Covenant Theology",
+  "question": "Are Israel and the church two distinct peoples with separate covenant purposes, or one people of God across both testaments, and how are the Old Testament promises to Israel fulfilled?",
+  "description": "In plain terms: God made promises to Abraham and his descendants, including land, a great nation, and blessing for all peoples. Christians disagree about how those promises are kept. Dispensationalists say Israel and the church remain distinct peoples, so promises made to national Israel still await a literal future fulfillment for Israel itself, even though the church truly shares in Abraham's blessing now. Covenant theologians say there is one people of God across both testaments, so the promises find their definitive fulfillment in Christ and in the one community gathered from Jews and Gentiles in him. Both sides affirm the authority of Scripture, salvation by grace through Christ, and that God keeps his promises. They disagree about what keeping them looks like. Both also claim to read the Bible in its grammatical and historical context. They divide over whether the New Testament's use of Old Testament promises can widen or transform their original form, or only add to it. A related third position, new covenant theology, is noted in the terminology but is not given its own entries here.",
+  "status": "draft",
+  "terminology": [
+    {
+      "term": "Dispensationalism",
+      "plain": "The view that God has worked through distinct administrations in history, and that Israel and the church are distinct peoples with distinct covenant purposes.",
+      "detail": "Forms range from classical to progressive. Progressive dispensationalists allow more present continuity between Israel and the church while keeping the distinction and a future fulfillment for national Israel."
+    },
+    {
+      "term": "Covenant theology",
+      "plain": "The view that one covenant of grace runs through the whole Bible, so Old Testament Israel and the New Testament church are one people of God at different stages.",
+      "detail": "It traditionally speaks of a covenant of redemption, a covenant of works, and a covenant of grace. Those names are theological summaries rather than phrases found in Scripture, which is itself part of the debate."
+    },
+    {
+      "term": "Covenant of grace",
+      "plain": "In covenant theology, God's one saving arrangement with his people, administered differently under Abraham, Moses, David, and Christ."
+    },
+    {
+      "term": "Typology",
+      "plain": "A pattern in which an earlier person, event, or institution points forward to a greater later fulfillment, as David points to Christ.",
+      "detail": "Both sides accept typology in some form. They disagree over whether a type being fulfilled in Christ can set aside promises made to the original people."
+    },
+    {
+      "term": "Literal fulfillment",
+      "plain": "Fulfillment that matches the concrete form of the original promise, so a promise of land to Israel is kept by land given to Israel."
+    },
+    {
+      "term": "New covenant theology",
+      "plain": "A related third position. It agrees with covenant theology that no future national program for ethnic Israel is awaited, and agrees with dispensationalism that the Mosaic law does not bind New Testament believers as a covenant.",
+      "detail": "Mentioned here so the two main views are not mistaken for the only options. It is not covered by these entries."
+    }
+  ],
+  "further_debate": [
+    {
+      "title": "Dispensationalism vs. Covenant Theology",
+      "url": null,
+      "status": "coming-soon",
+      "note": "A longer debate article covering this whole topic, presenting the main views and their best arguments side by side."
+    }
+  ],
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "Israel and the church are distinct peoples with distinct covenant purposes. God's unconditional promises to Abraham and David, including land and a throne, were made to national Israel and must be fulfilled to national Israel in a future kingdom. The church genuinely shares Abraham's blessing now, but that sharing does not cancel the national promises. This view arose in the nineteenth century and has been widely held in American evangelicalism. Its progressive form allows more continuity between Israel and the church than its classical form.",
+      "proponents": {
+        "historical": [
+          "John Nelson Darby",
+          "Lewis Sperry Chafer",
+          "J. Dwight Pentecost"
+        ],
+        "modern": [
+          "Charles C. Ryrie",
+          "Craig A. Blaising",
+          "Darrell L. Bock"
+        ]
+      }
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "There is one covenant of grace and one people of God across both testaments. The promises to Abraham and David find their definitive fulfillment in Christ, Abraham's true offspring, and in the one community of Jews and Gentiles united to him. Old Testament forms such as land and throne were real, but they pointed beyond themselves and are fulfilled in escalated form. This view has deep roots in Reformed theology since the Reformation era.",
+      "proponents": {
+        "historical": [
+          "John Calvin",
+          "Geerhardus Vos",
+          "Herman Bavinck"
+        ],
+        "modern": [
+          "O. Palmer Robertson",
+          "Edmund P. Clowney",
+          "Peter J. Gentry"
+        ]
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Charles C. Ryrie",
+      "title": "Dispensationalism",
+      "year": 1995,
+      "note": "A standard statement of the dispensational position."
+    },
+    {
+      "author": "Craig A. Blaising and Darrell L. Bock",
+      "title": "Progressive Dispensationalism",
+      "year": 1993,
+      "note": "The progressive form, which allows more continuity between Israel and the church."
+    },
+    {
+      "author": "O. Palmer Robertson",
+      "title": "The Christ of the Covenants",
+      "year": 1980,
+      "note": "A classic covenant theology statement."
+    },
+    {
+      "author": "Peter J. Gentry and Stephen J. Wellum",
+      "title": "Kingdom through Covenant",
+      "year": 2018,
+      "note": "A covenantal reading of the biblical covenants, second edition."
+    },
+    {
+      "author": "J. Dwight Pentecost",
+      "title": "Things to Come",
+      "year": 1958,
+      "note": "A detailed dispensational treatment of prophecy and the kingdom."
+    },
+    {
+      "author": "Geerhardus Vos",
+      "title": "Biblical Theology",
+      "year": 1948,
+      "note": "A foundational work for covenantal and redemptive-historical reading."
+    }
+  ]
+}

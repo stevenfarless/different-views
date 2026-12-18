@@ -33,11 +33,28 @@ to generate a manifest from everything under `data/`, and deploys the
 site to GitHub Pages. Adding an entry JSON file and pushing is all it
 takes; the page reads the generated manifest and hardcodes no entries.
 
-The first topic is conditional immortality (annihilationism) versus eternal
-conscious torment (traditionalism). The two names on each side are related
-but not exact synonyms; the topic file explains the difference in plain
-English.
-Planned topics include baptism, the millennium, and election.
+Topics so far, all draft and awaiting review:
+
+- Calvinism vs. Arminianism: Election, Grace, and Human Response (9 entries)
+- Cessationism vs. Continuationism: Do the Miraculous Gifts Continue? (8 entries)
+- Chalcedonian Christology vs. Kenotic Christology (8 entries)
+- Classical Theism vs. Open Theism (8 entries)
+- Colorblind Equality vs. Race-Conscious Justice (8 entries)
+- Conditional Immortality (Annihilationism) vs. Eternal Conscious Torment (10 entries)
+- Conscious Intermediate State vs. Soul Sleep (9 entries)
+- Critical Text vs. Majority Text vs. Textus Receptus (8 entries)
+- Deuterocanon: Include as Scripture vs. Exclude from the Canon (8 entries)
+- Dispensationalism vs. Covenant Theology (9 entries)
+- Egalitarianism vs. Complementarianism: Women, Teaching, and Church Office (8 entries)
+- Eternal Functional Subordination vs. Classical Trinitarian Relations (8 entries)
+- Instruments vs. A Cappella Worship (8 entries)
+- Literal-Grammatical-Historical vs. Canonical-Theological Interpretation (7 entries)
+- Monism (Holism) vs. Dualism: What a Human Person Is (8 entries)
+- Plenary Inerrancy vs. Limited Inerrancy (8 entries)
+
+Each entry also links to its related passages, within its topic and
+across topics where the same passage raises a neighboring question.
+Planned topics include baptism and the millennium.
 
 ## What this is for
 

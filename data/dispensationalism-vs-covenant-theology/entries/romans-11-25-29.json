@@ -1,0 +1,134 @@
+{
+  "id": "dispensationalism-vs-covenant-theology/romans-11-25-29",
+  "schema_version": "0.3.0",
+  "topic": "dispensationalism-vs-covenant-theology",
+  "status": "draft",
+  "version": 1,
+  "title": "All Israel will be saved: a future for ethnic Israel?",
+  "passages": [
+    {
+      "book": "ROM",
+      "book_slug": "romans",
+      "chapter": 11,
+      "verse_start": 25,
+      "verse_end": 29,
+      "reference": "Romans 11:25-29"
+    }
+  ],
+  "question": "When Paul says a partial hardening has come on Israel until the fullness of the Gentiles comes in, and so all Israel will be saved, does he promise a future corporate salvation of ethnic Israel, or describe the total number of elect Jews saved across the age?",
+  "framing": "Romans 9-11 is Paul's sustained treatment of Israel's place in God's purposes. Both sides agree Paul still calls ethnic Israel beloved for the sake of the fathers and that God's gifts and calling are irrevocable. They disagree over the timing and shape of the salvation he promises in verse 26.",
+  "views": [
+    {
+      "view_id": "dispensationalism",
+      "name": "Dispensationalism",
+      "summary": "Paul promises a future, corporate turning of ethnic Israel to Christ after the Gentile fullness. Israel in these verses is the same ethnic Israel that is presently hardened, so its salvation must be a distinguishable future event.",
+      "arguments": [
+        {
+          "claim": "Israel means the same people through the paragraph.",
+          "detail": "The Israel partially hardened in verse 25, the Israel saved in verse 26, and the Israel beloved for the fathers' sake in verse 28 are one referent. Reading verse 26 as a different, narrower group breaks the paragraph's logic.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 11,
+              "verse_start": 25,
+              "verse_end": 29,
+              "reference": "Romans 11:25-29"
+            }
+          ]
+        },
+        {
+          "claim": "The sequence is temporal.",
+          "detail": "Hardening lasts until the fullness of the Gentiles comes in. Until implies an end point, after which something changes for Israel as a people. That fits a future national turning, which dispensationalists connect to the kingdom promises.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 11,
+              "verse_start": 25,
+              "verse_end": 29,
+              "reference": "Romans 11:25-29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the remnant reading: Paul already taught a present remnant in Romans 11:5. If verse 26 meant only that remnant continuing, the mystery he announces would add nothing. The new information is a future reversal for the hardened majority."
+    },
+    {
+      "view_id": "covenant-theology",
+      "name": "Covenant theology",
+      "summary": "Paul describes the full number of elect Jews, gathered across the present age alongside Gentile believers, as all Israel. The olive tree is one tree, and Israel's salvation happens within the one people of God, not as a separate national program.",
+      "arguments": [
+        {
+          "claim": "Paul has already redefined Israel around promise.",
+          "detail": "Romans 9:6 says not all who are descended from Israel belong to Israel. Covenant theologians read chapter 11 within that distinction, so all Israel can mean the complete elect remnant of ethnic Jews across history.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 6,
+              "verse_end": 8,
+              "reference": "Romans 9:6-8"
+            }
+          ]
+        },
+        {
+          "claim": "There is one olive tree, not two.",
+          "detail": "Gentile believers are grafted into Israel's own tree, and unbelieving branches are broken off. The image is one people with changing membership, which fits salvation of Jews into the church rather than a parallel national destiny.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 11,
+              "verse_start": 17,
+              "verse_end": 24,
+              "reference": "Romans 11:17-24"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the temporal argument: covenant theologians reply that and so in verse 26 can mean in this manner, describing the process of Jewish and Gentile salvation interwoven through the age, not only a final sequence. Many covenant theologians also expect a large future ingathering of Jews, but into the one church, which they say honors the text without a separate program."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "pleroma",
+      "language": "Greek",
+      "original": "πλήρωμα",
+      "note": "Fullness. Paul speaks of the fullness of the Gentiles and, earlier in the chapter, Israel's fullness. The dispute includes whether these are end-time events or totals reached across the age."
+    },
+    {
+      "term": "mysterion",
+      "language": "Greek",
+      "original": "μυστήριον",
+      "note": "Mystery, something once hidden now revealed. Paul calls Israel's partial hardening and coming salvation a mystery, which both sides must account for."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Charles C. Ryrie",
+      "title": "Dispensationalism",
+      "year": 1995,
+      "note": "A standard statement of the dispensational position."
+    },
+    {
+      "author": "O. Palmer Robertson",
+      "title": "The Christ of the Covenants",
+      "year": 1980,
+      "note": "A classic covenant theology statement."
+    },
+    {
+      "author": "Craig A. Blaising and Darrell L. Bock",
+      "title": "Progressive Dispensationalism",
+      "year": 1993,
+      "note": "The progressive form, which allows more continuity between Israel and the church."
+    }
+  ],
+  "related_entries": [
+    "dispensationalism-vs-covenant-theology/ezekiel-36-24-28",
+    "dispensationalism-vs-covenant-theology/acts-15-13-18",
+    "dispensationalism-vs-covenant-theology/galatians-3-26-29",
+    "dispensationalism-vs-covenant-theology/ephesians-2-11-22"
+  ]
+}

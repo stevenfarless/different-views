@@ -1,0 +1,136 @@
+{
+  "id": "colorblind-equality-vs-race-conscious-justice/galatians-3-26-29",
+  "schema_version": "0.3.0",
+  "topic": "colorblind-equality-vs-race-conscious-justice",
+  "status": "draft",
+  "version": 1,
+  "title": "Neither Jew nor Greek",
+  "passages": [
+    {
+      "book": "GAL",
+      "book_slug": "galatians",
+      "chapter": 3,
+      "verse_start": 26,
+      "verse_end": 29,
+      "reference": "Galatians 3:26-29"
+    }
+  ],
+  "question": "Paul says that in Christ there is neither Jew nor Greek, slave nor free, male nor female. Does that govern only standing before God, or also how the church and society should organize common life with respect to race?",
+  "framing": "This is the most contested text in the debate. Both sides affirm it describes equal standing in Christ. They disagree over its social reach: whether it presses toward race-neutral organization, or whether it establishes an ultimate identity that still permits attention to particular histories.",
+  "views": [
+    {
+      "view_id": "colorblind-equality",
+      "name": "Colorblind equality",
+      "summary": "Union with Christ is the governing identity. Ethnic distinction remains real but determines neither rank nor moral authority, and the church weakens reconciliation when it sorts believers into racial blocs first and negotiates unity second.",
+      "arguments": [
+        {
+          "claim": "The pairs are relativized together.",
+          "detail": "Jew and Greek stand with slave and free, male and female. In each case the distinction does not disappear biologically or socially, but it loses governing authority in Christ. Race should be treated the same way in the church's common life.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        },
+        {
+          "claim": "Heirship is equal and unmediated.",
+          "detail": "All who belong to Christ are Abraham's offspring and heirs, with no ethnic qualification. A framework assigning moral authority or standing by race rebuilds a hierarchy the text dismantles.",
+          "references": [
+            {
+              "book": "GAL",
+              "book_slug": "galatians",
+              "chapter": 3,
+              "verse_start": 26,
+              "verse_end": 29,
+              "reference": "Galatians 3:26-29"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the ultimate-versus-penultimate reply: colorblind writers agree ethnic particularity remains and may be celebrated. Their objection is to giving race controlling authority over standing, credibility, or remedy. Where race-conscious practice stops short of that, the disagreement narrows considerably."
+    },
+    {
+      "view_id": "race-conscious-justice",
+      "name": "Race-conscious justice",
+      "summary": "The text establishes ultimate identity, not the erasure of particularity. Paul still names Jews and Greeks throughout his letters, corrects group-patterned neglect, and treats ethnic history as morally relevant. Primacy is not exclusivity.",
+      "arguments": [
+        {
+          "claim": "Paul continues to name the groups.",
+          "detail": "The same apostle speaks of Jews and Greeks, his own kinsmen, and the collection for Jerusalem's saints. Galatians 3:28 did not stop him treating ethnic identity and history as real and pastorally significant.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 3,
+              "verse_end": 5,
+              "reference": "Romans 9:3-5"
+            }
+          ]
+        },
+        {
+          "claim": "Reconciliation addresses real hostility between particular peoples.",
+          "detail": "Ephesians 2 describes Christ breaking down hostility between Jew and Gentile specifically. Reconciliation that refuses to name the particular hostility and its history, race-conscious writers argue, is thinner than the New Testament's own.",
+          "references": [
+            {
+              "book": "EPH",
+              "book_slug": "ephesians",
+              "chapter": 2,
+              "verse_start": 11,
+              "verse_end": 22,
+              "reference": "Ephesians 2:11-22"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the governing-identity argument: race-conscious writers affirm Christ's identity governs. Their claim is that governing identity produces visible correction of unequal treatment, as in Acts 6 and Galatians 2, rather than colorblind passivity. Unity is displayed by addressing division, not by declining to see it."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ouk eni",
+      "language": "Greek",
+      "original": "οὐκ ἔνι",
+      "note": "There is not, or there is no room for. Paul's phrase for neither Jew nor Greek. The debate is over the sphere in which these distinctions lose force."
+    },
+    {
+      "term": "heis",
+      "language": "Greek",
+      "original": "εἷς",
+      "note": "One. You are all one in Christ Jesus. Both sides claim the oneness. They differ over whether oneness requires race-neutral organization or permits race-conscious correction."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Coleman Hughes",
+      "title": "The End of Race Politics: Arguments for a Colorblind America",
+      "year": 2024,
+      "note": "A contemporary philosophical defense of colorblind equality."
+    },
+    {
+      "author": "Michael O. Emerson and Christian Smith",
+      "title": "Divided by Faith",
+      "year": 2000,
+      "note": "A sociological study of evangelicalism and race in America."
+    },
+    {
+      "author": "George Yancey",
+      "title": "Beyond Racial Gridlock: Embracing Mutual Responsibility",
+      "year": 2006,
+      "note": "A mediating Christian proposal criticizing both strict colorblindness and one-sided responsibility."
+    }
+  ],
+  "related_entries": [
+    "colorblind-equality-vs-race-conscious-justice/luke-10-25-37",
+    "colorblind-equality-vs-race-conscious-justice/acts-17-26",
+    "colorblind-equality-vs-race-conscious-justice/james-2-1-9",
+    "colorblind-equality-vs-race-conscious-justice/revelation-7-9-10",
+    "egalitarianism-vs-complementarianism/galatians-3-26-29",
+    "dispensationalism-vs-covenant-theology/galatians-3-26-29"
+  ]
+}

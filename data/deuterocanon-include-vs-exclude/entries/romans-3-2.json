@@ -1,0 +1,159 @@
+{
+  "id": "deuterocanon-include-vs-exclude/romans-3-2",
+  "schema_version": "0.3.0",
+  "topic": "deuterocanon-include-vs-exclude",
+  "status": "draft",
+  "version": 1,
+  "title": "Entrusted with the oracles of God",
+  "passages": [
+    {
+      "book": "ROM",
+      "book_slug": "romans",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 2,
+      "reference": "Romans 3:1-2"
+    }
+  ],
+  "question": "When Paul says the Jews were entrusted with the oracles of God, does that mean Israel's recognized collection defines the Old Testament the church receives?",
+  "framing": "In plain terms: Paul asks what advantage the Jew has and answers, much in every way, beginning with being entrusted with the oracles of God, God's utterances. One side argues that if the Old Testament was entrusted to Israel, then Israel's recognized collection, the Hebrew canon, fixes its boundaries for the church too. The other side replies that Paul is praising Israel's privilege, not handing the church a list, and that the Greek-speaking Jewish world that produced the Septuagint was part of that entrusting.",
+  "views": [
+    {
+      "view_id": "include-deuterocanon",
+      "name": "Include the deuterocanon as Scripture",
+      "summary": "The verse honors Israel's privilege without defining a list. The oracles were entrusted to a people whose Scriptures also circulated in Greek, in broader collections.",
+      "arguments": [
+        {
+          "claim": "Paul names a privilege, not a table of contents.",
+          "detail": "Nothing in Romans 3 lists books or draws a boundary. Reading a canon definition into 'oracles of God' goes beyond what Paul says, and his argument in Romans runs toward the gospel, not toward canon law.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 3,
+              "verse_start": 1,
+              "verse_end": 2,
+              "reference": "Romans 3:1-2"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 9,
+              "verse_start": 4,
+              "verse_end": 5,
+              "reference": "Romans 9:4-5"
+            }
+          ]
+        },
+        {
+          "claim": "The entrusting included the Greek Scriptures.",
+          "detail": "Greek-speaking Jews translated and read the Scriptures in the form the early church inherited, deuterocanonical books included in the collections. If custody by Israel is the test, the Septuagint's Jewish origin belongs in the evidence, not outside it.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 3,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Romans 3:2"
+            },
+            {
+              "book": "ACT",
+              "book_slug": "acts",
+              "chapter": 6,
+              "verse_start": 1,
+              "verse_end": 1,
+              "reference": "Acts 6:1"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the exclusion case: custody and boundary-drawing are different acts. Paul says Israel received God's utterances; he does not say the later rabbinic list, as opposed to the broader Greek collections of his own century, marks where those utterances end."
+    },
+    {
+      "view_id": "exclude-deuterocanon",
+      "name": "Exclude the deuterocanon from the canon",
+      "summary": "The Old Testament was given into Israel's keeping, so the collection Israel recognized is the collection the church receives. The church does not add books to another people's trust.",
+      "arguments": [
+        {
+          "claim": "Entrusting implies a defined deposit.",
+          "detail": "Paul treats the oracles as something definite handed over and kept. The historically identifiable deposit is the Hebrew canon Israel preserved, the same collection whose boundaries early witnesses such as Josephus describe as fixed and guarded.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 3,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Romans 3:2"
+            },
+            {
+              "book": "DEU",
+              "book_slug": "deuteronomy",
+              "chapter": 4,
+              "verse_start": 2,
+              "verse_end": 2,
+              "reference": "Deuteronomy 4:2"
+            }
+          ]
+        },
+        {
+          "claim": "The church receives the Old Testament; it does not compose it.",
+          "detail": "On this reading, the Reformers did not remove books. They restored the Old Testament to the boundaries of the trust Paul describes, declining books the custodians themselves had not received as Scripture.",
+          "references": [
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 3,
+              "verse_start": 1,
+              "verse_end": 2,
+              "reference": "Romans 3:1-2"
+            },
+            {
+              "book": "ROM",
+              "book_slug": "romans",
+              "chapter": 15,
+              "verse_start": 4,
+              "verse_end": 4,
+              "reference": "Romans 15:4"
+            }
+          ]
+        }
+      ],
+      "response_to_other_views": "To the inclusion case: appealing to Greek collections dissolves the deposit into whatever circulated. Paul's point about Jewish advantage only works if there was a recognizable body of oracles, and the Hebrew canon is that body in a way the varying Greek codices are not."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "logia",
+      "language": "Greek",
+      "original": "λόγια",
+      "note": "Oracles or utterances, Paul's word in Romans 3:2 for what Israel was entrusted with. It stresses that the words are God's speech. Whether it also implies a fixed list of books is the disputed step."
+    }
+  ],
+  "sources": [
+    {
+      "author": "Roger T. Beckwith",
+      "title": "The Old Testament Canon of the New Testament Church",
+      "year": 1985,
+      "note": "The leading modern defense of the narrower, Hebrew canon."
+    },
+    {
+      "author": "Joseph T. Lienhard",
+      "title": "The Bible, the Church, and Authority: The Canon of the Christian Bible in History and Theology",
+      "year": 1995,
+      "note": "A Catholic account of canon as received through the church."
+    },
+    {
+      "author": "Lee Martin McDonald",
+      "title": "The Biblical Canon: Its Origin, Transmission, and Authority",
+      "year": 2007,
+      "note": "A wide-ranging history of how the canon formed, open to a broader early picture."
+    }
+  ],
+  "related_entries": [
+    "deuterocanon-include-vs-exclude/luke-24-44",
+    "deuterocanon-include-vs-exclude/hebrews-11-35-38",
+    "deuterocanon-include-vs-exclude/wisdom-of-solomon-2-12-20"
+  ]
+}
