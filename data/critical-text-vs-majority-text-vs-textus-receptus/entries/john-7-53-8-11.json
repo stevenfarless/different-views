@@ -11,8 +11,16 @@
       "book_slug": "john",
       "chapter": 7,
       "verse_start": 53,
+      "verse_end": 53,
+      "reference": "John 7:53"
+    },
+    {
+      "book": "JHN",
+      "book_slug": "john",
+      "chapter": 8,
+      "verse_start": 1,
       "verse_end": 11,
-      "reference": "John 7:53-8:11"
+      "reference": "John 8:1-11"
     }
   ],
   "question": "Does the story of Jesus and the woman caught in adultery belong in John's Gospel at this place, or was it a treasured story about Jesus that copyists later inserted here?",
